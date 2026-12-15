@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Meme 雷达 · 看盘联动",
+  "description": "在侧栏识别 GMGN 与 DEX Screener 上的 Solana 和 BSC 代币，核对本机提及记录。热榜为独立示例。",
+  "version": "0.3.0",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "sidePanel",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "打开 Meme 雷达侧栏"
+  },
+  "side_panel": {
+    "default_path": "side.html"
+  },
+  "icons": {
+    "128": "radar.png"
+  },
+  "host_permissions": [
+    "https://gmgn.ai/*",
+    "https://dexscreener.com/*",
+    "https://api.dexscreener.com/*"
+  ]
+}

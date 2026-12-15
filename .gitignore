@@ -1,0 +1,10 @@
+.DS_Store
+*.zip
+*.app/
+.env
+.env.*
+*.session*
+node_modules/
+本机验证/*
+!本机验证/源码/
+!本机验证/使用说明.md
