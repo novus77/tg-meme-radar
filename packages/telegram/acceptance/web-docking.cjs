@@ -10,21 +10,16 @@ module.exports = async function verifyDock({ page, ready, until, signal, publish
     await page.emulateMedia({ colorScheme: "dark" })
     const profile = profiles[site]
     await page.goto(site === "gmgn" ? "https://gmgn.ai/?chain=bsc" : "https://debot.ai/token/bsc/mock")
-    const screenshot = join(__dirname, "../../../docs/讨论弹窗/GMGN战壕原图.png")
-    await page.evaluate(
-      (png) => {
-        if (png)
-          document.body.style.background =
-            "url(data:image/png;base64," + png + ") 0 -87px/1470px auto no-repeat"
-        document.body.insertAdjacentHTML(
-          "beforeend",
-          '<div data-sonner-toaster><div data-sonner-toast style="position:fixed;left:570px;top:14px;width:329px;height:70px"></div></div><div data-trade-panel style="position:fixed;right:0;width:253px;top:0;bottom:0"></div>',
-        )
-        document.querySelector("input").style.opacity = "0"
-        document.querySelector("input").focus()
-      },
-      site === "gmgn" ? fs.readFileSync(screenshot).toString("base64") : null,
-    )
+    // Keep test evidence independent of private trading screenshots.
+    await page.evaluate(() => {
+      document.body.style.background = "#101216"
+      document.body.insertAdjacentHTML(
+        "beforeend",
+        '<div data-sonner-toaster><div data-sonner-toast style="position:fixed;left:570px;top:14px;width:329px;height:70px;background:#202328;border:1px solid #397655;border-radius:9px;box-sizing:border-box;color:white;display:grid;place-items:center">模拟原生通知</div></div><div data-trade-panel style="position:fixed;right:0;width:253px;top:0;bottom:0;background:#181b20"></div>',
+      )
+      document.querySelector("input").style.opacity = "0"
+      document.querySelector("input").focus()
+    })
     const frame = await ready(page)
     const event = {
       ...signal(["normal", "joint"]),

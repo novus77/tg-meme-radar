@@ -327,6 +327,11 @@ async function refresh() {
     target:state.target,live:state.tab === 1,devices:state.tab === 2,
   }).catch(() => ({ error:"无法连接扩展后台" }))
   if (before !== serial) return
+  if (!result) {
+    clear()
+    get("status").textContent = "请从 Chrome 工具栏打开 Meme 雷达侧栏。"
+    return
+  }
   if (result.changed || (result.me && state.access != null && state.access !== result.me.accessVersion)) {
     const key = result.key || state.key
     clear()
@@ -342,6 +347,10 @@ async function refresh() {
     get("login").hidden = !result.signedOut
     if (result.signedOut) {
       const config = await chrome.runtime.sendMessage({type:"config"}).catch(()=>({}))
+      if (!config) return
+      const paused = config.localProduction && !config.botUrl
+      get("pin").hidden = !!paused
+      if (paused) get("login").querySelector("p").textContent = "已连接本机 V2。Telegram 收信暂未开启，接通专用机器人后可绑定插件。"
       get("bot").hidden = !config.botUrl
       if (config.botUrl) get("bot").href = config.botUrl
     }

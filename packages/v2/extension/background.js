@@ -206,7 +206,7 @@ async function handle(message) {
   await initialized
   if (message.type === "config") {
     const config = await request("/config")
-    return { botUrl: /^https:\/\/t\.me\//.test(config.botUrl) ? config.botUrl : "" }
+    return { localProduction:config.localProduction === true, botUrl: /^https:\/\/t\.me\//.test(config.botUrl) ? config.botUrl : "" }
   }
   if (message.type === "bind") {
     if (account || !/^\d{8}$/.test(message.code)) throw Error("无法绑定")

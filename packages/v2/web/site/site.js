@@ -4,6 +4,7 @@ const blue = variant === "blue"
 const dark = variant === "scope"
 const cat = variant === "cat"
 const offline = location.protocol === "file:"
+const review = offline || document.documentElement.hasAttribute("data-review")
 const icons = {
   radar:"M21.5 12a9.5 9.5 0 1 1-9.5-9.5 M17.3 12a5.3 5.3 0 1 1-5.3-5.3 M12 12l9-9 M12 11v2",
   arrow:"M4 12h16m-6-6 6 6-6 6",
@@ -64,7 +65,7 @@ const links = `<a href="#demo">${cat?"整理示例":dark?"信号预览":"产品�
 function entry(label="进入工作台", style="primary") {
   return `<a class="btn ${style}" href="/?skin=${variant}" data-entry>${label}${icon(style==="navbtn"?"out":"arrow")}</a>`
 }
-const admin = `<a data-entry href="/admin?skin=${variant}">${icon("lock",14)} 管理后台</a>`
+const admin = review ? `<a data-entry href="/admin?skin=${variant}">${icon("lock",14)} 管理后台</a>` : ""
 const skins = {cat:"雷达猫", blue:"科技蓝", scope:"暗色雷达"}
 const picker = `<details class="skin-picker">
   <summary aria-label="选择皮肤，当前${skins[variant]}" title="选择皮肤">
@@ -89,7 +90,7 @@ const dashboard = `<div class="board">
 </div>`
 const steps = [
   ["plane","绑定工作台","在 Telegram 机器人私聊中发送 /start，选择「绑定工作台」。把 8 位一次性绑定码填入登录页，5 分钟内有效。"],
-  ["people","选择已授权的群","在「信号源管理」中添加监控群。已有机器人就复用，首次接入请有权限的成员邀请机器人，再按提示验证本人在群。"],
+  ["people","选择已授权的群","在工作台中添加监控群。已有机器人就复用，首次接入请有权限的成员邀请机器人，再按提示验证本人在群。"],
   ["bell","开启监控和提醒","确认群聊开关已开启。从此刻起查看新提及，在「重点追踪」关注代币或群成员，也可以在浏览器侧栏接收提醒。"]
 ]
 const plans = [
@@ -103,7 +104,7 @@ const faqs = [
   ["怎样区分刷屏与多人讨论？","先比较提及次数、参与人数和来源群数，再打开实时信号，核对发送者与时间。一个账号反复发言也会产生多次提及，但不会变成多个参与账号。仅凭数字无法判断推广意图。"],
   ["可以看到过去的消息或公共源成员吗？","监控开始前和暂停期间的消息不会补发。获授权的公共信号源需要主动订阅，成员匿名显示，参与账号在每个公共源内分别计数。会员资格无法替代私群成员验证。"],
   ["工作台和浏览器侧栏怎么配合？","工作台用于看榜、查来源和管理关注。Chrome 侧栏需要单独绑定设备，可在浏览网页时查看信号。设备可以在「系统设置 → 设备管理」里撤销。"],
-  ["现在可以购买会员吗？","当前仅供演示，真实收款未开放。付费方案按自然月计价，计划通过 BSC 或 Solana 网络使用 USDT。请勿向任何地址转账。模拟账号可在「系统设置 → 会员中心」查看权益。"]
+  ["现在可以购买会员吗？","暂未开放付费，请勿向任何地址转账。进阶版和专业版按自然月计价，计划支持通过 BSC 或 Solana 网络转账 USDT。"]
 ]
 const guide = `<section class="wrap block" id="start">
   <div class="overline">GET STARTED</div><h2>${cat?"让雷达猫开始值班":"三步接入你的群聊"}</h2>
@@ -121,7 +122,7 @@ const pricing = `<section id="plans"><div class="wrap block">
 const faq = `<section class="wrap block" id="faq"><div><div class="overline">FAQ</div><h2>常见问题</h2></div>
   <div class="questions">${faqs.map(q=>`<details><summary>${q[0]}${icon("add",20)}</summary><p>${q[1]}</p></details>`).join("")}</div></section>`
 const end = `<section class="end"><div class="wrap"><h2>${cat?"下次刷屏，让雷达帮你看。":dark?"下一次升温，从这里看起。":"把你关心的群，放在同一屏。"}</h2>${entry()}</div></section>`
-node("footer").innerHTML = `<div class="wrap"><div class="base">${brand}<div>${links}</div>${admin}</div><div class="bottom"><span>© Meme 雷达 · 仅展示讨论热度，不构成投资建议。</span><a href="index.html">设计总览 ${icon("arrow",14)}</a></div></div>`
+node("footer").innerHTML = `<div class="wrap"><div class="base">${brand}<div>${links}</div>${admin}</div><div class="bottom"><span>© Meme 雷达 · 仅展示讨论热度，不构成投资建议。</span>${review ? `<a href="index.html">设计总览 ${icon("arrow",14)}</a>` : '<a href="#top">返回顶部 ↑</a>'}</div></div>`
 const scenes = [
   ["bars","跨群讨论","同一份合约，传到了哪里？","同名代币也可能有不同的合约地址。雷达按链和地址归集，帮你找到讨论集中的群。"],
   ["waves","短时升温","刚刚有多少新提及？","在 5 分钟、15 分钟和 1 小时之间切换，比较前后两个时间窗，找到讨论开始加速的时段。"],
@@ -279,6 +280,6 @@ document.addEventListener("click",event=>{
   }
   if ("plan" in action) {
     const plan = plans[action.plan]
-    openModal(plan[0]+" · "+plan[1]+" USDT / 月",`<p>同时监控最多 ${plan[2]} 个已授权私人群，可主动订阅获授权的公共信号源。包含多链看板、实时信号、重点追踪和提醒。</p><p>私群仍需验证本人身份。按自然月计费，当前仅可在工作台的「系统设置 → 会员中心」查看演示权益，未开放真实收款。</p>${entry()}`)
+    openModal(plan[0]+" · "+plan[1]+" USDT / 月",`<p>同时监控最多 ${plan[2]} 个已授权私人群，可主动订阅获授权的公共信号源。包含多链看板、实时信号、重点追踪和提醒。</p><p>私群仍需验证本人身份。按自然月计费，可在工作台的「系统设置 → 会员中心」查看权益。暂未开放收款，请勿转账。</p>${entry()}`)
   }
 })

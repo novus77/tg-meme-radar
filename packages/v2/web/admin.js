@@ -40,6 +40,7 @@ const notice = document.querySelector("#notice")
 const logout = document.querySelector("#logout")
 const theme = document.querySelector("#theme")
 let demo = false
+let localProduction = false
 let fixedDemo = false
 let page = 0
 let data
@@ -136,6 +137,7 @@ function login() {
   })
   const action = demo
     ? button("以管理员 ops 登录", () => demoLogin("ops"), "btn primary")
+    : localProduction ? el("p", "", "本机 V2 未配置管理员登录。需先配置 Telegram 登录和管理员身份。")
     : button("Telegram 管理员登录", () => {
         rememberLoginSkin(entry)
         location.assign("/api/v2/auth/telegram/start")
@@ -151,6 +153,7 @@ async function start() {
   receiversEnabled = config.receivers === true
   if(receiversEnabled&&location.hash==="#receivers")page=9
   demo = config.demo === true
+  localProduction = config.localProduction === true
   fixedDemo = demo && config.fixed === true
   await refresh()
 }

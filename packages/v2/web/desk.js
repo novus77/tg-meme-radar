@@ -153,7 +153,7 @@ const network = (name) => chains[networks.indexOf(name) - 1] || "未知链"
 const entry = typeof document === "undefined" ? "cat" : entrySkin()
 const admin = '<a href="/admin?skin=' + entry + '">管理后台</a>'
 const app = typeof document === "undefined" ? null : $("app")
-let botUrl, intent, cooldown, challenge
+let botUrl, intent, cooldown, challenge, localProduction
 let recent = [],
   groupQuery = "",
   groupFilter = 0,
@@ -239,8 +239,8 @@ function login(message = "") {
     <div>设备独立授权，随时可撤销</div></div>
     <div class="stack access">
       <div class="between"><h2>登录 Meme 雷达</h2>${ib(document.body.classList.contains("dark") ? "sun" : "moon","appearance","切换主题")}</div>
-      <p>在机器人私聊中发送 /start，选择「绑定工作台」。输入 8 位绑定码，5 分钟内有效，仅可使用一次。</p>
-      <form class="stack" id="pin">
+      ${localProduction && !botUrl ? '<p role="status">本机 V2 已启动，Telegram 收信暂未开启。接通专用机器人后，即可获取绑定码并登录。</p>' : '<p>在机器人私聊中发送 /start，选择「绑定工作台」。输入 8 位绑定码，5 分钟内有效，仅可使用一次。</p>'}
+      <form id="pin" ${localProduction && !botUrl ? "hidden" : 'class="stack"'}>
         <div class="digits">${'<span aria-hidden="true"></span>'.repeat(8)}
           <input id="digits" aria-label="8 位工作台绑定码" inputmode="numeric" autocomplete="off" required pattern="[0-9]{8}">
         </div>
@@ -249,7 +249,7 @@ function login(message = "") {
       </form>
       ${telegram(botUrl,"前往 Telegram 获取绑定码")}
       ${demo ? "<small>隔离演示 · 选择账号</small>" + ["陆遥","陈安","许夏"].map((name,i)=>btn(name,"login:u"+(i+1))).join("") :
-      '<a href="/api/v2/auth/telegram/start">使用 Telegram 登录</a>'}
+      localProduction ? "" : '<a href="/api/v2/auth/telegram/start">使用 Telegram 登录</a>'}
       <div class="between">${link("重新检查登录状态","retry")}${admin}</div>
     </div></div>`
 }
@@ -344,9 +344,10 @@ async function sync(force = false) {
   const ticket = ++generation
   pending = true
   try {
-    if (demo === undefined) {
+    if (demo === undefined || (localProduction && force)) {
       const config = await api("/config")
       demo = config.demo
+      localProduction = config.localProduction === true
       botUrl = config.botUrl
       if (!demo) deskNav[3] = "群聊管理"
     }
@@ -471,6 +472,7 @@ async function sync(force = false) {
   } catch (error) {
     if (ticket !== generation) return
     if (error.status === 401 || error.code === "SESSION_EXPIRED" || (error.status === 403 && !me)) {
+      if (localProduction && (!botUrl || $("pin")?.hidden)) return login()
       if ($("digits")) {
         $("pinError").textContent = "尚未登录，请重新取码"
         return

@@ -40,6 +40,8 @@ try {
   const worker = ctx.serviceWorkers()[0] || await ctx.waitForEvent("serviceworker",{timeout:5000})
   config.extensionOrigin = worker.url().split("/background.js")[0]
   const page = ctx.pages()[0]
+  const pageErrors = []
+  page.on("pageerror", error => pageErrors.push(error.message))
   await page.goto(worker.url().replace("background.js","side.html"))
   console.log(await page.evaluate(async()=>{const w=await chrome.windows.getCurrent(); await chrome.sidePanel.open({windowId:w.id});return w.id}))
   await new Promise(r=>setTimeout(r,800))
@@ -83,6 +85,7 @@ try {
     await run(`digits.value="${code}"; digits.dispatchEvent(new Event("input")); document.querySelector("#confirm").click()`)
   }
   await wait("!login.hidden && !document.querySelector('#bot').hidden")
+  if (pageErrors.length) throw Error("侧栏入口异常 "+pageErrors.join(", "))
   await run('digits.value="0123456";digits.dispatchEvent(new Event("input"))')
   await wait('digits.value==="0123 456" && document.querySelector("#confirm").disabled')
   if(!Bun.argv.includes("--platforms")){

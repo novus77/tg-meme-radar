@@ -15,6 +15,7 @@ const initialized = new WeakSet()
 const privateHeaders = { "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" }
 
 function cookieKind(ctx,kind){
+  if(ctx.config?.localProduction)return "local_v2_"+kind
   return ctx.config?.receivers&&kind==="admin"?"receiver_admin":kind
 }
 
@@ -188,7 +189,7 @@ async function telegram(ctx, destination) {
   }
   const params = ctx.url.searchParams
   const flow = ctx.db.query("DELETE FROM oidc_flows WHERE state_hash=? AND browser_hash=? AND expires_at>? RETURNING *")
-    .get(hash(params.get("state") || ""), hash(readCookie(ctx.req, "flow") || ""), ctx.now)
+    .get(hash(params.get("state") || ""), hash(readCookie(ctx.req, cookieKind(ctx,"flow")) || ""), ctx.now)
   const code = params.get("code")
   if (!flow || !code || params.has("error")) fail(401, "登录已取消或过期")
   const token = await request("/token", {

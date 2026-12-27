@@ -5,7 +5,7 @@ export function frame(page){
   return page.frames().find(f=>f.url().endsWith("/web-frame.html")&&f.url().startsWith("chrome-extension://"))
 }
 export async function measure(page,chain){
-  const card=frame(page)?.locator('article:visible').first()
+  const card=frame(page)?.locator('article:visible:has(.chain[data-chain="'+chain+'"])').first()
   if(!card||!await card.count())return
   const state=await card.evaluate(el=>{
     const box=el.getBoundingClientRect()
@@ -115,7 +115,8 @@ export async function fixedSites(ctx,db,origin){
     const key=crypto.randomUUID()
     db.query("INSERT INTO mentions(id,chat_id,message_id,chain,ca,actor_id,actor,at,received) VALUES(?,'c1',?,?,?,'101','QA',?,?)")
       .run(key,key,row.chain,row.ca,now,now)
-    const card=frame(page).locator("article:visible").first()
+    // A previous page's unacknowledged card can arrive first after a navigation.
+    const card=frame(page).locator('article:visible:has(.chain[data-chain="'+row.chain+'"])').first()
     await card.waitFor({timeout:7500})
     await Bun.sleep(450)
     const result=await measure(page,row.chain)

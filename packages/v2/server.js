@@ -40,16 +40,29 @@ async function route(ctx){
   const {req,method,url,config,db}=ctx
   const path=ctx.path
   if(method==="GET"){
-    if(config.demo && url.pathname==="/site/")return new Response(Bun.file(import.meta.dir+"/web/site/index.html"))
-    if(config.demo && /^\/site\/(?:(?:index|blue|scope|cat)\.html|(?:site|review|palette)\.css|(?:site|art)\.js|mark\.svg|(?:coins|cat)\.webp|(?:blue|scope|cat)(?:-phone)?\.jpg)$/.test(url.pathname))
-      return new Response(Bun.file(import.meta.dir+"/web"+url.pathname))
+    if(url.pathname==="/site")return new Response(null,{status:308,headers:{Location:"/site/"}})
+    if(url.pathname.startsWith("/site/")){
+      const name=url.pathname.slice(6)||(config.demo?"index.html":"cat.html")
+      const page=/^(blue|scope|cat)\.html$/.test(name)
+      const asset=/^(?:(?:site|palette)\.css|(?:site|art)\.js|mark\.svg|(?:coins|cat)\.webp)$/.test(name)
+      const review=/^(?:index\.html|review\.css|(?:blue|scope|cat)(?:-phone)?\.jpg)$/.test(name)
+      if(!page&&!asset&&!(config.demo&&review))fail(404,"页面不存在")
+      const file=Bun.file(import.meta.dir+"/web/site/"+name)
+      if(config.demo&&page){
+        const html=(await file.text()).replace("<html ", "<html data-review ")
+        return new Response(html,{headers:{"Content-Type":"text/html; charset=utf-8"}})
+      }
+      return new Response(file)
+    }
     if(["/assets/palette.css","/assets/cat.webp"].includes(url.pathname))return new Response(Bun.file(import.meta.dir+"/web/site/"+url.pathname.slice(8)))
     const file=url.pathname==="/"?"desk.html":url.pathname==="/admin"?"admin.html":
       /^\/assets\/(desk|admin|reception|receivers|skins)\.(js|css)$/.test(url.pathname)?url.pathname.slice(8):null
     if(url.pathname==="/sidepanel/web-cards.js")return new Response(Bun.file(import.meta.dir+"/../sidepanel/web-cards.js"))
     if(["/assets/notification.js","/assets/preview.js"].includes(url.pathname))return new Response(Bun.file(import.meta.dir+"/web/"+url.pathname.slice(8)))
     if(file)return new Response(Bun.file(import.meta.dir+"/web/"+file))
-    if(path==="/config")return {demo:config.demo,...(fixedMode(ctx)?{fixed:true}:{}),...(config.receivers?{receivers:true}:{}),botUrl:config.botUrl,features:config.features}
+    if(path==="/config")return {demo:config.demo,
+      ...(config.localProduction?{localProduction:true,release:config.release}:{}),
+      ...(fixedMode(ctx)?{fixed:true}:{}),...(config.receivers?{receivers:true}:{}),botUrl:config.botUrl,features:config.features}
   }
   if(!url.pathname.startsWith("/api/v2/"))fail(404,"页面不存在")
   if(method!=="GET"){
@@ -147,6 +160,9 @@ export function createHandler(db,settings={}){
 
 if(import.meta.main){
   const demo=Bun.argv.includes("--demo")
+  const release=Bun.env.RADAR_V2_LOCAL_RELEASE
+  if(release && (demo || !/^[a-f0-9]{40}$/.test(release) || !/^chrome-extension:\/\/[a-p]{32}$/.test(Bun.env.RADAR_V2_EXTENSION||"")))
+    throw Error("本机 V2 发布配置无效")
   if(!demo&&!Bun.env.RADAR_V2_DB)throw Error("请指定独立 RADAR_V2_DB，或使用 --demo")
   const db=openDb(demo?":memory:":Bun.env.RADAR_V2_DB)
   if(demo){
@@ -164,6 +180,7 @@ if(import.meta.main){
     [key,Bun.env["RADAR_V21_"+key.toUpperCase()]!=="0"]))
   const config={demo,origin,features,botUrl:demo?"":Bun.env.RADAR_V2_BOT_URL,
     codeSecret:demo?crypto.randomUUID():Bun.env.RADAR_V2_CODE_SECRET,extensionOrigin:demo?"":Bun.env.RADAR_V2_EXTENSION,marketLive:!demo&&Bun.env.RADAR_V2_MARKET==="1"}
+  if(release)Object.assign(config,{localProduction:true,release,telegramEnabled:false})
   if(demo&&Bun.argv.includes("--fixed")){
     config.checkout=fixedCheckout()
     if(Bun.argv.includes("--public-check")){
@@ -180,6 +197,7 @@ if(import.meta.main){
     mkdirSync(folder,{recursive:true,mode:0o700})
     config.receivers={file:folder+"/receiver-admin.sqlite"}
   }
+  if(release && !config.botUrl) Object.assign(features,{menu:false,codes:false,groups:false})
   config.polling=!demo&&Bun.env.RADAR_V21_POLL==="1"
   if(config.polling){
     if(!features.quota||!Bun.env.TELEGRAM_BOT_TOKEN||Bun.env.TELEGRAM_WEBHOOK_SECRET||!config.codeSecret)
@@ -200,5 +218,5 @@ if(import.meta.main){
     if(![new URL(local).host,new URL(origin).host].includes(req.headers.get("host")))return new Response(null,{status:403})
     return handler(req,server)
   }})
-  console.log(demo?"隔离演示":"独立试点",origin)
+  console.log(release?"本机正式版 "+release.slice(0,12):demo?"隔离演示":"独立试点",origin)
 }
