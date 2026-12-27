@@ -1,0 +1,17 @@
+.phaseBar,.phaseBar span,.phaseBar button,.ethIssue button,.fundbar,.how,.tune>span{display:flex;align-items:center;gap:5px}
+.phaseBar,.fundbar,.how,.tune>span{justify-content:space-between}
+.phaseBar{padding:7px 10px;background:var(--selection);border-radius:11px;font-size:12px;color:var(--blue);margin:0 0 8px}
+.phaseBar button{font-weight:560;color:inherit;padding:4px}
+.phaseBar i{background:currentColor;width:7px;height:11px;clip-path:polygon(50% 0,100% 56%,50% 100%,0 56%)}
+.ethIssue{padding:13px 0;border-bottom:1px solid var(--border);font-variant-numeric:tabular-nums}
+.ethIssue .textLink,.ethIssue .textLink svg{color:var(--blue);font-size:12px}
+.launchHero{margin:10px 0 12px;padding:13px 14px;border-radius:14px;background:linear-gradient(110deg,var(--selection),var(--field))}
+.launchHero strong{font-size:14px;font-weight:600}.phaseTag{font-size:12px;font-weight:540;display:flex;align-items:center;gap:6px}.phaseTag:before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}
+.fundbar{margin:9px 0 6px}.fundbar button{color:var(--text);font-size:12px}.fundbar b{color:var(--blue);font-size:20px;letter-spacing:-.5px;font-weight:600}
+.track{height:5px;background:var(--well);border-radius:9px;overflow:hidden}.track i{display:block;height:100%;border-radius:9px;background:linear-gradient(100deg,#629afc,#2675ed)}
+.how{margin-top:7px;font-size:11px;color:var(--muted)}.why{font-size:12px;line-height:1.65;color:var(--muted);margin:8px 0 0}
+.ethMeta{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ethMeta>div,.ethMeta>button{display:block;text-align:left;color:var(--muted);font-size:12px}
+.ethMeta svg{vertical-align:middle}.ethMeta strong,.ethMeta small{display:block}.ethMeta strong{margin:4px 0;color:var(--main);font-size:16px;font-weight:570}.ethMeta small{font-size:11px}
+.phases{display:grid;grid-template-columns:1fr 1fr;gap:7px}.phases button{padding:11px 10px;text-align:left;background:var(--field);border-radius:11px}.phases button:hover,.phases .chosenPhase{background:var(--selection);color:var(--blue)}.phases button small{display:block;font-size:11px;margin-top:3px}.phases strong{font-size:13px;font-weight:550}
+.proof .explain{background:var(--selection);color:var(--blue);padding:12px;border-radius:12px}.timeline{margin:18px 0 16px 6px}.timeline>div{position:relative;display:grid;grid-template-columns:1fr auto;border-left:1px solid var(--edge);padding:0 0 18px 16px;font-size:13px}.timeline>div:last-child{border-color:transparent;padding-bottom:2px}.timeline>div:before{content:'';position:absolute;top:4px;left:-5px;width:9px;height:9px;background:var(--dim);border-radius:50%;box-shadow:0 0 0 3px var(--panel)}.timeline .picked:before{background:var(--blue);box-shadow:0 0 0 4px var(--selection)}.timeline .picked{color:var(--blue)}.timeline small{grid-column:1/-1;margin-top:3px}.timeline time{font-variant-numeric:tabular-nums}.proof summary{cursor:pointer;color:var(--blue);font-size:13px}.math{font-size:23px;color:var(--blue);background:var(--selection);padding:17px;text-align:center;border-radius:12px}.tune{display:block;margin:20px 0;font-size:13px}.tune input{display:block;width:100%;accent-color:var(--blue);margin:12px 0 5px}.tune>span{font-size:11px;color:var(--muted)}.apply{display:block;width:100%;border-radius:10px;padding:10px;background:var(--blue);color:white}

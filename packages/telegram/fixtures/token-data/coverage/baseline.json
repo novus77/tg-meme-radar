@@ -1,0 +1,4270 @@
+[
+  {
+    "chain": "solana",
+    "ca": "F9wemrTJtoSnpLfSwt3pmbkUjCkRtL3jR4ZRbiyAGPng",
+    "hint": "协议 1014",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "6f824131b1c4f7c59af452abbc028600f59addbe66ffabc7843c6d9094388da5",
+      "observed": 1797396711695,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "CE9A3rx2Ncqp4JkF7xhukvbkTk8XsHSsKbcBD3pzpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "0329de919b8bc12d3407f2b84520ac1c0f29ec11b7f0d27f0f6db32cfef5d02c",
+      "observed": 1797396712531,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.1,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "DjVw7VxLhJxxsNJDa9X92kLwcaY5bMb5MjJTqJLHpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "c372531fe69210b43cc89e0056ebf027869c910b5fde071209c8ae95085a9884",
+      "observed": 1797396713789,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 1.49,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "9ZE8Y3Fv7ADckkCsJhzqukbkgPBJp7chDuZzRPB3ZEPY",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "4db57de953f7d5f5608f044b9dfd06f51f3061fa34534aaccc49a105f9407d0a",
+      "observed": 1797396714837,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.22,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "CyfaqbApBmEpYT1T9vZqyUj8Cw7zyYJDZ4fqScHfpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "827a86e419c04042b2a5c39a419d14041cd62e91c71945dcd50b99f81203a3ac",
+      "observed": 1797396774094,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 48.4,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "Dc3NhjLPZDG18zu9UgmQWueLdxSusV3spddHDxnppump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "a7fdf54cf11c0ced1dfacd81c4be992c514736659bb20daa90522362847bfb5e",
+      "observed": 1797396775048,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 3.45,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "DbeXB1TcAaFTfKrj8j3rzBD6EeRscYpJGFP8Hpkw7vzi",
+    "hint": "协议 1009",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "0223bf8be2849258705d5c219aa3e677e0a917ebd4666ca221900886511c503c",
+      "observed": 1797396775506,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "FnukSpdmsgAboUnR7CeLUhZtZYMYHqGeYwKiCPw4xrKR",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "ee49b41bc736971368abcc82889349126ab1a769dd2168ff3dc36e5cd845ca9b",
+      "observed": 1797396835237,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "HCtXUzd1PeHAvc2gGH1AxSQXE12pD5XzYPks2kkDpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "344007fb3dc8c5206aa382a6b378fe3bbe01fb57c5ae004798cf4348ea8382a9",
+      "observed": 1797396836652,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "83MXhEpBP1cFNFxfMULU49r3SbZoKTLxx1Hqnyi5pump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "5bd8c35758a33cf7a3560c717ddc8309b347d098bb91082d36225b4ba7958b35",
+      "observed": 1797396837521,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 1.05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "4KjKoxNRLSbPn6vSTbHXcc8Gonth9JKHEkazqr32wNuB",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "0570f20c1e14843b7af92faeb99622c9ec23514a7c80ee5a0bc9d355743c7dfa",
+      "observed": 1797396895556,
+      "calls": 2,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "AAASQEDfTYtb8sptyJQUzSEb3FWTgRYq3UyjK8Ns8owz",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "bbf97e02341f16ffcad559a06efd7ee35ce83f578515869cd45f5aa61134b4d2",
+      "observed": 1797396896242,
+      "calls": 2,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "7DkRYhrEQpN21Dg6oZGVvSXkVBpgoudDQD8gWCtYpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "413b2c2f91036498c545603dd616644fc33f54d0eec56fcba5b34bab5b44ab3c",
+      "observed": 1797396897577,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "wyNaqxrnrsGLsNrEgrBt8DUK2N9bCsz6qDMxHmHpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "a3efd7e7112d817ffe77c756de1f0853e8e3349e97ddba9c29a85dc152a91706",
+      "observed": 1797396898433,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.0003983311549615433,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "HN1sWjBmfzBjYvbmFZBHw4xoKFD7hgFPGDQNCV722QFg",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "49d8d185858db0ee6042359053449ec4c3199a11c2267bbd544b6f6182a02038",
+      "observed": 1797396956456,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 5.43,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "FbeAZ48M2BxbY9EuuGqN4G2cAasyv4G9A9SoWbF5pump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "e158d265e9b50aee19919c941712962b96eba82da4d1a7a800e6974c81d5ba98",
+      "observed": 1797396956961,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 2.12,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "9BYFaTuLyNG2QdDBtm4c9EA4QHumyB7wryizE2Jbpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "d6226d3a8c96526fb4fad72861791c6cf053040550e7093ad65decb19b6c8b2d",
+      "observed": 1797396958924,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "7DwPhAaX25d1k2wijbRAqHkjMA5et4NFpoTj5P3Gpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "563162057cd6f0048c235553fcc0200b6d88199b8ab9780f212c190262a2cc96",
+      "observed": 1797397017973,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "HBKNEq1DPQLCgCPY7F2yX8FrF3WzM59RFjdSzmdJpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "7261fd64160ce511d2088cc7833337410a725088e6f6afbba89c8d35e16fc252",
+      "observed": 1797397019070,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "7JmUG1WABQT4RZNnpD6Y4HjmGxa5xopqwijmHowypump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "8ffb2398507a3a2d6636b58c848bd5161b754da1806c6430d6d1cacd39772e30",
+      "observed": 1797397020137,
+      "calls": 2,
+      "platform": "Pump.fun",
+      "pct": 27.03,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "4UfRR5FcetcNGHxGNo2sJpGcJKYscyNTXHrhAY52pump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "9bc196a55235d99f0a2f61bb65c2addefbae44289b72bcea4adfbb79a257601b",
+      "observed": 1797397020862,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.66,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "BpcDbLSgg4FbUJ3gvaTmDR7xnLFVZeE58iNiC8NVpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "386024658e70f8e4a59d2af9c4ef3dbd667c8b193de0dae9c6a5a962742ce4b6",
+      "observed": 1797397080308,
+      "calls": 2,
+      "platform": "Pump.fun",
+      "pct": 0.0059296706577985124,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "H9n7cx3DtaERfxW8Zj2XWf8947ots35qPoLPJFSspump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "810bf511ed0c65748e95bca7d96293e16077e14ccd27f2664007244175af1783",
+      "observed": 1797397080791,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.53,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "Bjgickbt1P2We8VbenSGiN7HtZio9BTXhZPmBHYwpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "53fcbb4842a0f43b23575856b58fa68b5bc7c2a242f5fcb215649ce74712d2a3",
+      "observed": 1797397081218,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "FWSDFmWA3tsm3k63ooVsj5TKerKNaru4pVnf2RECpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "4088493a4afa9a972f10e95407a51afacca010ff3baff1bbba9b351f12c6cdf4",
+      "observed": 1797397082122,
+      "calls": 2,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "8TbfW9ZGWTThGnzqPHTbTH6KpqdWkbZcFuDg9pkrpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "3c6b907ddbcf236b3792ae1140575ca0ac6bce3b7bcccff903797e2183411427",
+      "observed": 1797397140786,
+      "calls": 2,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "HYwMQ9vN639fxWonaMuTBMHwhUd4Cz8cJZaYtNTLpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "ae9f17980b4f8e708a832117a7c2e77f71b9c874efbcd652dd47aa6aaef9ddfe",
+      "observed": 1797397142140,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 41.06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "CioPr7bDUDNc5Zp9fYEpK245DN9K87REVymjA71bs1cc",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "6dd7f643b28b86f5a5ef0a28fcc3e3af5199ba03e64c016793be1b28e2498ee4",
+      "observed": 1797397143099,
+      "calls": 2,
+      "platform": "Pump.fun",
+      "pct": 26.88,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "FGoaFVtBoYdthFj5LxA9ghauA8jw27vFtcBQxbKu99EU",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "42c77739bf9812b2ceaa3053b45d7ca6d5cefc91b6882d6b5c6781f6971f1698",
+      "observed": 1797397143712,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "7ty8iDY4SWNa2hiViYuW2EHP6bXUNvS1xrCu1Nma94vK",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "7d9691f337076eca4b3cafab79e7ced43310f530aee9834e824acfc64285bc41",
+      "observed": 1797397201749,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 1.05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "E4AhJTNgER92uJWqHaFBtFuZSgzWCBdsQFPBbAbwXvro",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "ea314632f5fdaf52b171fa731f71816d02ae4509ad143a77dc81091c78f0a9c3",
+      "observed": 1797397202767,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "GwsWcrtzZpMikYk1C1VV7bamawdWsNQuYN7Miommjhq7",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "ab13ca1c3e00eb7967c5d457ecd416f04be7aab5b021a5b4f368fd905d89222c",
+      "observed": 1797397204270,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.11,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "Cb9kfP7bWJMSPmZqy9wxn6eJefoGhCruhmQrqqwqxdzh",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "f38a25bb778644f72507952fac7a1e83bc06b0f64de5a8859faaa27ebb975b12",
+      "observed": 1797397204788,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "7SVuKeiRiU92Ru5ufxiBve6dhxtMbctpLinYTcoJeFdx",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "08a00f0da86aa277483a0c923a107a06abb0be759a26301a237931ffdde15075",
+      "observed": 1797397262555,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 1.23,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "D7Eom3sqMTBvtUoVsDco27HoaXKZP6RN52KsPAtKpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "36d3437a014685a7d5e38cc06f8bbf9045fb01465c8b0fb6a8eacbd70a9cdfc7",
+      "observed": 1797397263682,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.13,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "AmDH9dLuhyn95orEgXSgSKt34FfnHW1MY7Wztaapump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "640d2f895240e7e40dd632f7539cbffa6658997113bb981ecd593abaa3f7ad11",
+      "observed": 1797397266701,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 4.84,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "9ceLodyZXEeWFqW2Cb6dPxy4shaSRTGkd3f2mmxopump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "fd3ad362ccd6c620e33b1f2fd11f6a57b579b9c38bda3066df1ba4a4e26f324b",
+      "observed": 1797397269299,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "5MLwVrpHB1eDm14UsK6PRUuA7VsBJa67xEdceoLamtwT",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "75a403551fec801e3a5d17519ab5701739184887781c7247f97ad6235ba94357",
+      "observed": 1797397324833,
+      "calls": 2,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "Ag9E1E6FrNruXiNAeBDmwaqd8yY1xVwjzMWbAefDpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "08171babab5d97e258740a37c39d7e02767eea43ed00ad6561ba0f1f5184d289",
+      "observed": 1797397325810,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.32,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "As8iyWDNXTgaJBE2v9iuWc3zcVMHYjWfAYGUh5Whpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "24f7a0a8558502e62f3b68c72c18582d72c1042e360de1d52b321f7503760062",
+      "observed": 1797397327978,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.00045097147194553017,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "6HdtagjtsVDbHrzuC5a21W6pBJPNRqe6zfWE7LKspump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "4ffb688c34660a46c12e4fd1e262921b599b84dd5963d6ca977880e9cc24e31c",
+      "observed": 1797397384095,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.00045097147194553017,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "EUihFDeXrXzQPWYYgc7Mn93RpmjDNGh6h8sMKhp1pump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "61f0a728ab46f3559e871148d715de148e8139955693464f027e90e6771fa407",
+      "observed": 1797397385567,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.00045097147194553017,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "BL3DNzRcUcLBLJM9bU4VbgNnwZH73MNDAophQf9Qpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "9bfa0c1eab4eab3cc8c95d132e0f3514463e08bf293a996cc38ac36e46953fbf",
+      "observed": 1797397386403,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "Bd73qg3WYTV6o7fqNb9MRQHw8nk8PJR4nQLFCY9Epump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "3b2ea8e69ee5a52fd337e364ff577e2afffc25f6c6bd53cc2c3d19bc4b4712f4",
+      "observed": 1797397389733,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "EsmWHwWwVctQmHXHgeZHpnFc8Gc6LncdkeVAcg84pump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "07dc2f9ab0efc92e05f1bb19fec88435f8c406087fdbbec2b678c9d1b080a383",
+      "observed": 1797397446194,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 27.39,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "811ziBSK9NytLJZwvupX2bST1tS3wuP8F55xM7n3pump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "0a1bd18b9cd9c598b70ee8554d1242d194f535197af033d3a97e8df0af0cdf3a",
+      "observed": 1797397447804,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "52VZYiKf8q1enENmzG7U9rQR3LUe5NVKzmKttKrHpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "a11ca1c217164242a38a6eff9b8f37c65a38e740d63b3300de139e9229d9b53f",
+      "observed": 1797397452023,
+      "calls": 2,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "C5NxpG1NkNCB34bxBobw1Li2sQDPR6SCLTFXPPApump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "8392a6ff227eef858f7bda666685425b9978b026f4a206c3189a11342c625fc9",
+      "observed": 1797397505360,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.56,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "65EvHXzEexYYhVAecdWv4Q85WHX4VPVsTEdg9gmJpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "092c3277e90f7484c7a9f3670b395124dc34b9106ad145ac29668afbb518cc3e",
+      "observed": 1797397507587,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.35,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "9QinNX5Q8f3b8K8XdPWD2MEmTC4vNNwWSCPK2oshtDPz",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "4e5023801e49cf061d82e53e163e832ed3d9ca5cf349a3a1157c28090e6cc7bd",
+      "observed": 1797397508417,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.11,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "3xFsi1xfQmUrKJjBL6EZAps3G2YGn51DR2EnY3JBpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "86da754b7665468036628103b7c1218bd49bb985765a897f4495c96028bd2910",
+      "observed": 1797397513274,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 42.24,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "2qqqi8AuH9WMGRN5FUPAqkHGjAU3jnvhsQ9Lywoypump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "aea4fa3c19ec760c813ab85fa63e42cce722aef41cfca9d7bd7db01221520328",
+      "observed": 1797397568455,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 1.71,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "GmYiuFRiiA7hsuZS7ZPq7vnkFz7FFaT1yUE42xnhpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "dae46ddafef5420f5a52e8464a5f8d9422e2c87ce4a4e96f032a5c4acd8fd3a5",
+      "observed": 1797397569334,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "3k1ShnmJh1rPT3Uw4RRcuK74MsWt5gkGH9eT3fqWpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "2f2af4ad4eff2f5d9701aaadc9ce0368241767a35b35743a448e7acfad0a237e",
+      "observed": 1797397570361,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 2.49,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "4pciVP4pqxyuDkJ44ZmkpZsGc6y6EE6QR8LkeefKKUyx",
+    "hint": "协议 1009",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "8f16093b9a6285b50caf1703702dab12d99eaad0d90659051541f96b1ba9a55d",
+      "observed": 1797397574370,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "6otag8cCgNZn2YWs6JzJdkdSudfSE4tLA3bixL41pump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "cec1ce19c31c674cb20e15388dfdb1854724974a2ea1b6c0ea6a7b3a7aff40ec",
+      "observed": 1797397628535,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 1.49,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "HTcbcJnYxF3yM2kpMwX6nzmLVdpV8XqsG3HePjhNpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "75330ab0989fed9638d6b26f417745dbbad452920772d3a03795fb6142d188a7",
+      "observed": 1797397630567,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 15.07,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "DerU2bxYFN3aVxnnZmjnyEuW6qUyxjkCiBotTDuppump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "2f98aa830fcd46198854dd030bd98abd7d1af518473e7377da8d3d6810de75fb",
+      "observed": 1797397632947,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 4.09,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "XMGBNX23ysxfqv5FBCBvvKYSACsmWfukG3WLVonCC3t",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "07f775288cbd4ef37308ad12d9ddb7cc40f3b133f577c938876f8f40d60982fa",
+      "observed": 1797397688501,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.63,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "HxR9AxdmiFEYgL6ZkvejaUr3W5j8GSkh8sGqRkFLpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "9d070068f455312eb239ad641dcab6d9929f3b1c53127985b36475428d58322b",
+      "observed": 1797397690770,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 4.19,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "5LUDLfFZgvr4tWrmD6ZKZj2Y8sQA9WK8YFkkcQ2jkrV3",
+    "hint": "协议 1009",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "b5bbc0dddd32a11894b323b9c9d71d9fdfa7e6024abd4352bd84d4bdc9981253",
+      "observed": 1797397691681,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "A6V5YNrSD9CGoPyUZso5tuXyEH4nfthGmkiDe6LczRZg",
+    "hint": "协议 1009",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "a599ac67d60a19038ceb9b17e4176849182221b735dbcf69c97e52a1dbfda034",
+      "observed": 1797397695391,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "vmxmziUAdRHsdkK1SyquatMAs6ZKGohaf7uDCbCpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "2c4c3f7eff137f1dd94b69e89ca828184049650c60f5529acb7cf7e65acb242c",
+      "observed": 1797397749402,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 5.17,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "GTSCsx2NkLCgzCSCazWmVxWTwD55rZ8rZoswLx5UxeFY",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "1b594b5f7492d2e287b506b1fefb0e0747b95695dcadd1527ea5fa6128012c35",
+      "observed": 1797397752237,
+      "calls": 2,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "D3tKgdyLxhi3mrsQn7SRSxLsK1ti1cGAudBfKThUpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "837230661fb943193dbd411bb824350a072e824524c7ff07275e27b993faa3b2",
+      "observed": 1797397753990,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "9vFLquGhkQtj6G2g8W5fRCsJ4JjBfBqahFnQK1nPU3dN",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "8c229baccb0acc85f8da4fc97f933429ca81b056dfbdaec7ff309e884672a8eb",
+      "observed": 1797397757336,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 97.05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "9DNCEtqV67J9NK8fG8YSQCpXzigB1EzXiTcPWr3ppump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "1ec443b47464c1143f5264ad4175422661f5cc405e62d9a88a5affe1b5101ba2",
+      "observed": 1797397813084,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 1.4,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "2YfePNK8988yeJKqbUz2jDEfk85SEfrstPcYqYPMpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "3d4b9748cddfaa157e0c099968a48cdd086d24b60543b7084d6827c0c68982e3",
+      "observed": 1797397814027,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.73,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "CpwcrC6iyxXpBy8Z6FyA3BZz8nUu3we4cvHa3u8Wpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "c5f30dad8dd13b5e50dc6c3d321f02f78f0597b0ec6c55c931cf1655fa2366c7",
+      "observed": 1797397816221,
+      "calls": 2,
+      "platform": "Pump.fun",
+      "pct": 0.005954399820199218,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "ATi9N7j8TwJDCGQJeXNQxhayqPmUU1uX2TCoG3kCS1wL",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "391cd8dcf331bae56ee6cc1ad3ab2888b6d90178a82531ba4c74b3ec5f9afe55",
+      "observed": 1797397871437,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.09,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "BvujdKoaqFvdWAetZstJJ6GcJ1b3fQLjjrov7uQRpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "d169dd9de8d415f3a57eed62951e9c1ab7f8843052d256117baba38f1ef9b975",
+      "observed": 1797397875151,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "EK6iX5ftVkTqxMxaSzkwsZEp3UE9q5PyESG3bNjCpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "cc45256d60bb73da45f4b917386668967b60199cd914952cd3209b8e571dc5d7",
+      "observed": 1797397875933,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "DDhoudWnKqeFXdRs5MtGs5WxNDSdJiwsQnbPdFHpdnRH",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "21fb21efb699ed6c53821dc8b796a91f3f3f5c4155786383e0ea3349953e64d0",
+      "observed": 1797397933300,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "2v5qFL9Sce3PKH4paZuwcHqqrJaAUw8ypvJs2tCVEg8M",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "22a9bbd45004758d5582411a61bc2dcba7a1b1606e52d66df676bd474b66423a",
+      "observed": 1797397935892,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.04,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "BZonG5GHGppxKG9WiMkp6g81NEZQR4DmftJVZ3fjpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "0242a7b082181b13ddae7070fe9c984f1c0677d744c3ac8f88397a1bb7fdee24",
+      "observed": 1797397937979,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.65,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "AJxbp7TgUkhNFap8uovBvpY1YE3ATNYFoXq61hGSpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "f0c8c53ae54d4fc5c303f662c4838dbba259d62aa5ee676fed60b0fe06f0fa86",
+      "observed": 1797397994413,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 3.55,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "BCmP6MC3QQwQQ5BjFTrdxpkKezo2UNWq3fM2MTGvpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "51dcf1661b3b746577def81293e151b84b78a76c7a9b381f79e1c73c78440944",
+      "observed": 1797397996451,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.04,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "99idDwopXHZYBx5c9apVkURjjzxyhyy2tX97jFT2pump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "8d886836ea1fd2cee7071ac48ba0a3dfe0de87964cdd6038e9ba87b0b8d211cc",
+      "observed": 1797397997909,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.24,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "H7Lp8GLyoaFeBytQ8LPZMpYsZFgTABiUqEYTLyUFZesv",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "18a7f4b4de7b5ab827b3fd2baeeea52e1f98345eefe51d9e985f590a92a935f0",
+      "observed": 1797398054711,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "GUcgeeLU5DXpqiUUT4Vr1a7wQwgs72TWiX8aEyfEpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "0dcc1a611633bbadc204d0fcef511bc0fba3dcd07716444c0cffb45e0f6d7df5",
+      "observed": 1797398057396,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.98,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "7jMmsF7ciRcYLgWDdb39p8YY9LuDQHtyHYiYXpbRpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "881ad4a3879d5680ef3d2cfbafc9b96e3d6a89a945dc1e1346dc83e95e3f1148",
+      "observed": 1797398058871,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0.49,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "Gj3TDpVQgTkURm52PvZYmCS9tRDgdKSCjnz6dkwjpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "ffd98710b3d73baad26ad68f9354d212cc3a5dc48a56ff9941e3b301b452990e",
+      "observed": 1797398062445,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "DM5KciTzESdHExbkkxwDJHcwvJyGqQUWUPct9DF5pump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "3f8df1fd6c4be541fa6fdfef90e4a94a4d9b2819d59e5415a40cfcc94314e033",
+      "observed": 1797398117332,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 11.35,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "FG5j62sehY1xDKgsapWaVSJXJWhvGJD7V8zTyTwupump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "8e4a397f636d60808f4b7a72c2bd1b821a5e1ad81f34a84bd7be87a3c61dd2bf",
+      "observed": 1797398118898,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": null,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "4ihiGjaZASJpnUVtJKgSec9caX1VHJgMBTBGNuJApump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "4344996dc656904d21db7244b635a37df3bd0bb2a8712e25c12b53047ad75a64",
+      "observed": 1797398119944,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": {
+      "sha256": "669cddd9c9c554ecc46b14a22bf121a0b7f1d1f86e78584925bab23b3573e7a4",
+      "observed": 1797398123324,
+      "calls": 1,
+      "platform": "Pump.fun",
+      "pct": 66.25,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "solana",
+    "ca": "4wCgqxKGbwU9NmPkpuRrR7Mp9tWbipHT362WGj1Mmdi1",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "AftvFDUsQMYBjdLpUKdNVwW5bYXWLkumxZhaRrALpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "EV21JakPvW8tDtEgA4yp9WBTgXnRXdyNjMY9KXWvpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "2crumgB2j57YUCceuTyvz9vhAK5QEUX2TpmfmPEwpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "DXWSWnczb227ttJxmDyZeGNYhLmGiLAHfyfnvp8Mpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "Dfw1SZqUff6NbUUWit1ArQZbhU22vyDUMK7xRQ4cpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "4vjdgXstQRgB8WCiCgEmyBNj5RKG1cRJyVURZpHHpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "5x61LvYHjfS1ZjoCBJTsyX9ugCzXEgPNMQSro8Pspump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "3dkcirBkz9gB4zxojCCoaQG2tjL3UvhUSRryygSDpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "2L5uZx9hVEPfNZHsRpDbcWHAKJvjx5wBkrX1mAJvpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "7CtBR5D4h2nLvzm2cBoH7rJA9HBbkzrJJrWJeF4jXZKv",
+    "hint": "协议 1009",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "2eDgVibdriUw556tVpKDXrEPmsBGUPkxkcvXko1jyynq",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "27VLREQAEoTAVq8V8okZrxEoQABQjZ8sdccWbYPTpump",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "solana",
+    "ca": "GdRRLuxWQwc19aAzKmPr5K8qGUSB96hsNQSeAuBWLsHr",
+    "hint": "Pump.fun",
+    "observed": "2026-12-16 12:50:41",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xa2458ab27917dc23683148a8159a8c61f2cf7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "57ecd3b11dcb0f8dcfccae4db4e6bfb22039c97fe287d21630f315832c0f22aa",
+      "observed": 1797396712373,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 8.6567426599e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xf6a50a8a60e822a8f49a714c4edeca258b27ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "57c5c197d9ffd576c7ba5c948dd577ad69aa3bd046b7ffd4168107ebf09b9397",
+      "observed": 1797396713660,
+      "calls": 3,
+      "platform": "Four.meme",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x04792ffbcf8b5ac56f94efd970d8c18ecc45ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "a4ac158140cb82abf3a6061e980ae599e196b56091ad8c743f0ca0ccd8a0e107",
+      "observed": 1797396714576,
+      "calls": 3,
+      "platform": "Four.meme",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xb0966efed4bfedd09f679e9804d40b739c94ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "82e52d4ddad251ab20b48bdcae52ba48ac58e889751cdaf1419eb568fa347011",
+      "observed": 1797396773681,
+      "calls": 3,
+      "platform": "Four.meme",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x568c3590bbc3de79d95df239d544cd0417507777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "a38cca618dee5c61c01f89444a00d290e87dba49377365a0e9ef0140c31cdf76",
+      "observed": 1797396774923,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xaa291912ad264dfe8ff65349c9550817357f7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "0680918690a734b6ed4571e964475b1f596925c84227a0c94bf954460d50bb07",
+      "observed": 1797396775300,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 0.02,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x1ef2e400eac2958618d1e1547092669d9b597777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "dcb111ced76c9327cdd27cb5151a599a88049fb52322a59d7e9c1b15f200dd69",
+      "observed": 1797396834658,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xdcea31ebb9e87f94f7d706caff82bb5a34baffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "883e57ddb5aa54a67f86ee7050c00048d6e2d797e1c44bb7aabbbf430c67dd73",
+      "observed": 1797396836366,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 5.1562174711875e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xaa8572aaecda735852f877a1997be847195effff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "471658cf9b8a5cecdfbb49fe7e47b8beb66f348366b34f55b671feea2c8c1b14",
+      "observed": 1797396836896,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xd23a28cb04c1a825583db1abedbd7767ed45ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "effaa6a46a5a15fd9a1fa12b9f2014d763ac9735eeb7b656afbd9f5bb187a627",
+      "observed": 1797396895061,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x5fe26a0a766c5518cda89f275de8e671dfe9ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "d296a7eb712d89f996d94acfe08f803b120d082dbdc7e06769f4cfd5b20e9438",
+      "observed": 1797396895926,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 3.7534097484e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x6c5c0c01f6f01e95d6ae367770dc46f9c9b97777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "9f5baeb936dd4b7588a103118c5112bea08e71310fbc7cf0aa80c44b0fb4c58d",
+      "observed": 1797396897405,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x3fcfb62e8da0c922f94bc9149616f63c7f207777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "094a36a9e23c9917763ad6cfa6774e2697f9e53e59946aedc721b046cd42b6a4",
+      "observed": 1797396897935,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.39945313817e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x31af979f120773956e53fb01967261591e637777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "9e81df050967d347e1d5ade342a2354215ae11b401e577c4454839fe52d6cc02",
+      "observed": 1797396956018,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.36179119773e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x3bb286130e365283462fbd7bc7594898edf47777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "29259196b3bb9b769b8f80a6db42bd2278d96795fda65da723e98562c31afb86",
+      "observed": 1797396956815,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 5.2e-15,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x19b4a6163427c8b80d72d020e17fec44237f7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "0125e6ab66be05f045112a32f0cb2925d95bf018c94f8791c26e3948116eded1",
+      "observed": 1797396958778,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x9df7f7c09a7acfc8b3deaa0cb595fbe809747777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "c26d64a939b177f399f10506d25758bac0da5b620fee4813ee4c05fe26908e47",
+      "observed": 1797397016992,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xc36d2ea3c97fca6789a851c4e142986e9c78ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "4b1d95e6f9d5070a44a70ce43f0954831a5d9a9f863283f9213bb3b38759d7dd",
+      "observed": 1797397018666,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 3.196867680075e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xd2c2469b24ca6207131225f3b0c28be4e6637777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "5e4ed8aa781e7b27557b09e3352d45b1e47485e75665d0d3e76663d539d12bb2",
+      "observed": 1797397019776,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 15.67,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xbef1dd5518635ed7f604fdbcee0f6a5a0d36ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "fe29e3d903778395c69de435ba15edc394ed8e5d4c4cbd593c129a58215a4d25",
+      "observed": 1797397020645,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 4.9292259501499995e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x15874892566c795396844b9415e66bf560207777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "fe2456fed78fa7e09a889e2b9600783eb3d1dd471261cf0a6801007c83d7ed8c",
+      "observed": 1797397079448,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 9.279767029e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xec0d4feec0f41f04a149e4872d0feb2507307777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "c7184ca0fd83fcdef6a557387725d4a40a05908ff7ae21606acb4f9e4459e92c",
+      "observed": 1797397080568,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 8.6620282654e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xfbc15cfcf5080226e5464873a48b845b50057777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "7095b58890bb4fb7cc2b598008769a7d3d1d04dcd0f49eab8932f86c772daf9a",
+      "observed": 1797397081083,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.05566575527e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xbe4713110b621cf9b40a6f9780fe06f258207777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "9b622c5a4b43d2a6e91c8d8d043b5641bb832e6a4cd4e4d006a1ca24d91e362c",
+      "observed": 1797397081649,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 9.6485066199e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xe2dac29eff081946a07f74c5c9ab2cd3ca5b7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "6ae208dd966a6665af108fc50c43cca87cf197eb118aa18e5552fb9efe0bcc67",
+      "observed": 1797397140094,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 0.02,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x41abea46427ebf4c6293a61f35792a1997c07777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "3085043c488f7140413ff3bbf1723902532d579c219fd8db7168bb7760e4f900",
+      "observed": 1797397141978,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 2.18e-14,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x3296884ab4c596e1f1d49a18637857081d5d7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "972706d927ed37072a25f7ce1f20e440fb63fda46d49672af7327aa34de12c08",
+      "observed": 1797397142813,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.37709695346e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x90a2b5816aa24cbf9f743f85c24de3716ee77777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "ec2358a3792a0c21ffb6395e3b226222995dd84370b52396b633955c84f97ca2",
+      "observed": 1797397143557,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xd49c8b475646c1e5d8306450b4bf93eb37087777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "bc06bd928fc472763633f5546ba4111f0b736c69714a165ff8af3cdeaef8ebcf",
+      "observed": 1797397201098,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.42861225349e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x7718440bad11d08ce06c4910349b784b0204ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "7261a111ae32d111d42f8bfe6a681e184e609ed78b909e346ee6d21141da1d76",
+      "observed": 1797397202643,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 4.6966628111125e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x7f184020a511fc0e64175b0494d64d991ae37777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "18981945044bef4794cfb0dbfda21bd737a952e8825fcc5caa5b3c459bf9e35e",
+      "observed": 1797397204133,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 9.9024353118e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xf366af4d77f0d0abaf9f342b28b1631591347777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "9a3508c0488b835c8726d0896389f167df048c31c16e9132046cc18da9cb0a5c",
+      "observed": 1797397204641,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.03342642611e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xcd01fc81e269209f488c710707d11a6292ad7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "51889bef23b5ab9dd1fd21919e225d1c2dda17cf3bda430772f25ae9a376e0a0",
+      "observed": 1797397262202,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.23317737783e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x12136f9dad4a1b187faaf3a775eb4c6debc4ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "98c858ca6c8ed807f5fff69f5f6b2b02a163f4e7f4943e9ac57962f8b9270d19",
+      "observed": 1797397263568,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 3.408406729125e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xc53191a68f9f73b715819e672fb3afae202f7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "049facc15f4e7c1aae332decbd5ba91e92500b94269e8036ecaebc2641196121",
+      "observed": 1797397265104,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.02789866346e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x18a37dd86a0c0d696382f5e2bf5ee0f2c733ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "9dbb39864b89496f14880a69a38b8b0e50000d54b1abc67ca590f2ee5ea327c1",
+      "observed": 1797397267652,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 5.1520903526749995e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x0fc130f083ba4985ba61f1ba3ec73dee68717777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "a47216c405992f8d3e7cc75b0c08f032203460cdcfea47c90050a64f92c1799e",
+      "observed": 1797397324446,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xc80f499fbf5e9dce79b691733b207e78d3c57777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "80093bfc63b4728f5d76da4f22a9eeeeca21d88a513cf8922cc9016ab55e1789",
+      "observed": 1797397325682,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 9.7453521246e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x06f7861aae29c02208d5bb33e78ee34c8bf27777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "9d8ee1112e406c8d8a84ac4f1faa583345beb5ffb882c75c897f68c00fcfddf8",
+      "observed": 1797397327845,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 9.448258193e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x9ae46210797684af4d71ed07f2d5242954167777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "8f3dbfedc1a976f833e919a5f98e2860a351f9b0566b14dd965cb5597937306f",
+      "observed": 1797397383667,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.32969813518e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xf0653ed1b7939977bfdd1561fffe118080c47777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "f9eb517e24dfea9e5f8794b565120948ccb1962958593330cb5d1e8e5d221232",
+      "observed": 1797397385446,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.13499813386e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x8043f181e12dafc221148dd3534f24b802d37777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "dec21af23624f95dd2b3fd0f89a46dc589e11aab4a92a577602250c933153782",
+      "observed": 1797397386275,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 8.6155865967e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xa2827f7c787a01495a862cdab7de265acfa97777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "ef1cc885415e43730f9e110fb040c1722581828e1bcd9a6a30a0c89f0a232e34",
+      "observed": 1797397389619,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xf79aea66433db7833b22eaf1ca2f9a68693a7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "65ceab843c74dd79a09b01d46805a88438d035fbcc6984ce718dff1d90686ef8",
+      "observed": 1797397445577,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 8.9210451841e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xc2d502fd65a5ec59f19a1ee7cb35c2134df97777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "9cdaf8639e8fa5f956a97d8bbbf7ab48979c18f5a4350e0b89f43ec2a5ce5c6c",
+      "observed": 1797397447284,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0.23,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x4e569de3f62a5b0ed77e95d5d03ddbd797ff7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "204b8bf905f3de4344a502b16b9d2c78b4760acb655e444eb4002a564f142cab",
+      "observed": 1797397450741,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 9.9518793507e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x61736998379a8456d02d8fd6523c50a1d3337777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "a541cc0d0e8512011841521ebc3ca1bfe0230bd75ed6e4ef769a742db20a4f01",
+      "observed": 1797397505114,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.35785611809e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x42c430a3e57de95e385c30d53901fa47e2d37777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "761f56fea14233e2776e5562fcca773447c68bb24da75b25baaafc1a491eb12d",
+      "observed": 1797397507455,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 8.4602808403e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x42e3401fb1aa815a2125896a51d2e5886d4d7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "28f858b07f04e739971503f2358b7788e4d5600ca2a39e8ed5cd8b776150406e",
+      "observed": 1797397508307,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.09397066905e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x0427949d66a6b63116d3a942f81e571faf557777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "fc21b7a92824dce73daba551cbca906ff0e6da6349375e67b78872e8a96ab3aa",
+      "observed": 1797397513153,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 2.22,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x22ce41fb1e4b23747cf8500762809abdc5b17777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "7a6f3f5a3e22c44cfc5193d56ae055a7e772a8fc11fe7da0076f6a4280e963fd",
+      "observed": 1797397567228,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.36370688569e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x4bcbdee82b01c760b7018314e3e68b2cd1a37777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "dc0f38ca4d05d56fc3ba484658ec2583856e5ca16ff06376079699a85c06baa4",
+      "observed": 1797397569114,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.22632439608e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xe7519eea972150c7861e375f793767456070ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "b7fdd6c9eb59d37a828653a1b7707ca1c7c9ab13fc84b4b7460de1796cf0a8ee",
+      "observed": 1797397570112,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 3.4117365152749995e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xc383562d7d67553450933fefa57c93cf4cbb7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "b5e31bbb773d1525db5d94be12d51485f3f319ff673e689b774ae677e0426a0d",
+      "observed": 1797397574159,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.19030890073e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x63b3a339b2d895a0764331034a8d132e2c2e7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "04ee9313d133c2119964c4b61737bfa13f1e478dafa5045bdb0594128906b521",
+      "observed": 1797397628269,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.29556404479e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xf7045d82f3407ba0afab75a31d8abd09dd7c7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "b580456b7d4f08690ef6106ac9d1429921d1c0c2d2690219943d5dc333bbcf29",
+      "observed": 1797397630456,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0.0009779219802142,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x5e175aa4f437e8a21807ba836e43532bec6e7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "3cbb9d219368faea74ed751d25ae87630b21d125fc70de867e4d966f895d2202",
+      "observed": 1797397632832,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 9.9024353118e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xb3de915c81d6cebc7fc35849c227ffbe068a7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "08d8b9c51f3b942bcc70af5d4245e57ca3b93132cb1762aa938c842c92d41a53",
+      "observed": 1797397688106,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.29986404865e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x1b53dc3dbfef440e828e23c164306a0f5c1fffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "0e14f6ba38737350a5162d69a061d6c0266f7ca0cf6875f41b0beed6e1092aa6",
+      "observed": 1797397690579,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 3.2177547586625e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x77d20e2da870234ea82f946e160464475693ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "2244fa5c379d5c4ec048ee8354d67d192f26946518105b1626f3d5613366c9ff",
+      "observed": 1797397691455,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 3.512099304275e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x54c507c324be2bb26673cdbc2714a64ef6807777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "ab94e05bb1bd04063a01754ce0679246128145ef4e550ad7c5726df26956b1e4",
+      "observed": 1797397695170,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.36063340011e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xa3e67d487fcb7088a6cfa72d3df612277e7e7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "f1185de40d82f1e5ad7b5689fe1a1b515e95bd761d4776491b902ff9793d8b39",
+      "observed": 1797397749120,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 8.5948890114e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xcd40373a99cee55fca02965b56f235ee39777777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "17a00ef85fd25d968e0de3ddea193b91c41068b007f1ccb4a87f7bfad016cd98",
+      "observed": 1797397751999,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x927714da1ed4bf63b8ddf8160923456577e97777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "3a2d8bd7ac0851e0a517c815274132834b2b939c539174ded6c013f7895a5a93",
+      "observed": 1797397753817,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.32116273987e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x615578d07f73ec8d115d99c8ba98282167297777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "f63ba9a99622778b081445641c55b1c142f8d3e22efc324673ba772026a661ec",
+      "observed": 1797397757209,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.36525166054e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x7e9beb365cb8f3b8e78894a57af20e5fee507777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "84315e2048cd67a520c4d5f3f67ea3d0b5ef991622fa9986fefab310e5712126",
+      "observed": 1797397811224,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.04759936648e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xc4f73d5892da77eea4854cf8e27d8137e85a7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "5ef27223a43773f083e76a019c7ab73464097f0abbd82d8c96ca2487d8117242",
+      "observed": 1797397813887,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 1.11,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x1546e9a96f1a94d6ed1fc38653d300c4ab5c7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "d1fd3e2d91bfe5b9a1a7f151d89a0d2887e1a25ab07827152a11002f70d0ded9",
+      "observed": 1797397815879,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.14407465591e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x2addc72cd1802694b5250a821124f66a2c8fffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "800d7eca52e486d73f858bd75032472020839ef20df2a59f79356308118b34b5",
+      "observed": 1797397871127,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 3.4117365152749995e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x5b6f200075de564b81a03b4921e8e7c078227777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "4e9c04bf8bd2b42baab0c816c47252d6ec0947758e47e7d95c8629f95d888b3c",
+      "observed": 1797397875038,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x4ddb977843418d80c159bb2202d491cc15037777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "d2a3220d22045bd683379c3ba7e04b5229c854d5ed2ffca3ce226208ac7de9bf",
+      "observed": 1797397875812,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 9.0402108454e-06,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x5823e32a9246000432faa99040196f9ae910ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "792a0b0a22b3b525dcc0235ac616a1d11863efaccaff74a9717bac42cc361aec",
+      "observed": 1797397932189,
+      "calls": 3,
+      "platform": "Four.meme",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x562d3699b0275915c2af6f614a2fbe08320effff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "288708b4d378172ef73f0a3bd500079e0ea900c03f601b67a8c3a25571fbc8cb",
+      "observed": 1797397935683,
+      "calls": 3,
+      "platform": "Four.meme",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x543e0b48b6bd0c368e46f171467f45fdecf07777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "1eeec1fb031023121c4b0edd07664250183f13987acd9f6bbb76eed1b8819583",
+      "observed": 1797397937863,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x3eca1e9a046b1203530548ede903bcf00f3b7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "b1f4e6af7c3e79cb099fff16b8aac015fc983c915fa21979e20bae2c59d88b2d",
+      "observed": 1797397993244,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.00623740414e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x60e05e3d1177f21cd6665238a1a6162051457777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "e914840749c54cde4b7bb2fff26ba55fb27b1f56b97d84b2bf05ff3f55573304",
+      "observed": 1797397996328,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.29055342486e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x1354b794aa546b0c8f37aae804b8964d0bb47777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "aebff9dbd51911c1c41995a7d9e32e3037f91d1ad184f860a254a41a22764184",
+      "observed": 1797397997793,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xc10792d53beca7abefc07446cc9b006510547777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "12388e6af75fe240b6071bceace2fb1b0d7684bcf90d0027bf6d787c18ef250b",
+      "observed": 1797398054201,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 3.88,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x0519e37a08b8d0493a9ddec40add1f6725867777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "b85b0d50d200bc0a065244e5c81d30c9484468587de75ce0cc67e379a47e6b22",
+      "observed": 1797398057276,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.41727902191e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xa7d34ec1622c7f3ba459681e08d4f0f3c5cb7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "317fbce90c5f0930dbc7df6aed7360ad5ae4cff845b40a823434de49effe91c7",
+      "observed": 1797398058758,
+      "calls": 3,
+      "platform": "Flap",
+      "pct": 0,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x50e40a75a04382f384fb38ccc4c012dc7d61ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "b316e2df7a840f5c4eaf3d8bdc9475e8abd32508f1b0d6b7dcc6e91ffc2c80a1",
+      "observed": 1797398062306,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 3.337145039075e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x4d98d4750f691e78f07ae068a92a2917ee2effff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "13ff3bbe3e3369c13d915cdc06272d379f2c31a0c966599d3cfb9d96239172e5",
+      "observed": 1797398117027,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 4.7813954601374996e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x7ded4f6af7e6cca91f2d7f6f9979097f7d967777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "97d53eb64d67e63b5c0cc8826e3e803b8c3b46550775d545a758a112b0dcccc2",
+      "observed": 1797398118712,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.29213404218e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xc5212cbb79f7edddc6429ada5eac38e48acd7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "a61e1faf102c9c4365624ec96c35e66828eee128cae8f27d36e73467d5c30a0e",
+      "observed": 1797398119763,
+      "calls": 2,
+      "platform": "Flap",
+      "pct": 1.16063074514e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xf124e5b736506da428d6d86cf7dc6fe7c3c2ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": {
+      "sha256": "3330546332f506ce263ea0b8bf44a60d61e46f321d2c60b3fef7dfdd22776a8b",
+      "observed": 1797398123204,
+      "calls": 2,
+      "platform": "Four.meme",
+      "pct": 4.1003752416625e-05,
+      "proof": null,
+      "reason": null
+    }
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x4aca1ccd4890abc43655db834c917483e2147777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x95f078278dfe147dcb9c06165e181dd75f767777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xa2634e312daa46d2f15b1163c2e3c8604ed3ffff",
+    "hint": "Four.meme",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xaacaa1b76400730f5df0a79f09bec50c75bf7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x65705b1c9fd5a151b68f60efa9ade3329dd77777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xf6982dbb660812fbdde1000ca59ec02757057777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x8d007871468c67ff123e2b67b35e946d2adb7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x63a81ffa60be0412238008b52e847ba9f19a7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xf34385ca79436a12ad9002b8103e3664e9d27777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x31d2e276b0d77a33496eb09e84ab600305ce7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xd55151b83f09d7fba2809a928ec78d6c62ab7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x45817d537733ce64cf7555cee49defe8f4b77777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x5d080a15f7254fa46e597b2fd3cdf98ef2d57777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0xc8fb5cd72a99661e148d044fd13210e8e34f7777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "bsc",
+    "ca": "0x608d32126ffa6d9db27cd3f25278f298e3267777",
+    "hint": "Flap",
+    "observed": "2026-12-16 12:50:37",
+    "baseline": null
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xbdfb8f809fdcde0fc08f8fb9e64b916200de84aa",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "8a7de47d4e87f2742d89ba5a1dbe50095edcefff1e3e62e0d5d2e2e3951dd938",
+      "observed": 1797396715137,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xe05693d85cdd085e0f6f905c9e832e8f3de16117",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "faedbe139b93a657408e48a7fee96179a968bb42e99331585d64aef274b38db4",
+      "observed": 1797396718394,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xba51f907065d4423cf53a044370f6a6fa34aae45",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "17f2aad02600b4b380391c8b97274841bdf3277f2056200d982403d569cf5933",
+      "observed": 1797396775506,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xffff20c1bedef3abc3864b4f35a8ed6695d24e2b",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "dc74770d783ce0807eb54bd6a38ea476ab1bac2b9269cf446cf4fba5595cfc7a",
+      "observed": 1797396779328,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xfcd0ad7942c1ac1fafd58febea4b2c9430b8bedc",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "2a5b4d4acefdfdc189cf69cb75a4402e4da9a137516282479a7b32e7e82678f8",
+      "observed": 1797396784175,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x90467197189e9069c62a56828ed55d3f1313385a",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "0a337cc7bf728f5529e44838d1b6cd6235a94cd42248833fc3dc0858a3efd6c0",
+      "observed": 1797396839315,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x76348739b4c6f91d2b6eeac30541bb58fc84ab53",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "b77266a641fe29d227a962534d28a3889da2dc42c86589e409543fe3f79dc6a0",
+      "observed": 1797396845037,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "b3f8c229f834180b3ab1a8e4ddfd22ae256b83f6e3230df8fb1b22db1dc4cfdb",
+      "observed": 1797396903834,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xb032a9fe75ca62606d15bb095b385060860e6906",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "ee8a16a13e30dffc9229d7c98cd60eee4bdb2f841fa26342fdd805a4a9823f7e",
+      "observed": 1797396909957,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xdedba838ba3c3ce791fd96cddce89d131fc8b503",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "cdbcb1c55ca21508b6b39e11bffbf43c33dd738d8f726187dc1db575843cdf11",
+      "observed": 1797396913195,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "time_unverified"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x1bf15de67598e3b07ecbe9f3cc3436398cb8c3c2",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "94870e745da9885be82018a7eaa6588247c0134251e230f177cca680a5cff922",
+      "observed": 1797396955805,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x3ed494ac92cec8b567b9b4ce535720f8d4f0297d",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "d9946a6b2a0057087fa366070cf5d192e37725f4d4c9b355b07ef7627a9ed941",
+      "observed": 1797396968857,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xc610715875f78c8c64af10422613294475aca706",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "dd19bed018e2b2d4800d36625e81c9e880f64f67802bca1c62ca2cc0d8c77166",
+      "observed": 1797396979146,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x933d1e8c7811b44d7d11018625dd3c52c77b0b7c",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "89abea099b6fe83521b94830b050f542d4cf203144b647eb81e0c97c64f23b8e",
+      "observed": 1797397030473,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xc5bc1736e062a0c5da53720c0f535f6d7c05f9eb",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "12900fb465ddae5e51e3f22f240d4034c71df15650acac3174506f543de7f565",
+      "observed": 1797397036716,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x020232ba86ae3b3e7a98399286b912092e643a3d",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "d8c2ee07965e501989499966890c0c0e35a6ee79eaa432919691d8ffd0bb3da9",
+      "observed": 1797397044117,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x471bd3f9fc22be16bcd2c5938c9423b1b23ce28a",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "361e230373a8dc4548459544ec11abc954b6152c7de05a8e46a68cd7e93b5af4",
+      "observed": 1797397077487,
+      "calls": 3,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "time_unverified"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x1496c7f778987c7fc07c216d94bc04d6c4bd948c",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "2b7009b399def51df6d436eb61662cdbc59f6c5690ea7f5fcbf00cadf8deb8da",
+      "observed": 1797397090645,
+      "calls": 3,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "time_unverified"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xd778999fc416a9f9efedcabeb9d8164d474c86ce",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "b6f14538a8e3d3c23e1ade4f4b96545f644fa26d5cb2e2d34d432ab28bec7b07",
+      "observed": 1797397104952,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xbc251340d491cc0750afe3bfa032b0ae500551d9",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:50:42",
+    "baseline": {
+      "sha256": "9ed1ccc1024cbc57c82cd99c24f9fbacf7430fa85583e0e54f212f9dbf22c19c",
+      "observed": 1797397138847,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x130572e190bffb39f2fe03bc3a072246d2fca2b5",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "203bf76d787b7c5d60f95ab8111b7d56f7dee1e4088a7a657291ea844022abae",
+      "observed": 1797397150311,
+      "calls": 3,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "time_unverified"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x6a3502783bb2fd54ebf88b98a4ecc321d0a474fc",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "7aabf82f84ec6a7b5737db51fe94a1ed169b001f5870d510fd244d8e0ce502c4",
+      "observed": 1797397165471,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x6a3ec8270d166487bbbedd783935b36ad0ea9e4a",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "bc935328f032960c8c60e24a5a98ac7410f2e19d3bb94f323724f217cf326f26",
+      "observed": 1797397205821,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x666069e66742fff97fcad8e316df11f2d61b5ae2",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "0cfe6dc999132e6b73b38c232fa093bd188925c4d301deaef7d51724d3ad6d81",
+      "observed": 1797397217243,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xa0cfd5f67dda4f5c35117e114741083cb59a2fb0",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "7fac021fcf96a3766a7cedcab61d9c1ca519ced80b2b2d9e8d0976f20e2e27c2",
+      "observed": 1797397223408,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x6b08a75a09bbc4761ec2e8b128a8d423dcef2f25",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "990cf9ad19deecde6e83dbd4154de0284761542444b6d4cd0a4b61fc42098f1b",
+      "observed": 1797397229596,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xab06c532c5d13556664375d5e0966b6a9bea59c1",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "10c45f315f21d5bebe4eaf633cdd5c253936528193f9ccdb419bc89bada6452d",
+      "observed": 1797397236188,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x812b957e30a21173240f16190818c505eaa8578d",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "b70fbe3886977fbea1d50aa2e7f95f416674a36fdb5b3093cd76d4d25dfe1918",
+      "observed": 1797397237634,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x1651545667424a13197a5f6e9d1cdc24846bc2d5",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "519382f795fde75d66e8d347cd3aef9019cc14cf7892105eebcfe0ace079868e",
+      "observed": 1797397243764,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x3bc20a71e7ff7945d18bb76797c541974f162ac5",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "8efee70ce53d9ccbbc78788f102da4bccb4b39c903c6e2b440c2d29a6aba07e1",
+      "observed": 1797397247753,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x37a5a21c8359b0eed7597c17d9990695947c3ba6",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "dd504b87e962f8e65b18a3c9a45222e580240c478a545b4c8d75b5143074c861",
+      "observed": 1797397249202,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xc484ec19eec42b8a8c81e98283fedf6e14586fe0",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "ee683fde138146b22576079989ee6c1211eebdb301216899a73bf0d72c19812e",
+      "observed": 1797397266351,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xb6bb74a4409c15c5b33c61657d7583f467f3bbd0",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "d91a1a27d6adcdaf82c4ee75c1e131769c308dcc031ef324da1cc65c66b5e85c",
+      "observed": 1797397271688,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xe7d5252d5e54c170219fb9ef18c1a71b8b396b6d",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "d64df1a9fc5671aa2d65b0f5cc5723752769c4f4d1560a1c71c02e175eb36bf9",
+      "observed": 1797397275601,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xd46ba6d942050d489dbd938a2c909a5d5039a161",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "669bc04ab336421510b3d45d153c25d16f16a87b46b7ab822e58317d942a3592",
+      "observed": 1797397284370,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x621e395044a721896a5bd9da2947d2ccf39ac8e5",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "a1419a190e77d323be70bc4ce3a2e456edcc38ebb3bd04a80f54849d8dfa5ffa",
+      "observed": 1797397288413,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x5dd975e0fa3a85a674eecee6377ea28fea2a13ba",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:18",
+    "baseline": {
+      "sha256": "58d1fbbb6c0ceb38c87353b60fbb2f945a72536550dc32d9751e58e36012ebb2",
+      "observed": 1797397305392,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x6c33d1730366fc71a3396f7dcb040617fc0cdcd1",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "7a2dd7f978ae97f3dd942d4e3a0e572cc3e37296b16ffdeb6cb5c9fa6e79e69f",
+      "observed": 1797397314910,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "d68a2b6aa5da79cad4a3eaadb47c5b710905af567dcc46c4cd627ce9a28c192a",
+      "observed": 1797397322388,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "ea049eee28e4e89022b910e759db483ce2b4223042e582ac4f2a0fcdf2a74c29",
+      "observed": 1797397333477,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x9d12d426c329e7668e0acb06263174945b17347a",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "ff764f6667622f27b18baf363e0f878c14dbcfbea2f307a62b0a3e926a18fad1",
+      "observed": 1797397337197,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x6dc00facad714d56efca69fe7badba893705d392",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "9546c5cc7fe34c3f6051eb58aea1fc81a33b1f80e748747a6ff58fc9a739ceb3",
+      "observed": 1797397345430,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x6606bd1aef13684d1a225019a96629a10150f4a8",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "95eee1ac62503f447066c7c9ad47fea2edc2a2d8fac66d79d492a28f8cedab5c",
+      "observed": 1797397346343,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x831ce0e56ba485f98c8a4b89e9f0755ad1da8148",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "4f3e298e1e80aa5ac4d7bdb3a145fb1784c515325477b25be9f0ce2307ead29b",
+      "observed": 1797397366306,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x824d39e3c4ea539b83482301edd8568d74cb2387",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "c4543bf53f7f92c744b97dca462a3ab01ffdf6cf61ee55e92dce6ebd8bf65d4f",
+      "observed": 1797397375901,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xf5563424f5ac74edfdbd5cccf529a7e88704d57a",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "3823120cda43de2805af855bd91498e2339ea34ef58f0098eecea665b761ee1a",
+      "observed": 1797397383680,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x54dbc17a247dd4a2b78dd634d4cb0fef76dd747b",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "206924e94a1eb91bdedeb480e8e61c931d4f08c2495adaa3442a8b5bc146fa8a",
+      "observed": 1797397394500,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x4f55342d1fde62578eac91d5613831cb4b294226",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "66df4f17157a048f8b134d1ae06ad3e81cdfc6dd94e0271a867fb7fd0f9b3e4e",
+      "observed": 1797397400766,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x1c4d17a2f992eff1f9bdf046edafbb90b0bfedda",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "9fe28425f2f48f290791435fbfd65e1b45d0c520a0522a63e3e1261e4bb7d53d",
+      "observed": 1797397406897,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x2e8df06c5800cd708301ad654a90179bf999d7ac",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "ee11a513b3e44728537b032df7be6604a7c02a04dff8445901c001f7b6237f1f",
+      "observed": 1797397421591,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x20c6c606d6983192b31d024439a2369f3dfdc31d",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "0bda1e4664749d97f1ddff6ec56dc4367829fa92025670566d7b15f399a62a99",
+      "observed": 1797397432946,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xb8d73fd115a8fc4ae24cd4585af2120ab957a342",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "a31c11ba8e5b2f3e1dd00a2984e998aed61641c137c933cf186b77c493ed8f31",
+      "observed": 1797397435217,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x7cb02df6fbe7d2125e1af4d950e5f432dc358308",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "06d675311159ce6bb0676aaec907e327dd1f5009cc4ee92dbaec05d18ae0b2fa",
+      "observed": 1797397445455,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x8b29cfab17b1d6a1498b3244de025d441f9be0c2",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "244e77c718988dffc05335b32ec5cafbe6dfef17b6e4daf4dcdd808e3ea81dd2",
+      "observed": 1797397455513,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x6c812af15dbe8231a275d6692e22627f9c7bd911",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "8b6b713d66db4c40763d5fa2f980f4332273bfd833986e9736d5f1fc63d2718e",
+      "observed": 1797397458568,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x587cf8b01b5cbe0067a21c63557641c471a9dfa3",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "484f4f0f4ce707044ef830fbed0c7800229757b05ae48f7ddf7b50d9f3923d48",
+      "observed": 1797397468184,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x04664fa514a37e97bae2e3182134472b425f1bfc",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:27",
+    "baseline": {
+      "sha256": "219f1ef8ba53b5e252e7150d1348935c3d7e1ac3a19f16330bc30b25fedcea75",
+      "observed": 1797397472019,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x35f6882d1578e346b3d13ac76a36fac324f3d593",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "8236c8f17e3595f4ec806fb9a1af534689f542f17668c2e8586ce0e6c5eaa597",
+      "observed": 1797397474478,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xabab513772bb1a9fbb61926aae8b3f759afe9bf9",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "c8bb88172887f4ba6e212bef91b1746a702e4de4a5ebc7f96d731d3910a6315f",
+      "observed": 1797397504992,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x1a83ace11e3b80fada103d99303116c7f009f5ad",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "bb80ad1f3d61fa43dd5d7ca8b7a9b84944771bb52acd7b469a09c6d41cd56073",
+      "observed": 1797397513205,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x7dad804ff230ffcb5d497c58c04836dc3cf510b6",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "9e9bcd4c1f66b9ebf3ad3c4b49a460fc4dd7c8932a148f37881e2022a975b1a4",
+      "observed": 1797397520296,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x4e60a76d9ff984d97658207239ac1fb458b8c6e8",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "c2fbd24b0d400151db0de3540fde8267519cca0ade01d5e0c14aaa7803ea640c",
+      "observed": 1797397527023,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xd76a4bffacc2a16214eb30e4829bfc8b06d23c3b",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "3af06c525894b5a8d1d7c4da4b380ca5116a69868c5e3b3246b802cb7b3b838d",
+      "observed": 1797397535078,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x4a77a325a3b2fc5414a6c3c4412c25d5470e449f",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "b5cb36c61d4f7f7b669f8a3e14e89a5836140335e03b605fb2dae91b41f4283e",
+      "observed": 1797397536153,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x435f07a42fcedfcb2d83e49782fb9c842548ce23",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "6427962ad63fcd98c443033b5e58383ee0240ab69eeeb85305f5b0a6b3cc6584",
+      "observed": 1797397542603,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x8930cbf6c370553acf9dde482e582d932e1116a9",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "6e59ac5edfbf649967b3aa4ebd1eb371681b779a80fd9225444c75c479cf5a5d",
+      "observed": 1797397550595,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xa27c7a5a1aaee82c2cccd9f058c00b7d76b32a59",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "d394782d40c8679f362b5d67582ed0c9807f68b6eee751539e8cd609fd71bacb",
+      "observed": 1797397556724,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x2f550e2e3b31b646b02101dde39a5e232b0d89bf",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "8a63402e980c4e13d5a532345f5f4e41673549831b6347af60260cab2d27a839",
+      "observed": 1797397578451,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x1afbacf0c3aaccbde0c9c5b52528ccab36721d4f",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "0c692234481c7e126d2c39c47fdda9e311ac8937f87d7edf8b1fb1a41491a33f",
+      "observed": 1797397602664,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x566d55a656914390d1ead77bd09b3cbdade5c976",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "18ff38057efe1e74527839a5aa9024ec0d3a162d95fead98d481641c3d3e614b",
+      "observed": 1797397613444,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x330d8a71fd700b229cfe5204275aa3effa76fafa",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "9d9965094f902f50db771952920035de883a70095b36db4f7cd650412bde3dd2",
+      "observed": 1797397639139,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x88e6d38b7ef7615cf16f9fdf5ec34c5788b1df36",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "57100ecd89993d765ceccb865de454a62259a5e4e31aab62d198ff2d6f8635cb",
+      "observed": 1797397650950,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xd7c1e73e9a3792ce6b37a779a3538e0a4e29d686",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "35444ebc4450129e7a769f862f1f8766085b87519408f81e8d112b7a2f65808b",
+      "observed": 1797397675011,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x236882f612efa97259bb7513e0b587386349217b",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "5c39a9e229d105a5627cee3bab151c94ebcf54ebd0cf39fc629c1e836acd06f6",
+      "observed": 1797397706340,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x5fcdc7fdab0a6cace7ebacb28d4827b5fc33cf5e",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "d57c9ecfb29e587f0c6c2e2ef77e4036547bd61794b10b9aea9cdeba2db46b04",
+      "observed": 1797397730333,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x65ff9f6cfc0f8b48ea7ba5ca40fbeb731ed08d0a",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:37",
+    "baseline": {
+      "sha256": "a9ae93da7987dae77e6cf26061aff157442ecb1ec3a9b4373d6cb2722881ff7a",
+      "observed": 1797397760846,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x6eb3bccd29be519aa05b8a7b2ffbf0d6c71636e7",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "c6a89ee56bf815d457199edabca8ae50afa0fe188b629c2f568743e724ba8f8f",
+      "observed": 1797397790935,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x7bb68e0c5ff6c52cbf8f818d01faaef80504dc18",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "6daaeba0651e6dcd31520ca4c882739ad707325cd78c6cff787a4f80b0eb860e",
+      "observed": 1797397822201,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xffed45c65cdb20a9625b1c00343046b7c9fa9551",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "f96ff5bd60dbf5df6512f0c8ebbd371d351f7952e33a0f1aed48ac2ae5dede98",
+      "observed": 1797397833977,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x36a1d857f8e10dc99fe9a4bac5c3c343e8185977",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "8c73a2b6cbac62a9f6aa8d3e3826a41bebfacda7d40f0fec482c8192173fe8cb",
+      "observed": 1797397840345,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x864c413269a56995e14216254bd6f1929d4ba29d",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "c210be1b320c7b04f474675f16c55ba5a32cdbc18dee92bdb9fcb4b0ddbc898d",
+      "observed": 1797397846471,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x0000000000000000000000000000000000000000",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "51f17f412c7c28ee7e03916119681c4e273aee58d4f5b950614975679bd0a19f",
+      "observed": 1797397849842,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "time_unverified"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x15b56d587cf7909b8a2ae60e0207a6d018a1190e",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "555ea892c1a0e7dc187d10398e73c772f2a19857e7448a3996104ecf3b5d4b90",
+      "observed": 1797397857517,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xd7d1793a562eaeb237d0b07ee95b620ed89c9362",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "0678e8a0e08e91aeec88b602852b225af492016169a188ffe8d47ca873ecf89c",
+      "observed": 1797397876840,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x4fd315e4b9243fb4290e453eba3dd8f7cd8a7eea",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "1ca5b5c6c6da4c5071419b24dd14f829deb17611f8ae73443e1951f983a29576",
+      "observed": 1797397901951,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xa469b7ee9ee773642b3e93e842e5d9b5baa10067",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "6e655add8efed8d545936ff691b4861b6740116b6cfc86633a7fe81f13686710",
+      "observed": 1797397912515,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x77eb635ad57281162205c7c11a98bcdb46fb65a4",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "344630213bab74c29321d7a1c027843c4f09cfdaeed7f6658783912b4b985646",
+      "observed": 1797397919106,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x1bbbea88b42afb211f4c16c15480e3b50494b539",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "f74e3db7278d784e653e048a40db415d2e5d46eb0ae0e034dcc3113133abd737",
+      "observed": 1797397922439,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x31c8eacbffdd875c74b94b077895bd78cf1e64a3",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "a29e3ff80d3e02399e4f7e2401cd9e34adb5031d2abba96b627b273d23a9d6a7",
+      "observed": 1797397924603,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x3199f0328330e6249d6529130dda882c150965f8",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "e48b2bd26b6a6880c9237df91d278da5bef8c9227a1a598eac5cf28418d0d4c1",
+      "observed": 1797397932453,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x1bdfdd6cb5aa6ce5d46f5f55782a1989f6cc6c46",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "e028d6e695e9ae114a05745eb5f323876a6b05995741eedd9ff710b2ba6cfef3",
+      "observed": 1797397956843,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xdd4f524cbf634f81ef1b6b4bb144bd546a6bf4cc",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "f73cc45cc0da211f0053dd54df04cddf27742b0d289ca357e71c77296939a153",
+      "observed": 1797397980514,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x81ff2d03888aebe9e6a8269d0a7e6c6f52b1bb7a",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "29537d8e8ccd2f125c4d46efe4570380f4bd2b57c68ead980185d13654d83c9b",
+      "observed": 1797397990795,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xebd9d99a3982d547c5bb4db7e3b1f9f14b67eb83",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "5829f0a27e51b726144636c5f0d83fed40b123b232bf7722beb1c7b765df0fb7",
+      "observed": 1797397998442,
+      "calls": 1,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xc2e886422182d778fb05495ea22399e3aa2e2ec3",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:45",
+    "baseline": {
+      "sha256": "5c48bd665a8823a2c173006464cdd0e5f3d4d855905f6fcabc643ba4f8b78575",
+      "observed": 1797398018243,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x056b269eb1f75477a8666ae8c7fe01b64dd55ecc",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:52",
+    "baseline": {
+      "sha256": "b9e1dfa1cb2fbb86433d69f030fbcad5cac1225da1eb0bb760ad9a63013dea5f",
+      "observed": 1797398042015,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xa4bcfffe06ba2ac963f9bd4a0224147b75404cff",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:52",
+    "baseline": {
+      "sha256": "c5cf2bc1cddc8683bf91413008c0fd47dd9cd895c1ffd102cbccac3e82e0706f",
+      "observed": 1797398072795,
+      "calls": 6,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x956dd5c813c6984b91be74064039ef34897f9abc",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:52",
+    "baseline": {
+      "sha256": "72e2ed9c674b33809637534075950220bd5b133e39590ef4c0617f35f7ea07a2",
+      "observed": 1797398096088,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0x1d71ffe68520ea660bf7ef453d02345dffd9775a",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:52",
+    "baseline": {
+      "sha256": "0ab0c6d5963b2223d110e5c1841a421ecd864f3d0cfe694e9cd6d43303add8b2",
+      "observed": 1797398105413,
+      "calls": 2,
+      "platform": null,
+      "pct": null,
+      "proof": null,
+      "reason": "request_failed"
+    }
+  },
+  {
+    "chain": "ethereum",
+    "ca": "0xae78736cd615f374d3085123a210448e74fc6393",
+    "hint": "发行待确认",
+    "observed": "2026-12-16 12:51:52",
+    "baseline": {
+      "sha256": "a27db2b22c88f8df3414323735f4144875a5ca2d7ce2a9cb99de6e8c253d2f0b",
+      "observed": 1797398127021,
+      "calls": 5,
+      "platform": null,
+      "pct": null,
+      "proof": "receipt",
+      "reason": null
+    }
+  }
+]

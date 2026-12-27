@@ -1,0 +1,76 @@
+*{box-sizing:border-box}
+:root{background:#f6f7f9;color:#171e2a;font:15px/1.65 -apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+body,h1,h2,h3,p{margin:0}
+a{text-decoration:none;color:inherit}
+.wrap{margin:auto;width:min(1320px,92%)}
+header{background:white;border-bottom:1px solid #e4e7ec}
+header .wrap,.brand,nav,.hero,.tag,h2 a,.open,.why,.refs>div,[role=radiogroup]{display:flex;align-items:center;justify-content:space-between}
+header .wrap{height:67px}
+.brand{gap:10px;font-size:19px;font-weight:650;letter-spacing:-.05em}
+nav{font-size:14px;color:#4d596a;gap:32px}
+nav a:hover,.refs a,.routes a,small{color:#1358da}
+section{scroll-margin-top:25px}
+.hero{padding:55px 0 34px;align-items:flex-end;gap:20px}
+small,.tag{font:550 12px/1.4 Menlo,monospace;letter-spacing:.075em}
+h1,h2,h3{font-weight:620;line-height:1.36;letter-spacing:-.035em}
+h1{font-size:clamp(29px,2.7vw,40px);margin:12px 0}
+p{color:#5a6476}
+[role=radiogroup]{border:1px solid #dce1ea;gap:4px;padding:4px;border-radius:10px;background:#eaedf3;flex-shrink:0}
+label{position:relative;cursor:pointer}
+input{position:absolute;opacity:0;pointer-events:none}
+input:focus-visible+span{outline:2px solid #1766ff}
+label span{display:block;line-height:1.6;font-size:13px;padding:6px 17px;border-radius:7px;color:#566070}
+input:checked+span{background:white;box-shadow:0 1px 5px #1e36501c;color:#131e2c;font-weight:550}
+.grid,.routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+article{--bg:#e9f2ff;--tone:#125ede;border-radius:18px;overflow:hidden;background:white;border:1px solid #dfe4eb;box-shadow:0 5px 15px #29324a06}
+.scope{--bg:#e6f6eb;--tone:#146b40}
+.cat{--bg:#fff0d9;--tone:#a34400}
+.preview{display:grid;place-items:center;background:var(--bg);overflow:hidden;border-bottom:1px solid #e3e7ee}
+.preview img{width:100%;height:auto;display:block;transition:transform .3s}
+.preview:hover img{transform:scale(1.025)}
+.preview img+img,#gallery:has([value=phone]:checked) .preview img:first-child{display:none}
+#gallery:has([value=phone]:checked) .preview{padding:24px 0}
+#gallery:has([value=phone]:checked) .preview img+img{display:block;width:min(68%,242px);border-radius:18px;box-shadow:0 7px 23px #1c242821}
+.caption{padding:23px 25px 20px}
+.tag{font-size:12px;color:var(--tone);letter-spacing:.02em}
+.tag strong{font:520 12px/1.6 -apple-system,"PingFang SC",sans-serif;letter-spacing:0;padding:3px 9px;background:var(--bg);border-radius:7px}
+h2{font-size:24px;margin:13px 0 9px}
+h2 b{font-weight:450;font-size:21px;color:#8a96aa}
+.caption p,.routes p,.refs p{font-size:14px;line-height:1.8}
+.open{color:white;background:#1561eb;font-size:14px;font-weight:540;padding:10px 16px;border-radius:9px;margin:23px 0 17px}
+.scope .open{background:#101814;color:#b6ff89}
+.cat .open{background:#ff842e;color:#20130b}
+.open span{font-size:19px;line-height:1}
+.open:hover{filter:brightness(1.1)}
+summary{font-size:13px;cursor:pointer;color:#606b7c}
+details p{font-size:13px!important;margin-top:9px}
+.why{padding:25px 32px;margin-top:28px;background:#eaf0fb;border-radius:16px;gap:35px}
+.why h2{margin:0;font-size:18px;flex:none;color:#1c4dad}
+.why p{font-size:14px;flex:1;color:#3d5474}
+.section{padding:64px 0}
+#flow{border-bottom:1px solid #dee3ed}
+.routes{margin-top:26px;gap:45px}
+h3{font-size:17px;margin-bottom:10px}
+.routes a{display:inline-block;margin-top:12px;font-size:14px}
+.refs{margin-top:29px}
+.refs>div{padding:20px 0;display:grid;grid-template-columns:16% 35% 1fr;gap:22px;border-top:1px solid #dee3ed}
+.refs a{font-weight:550}
+footer{padding:24px 0 40px;color:#747f91;font-size:13px;border-top:1px solid #dee3ed}
+@media(max-width:1060px){.caption{padding:16px}.grid{gap:12px}.tag{font-size:11px}.tag strong{font-size:11px}}
+@media(max-width:850px){
+  .grid,.routes,.refs>div,.why,.hero{display:grid;grid-template-columns:1fr;gap:20px}
+  .wrap{width:min(94%,620px)}
+  .hero{padding:36px 0 24px}
+  .hero p,.section p{font-size:14px}
+  [role=radiogroup]{justify-self:start}
+  .caption{padding:22px}
+  .refs>div{gap:6px}
+  .why{padding:22px;gap:10px}
+  .section{padding:39px 0}
+  nav{gap:13px;font-size:12px}
+  .brand{font-size:16px;gap:6px}
+  .brand img{width:27px;height:27px}
+  h1{font-size:26px}
+  nav a:first-child{display:none}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.preview img{transition:none}}

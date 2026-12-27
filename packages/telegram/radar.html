@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>雷达首页 · Meme 雷达</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/radar.css" />
+  <script type="module" src="/radar.js"></script>
+  <header>
+    <a class="logo" href="/radar"
+      ><svg viewBox="0 0 32 32">
+        <path d="M29 16A13 13 0 1 1 16 3M23 16A7 7 0 1 1 16 9M16 16 27 5" />
+        <circle cx="16" cy="16" r="1.5" /></svg
+      >Meme 雷达</a
+    >
+    <label
+      ><svg viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7" />
+        <path d="m16 16 5 5" /></svg
+      ><input id="search" type="search" placeholder="搜索代币、CA 或人员备注" aria-label="搜索代币、CA 或人员备注" /><kbd
+        >/</kbd
+      ></label
+    >
+    <span id="sync" role="status">连接中</span><button id="pause">暂停刷新</button>
+  </header>
+  <nav>
+    <a href="/radar" aria-current="page"
+      ><svg viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="10" rx="2" />
+        <rect x="14" y="3" width="7" height="5" rx="2" />
+        <rect x="14" y="12" width="7" height="9" rx="2" />
+        <rect x="3" y="17" width="7" height="4" rx="2" /></svg
+      >雷达首页</a
+    >
+    <a href="/"
+      ><svg viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5" /></svg>实时信号</a
+    >
+    <a href="/focus"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1Z"/></svg>重点追踪</a>
+    <a href="http://127.0.0.1:3765/"
+      ><svg viewBox="0 0 24 24">
+        <rect x="3" y="6" width="18" height="14" rx="4" />
+        <path d="M12 6V2H9m-1 9v2m8-2v2m-6 4h4" /></svg
+      >群聊管理</a
+    >
+    <button data-act="rules">
+      <svg viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 16v-5m0-4v.5" /></svg
+      >统计说明
+    </button>
+  </nav>
+  <main>
+    <div class="controls">
+      <button id="picker">选择群聊 ▾</button>
+      <div id="chains">
+        <button data-chain="all" aria-pressed="true">全部链</button
+        ><button data-chain="solana"><i class="sol">≋</i> Solana</button
+        ><button data-chain="bsc"><i class="bsc">◈</i> BSC</button>
+      </div>
+      <div id="windows">
+        <button data-window="5">5 分钟</button><button data-window="15" aria-pressed="true">15 分钟</button
+        ><button data-window="60">1 小时</button>
+      </div>
+    </div>
+    <div id="notice" role="status"></div>
+    <div id="scope"></div>
+    <div id="metrics"></div>
+    <div class="workspace">
+      <section class="ranking">
+        <div id="tabs">
+          <button data-tab="hot" aria-pressed="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 22C1 21 4 11 7 8q0 4 3 4c3-4 0-7 3-10 0 4 7 6 7 12a8 8 0 0 1-8 8Z" /></svg
+            >热度榜
+          </button>
+          <button data-tab="rising">
+            <svg viewBox="0 0 24 24"><path d="m2 18 7-7 4 4 9-10m-7 0h7v7" /></svg>飙升榜
+          </button>
+          <button data-tab="first">
+            <svg viewBox="0 0 24 24">
+              <path d="m10 4 2.5 6L19 13l-6.5 2-2.5 7-2.5-7L1 13l6.5-3ZM19 1v7m-3-3h6" /></svg
+            >首次发现
+          </button>
+          <button data-act="rules" aria-label="热度怎么算">ⓘ</button>
+        </div>
+        <div id="board"></div>
+      </section>
+      <aside id="side"></aside>
+    </div>
+  </main>
+  <dialog id="popup"></dialog>
+  <div id="toast" role="status"></div>
+</html>

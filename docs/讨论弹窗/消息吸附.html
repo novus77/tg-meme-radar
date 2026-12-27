@@ -1,0 +1,101 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>消息吸附 · Meme 雷达</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101115;color:#eef0f6;font:13px/1.5 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;--line:#2a2d34;--dim:#999fab;--green:#46d8ae;--blue:#93beff}button,select{font:inherit;color:inherit;cursor:pointer;background:#262930;border:0;border-radius:8px;padding:8px 13px}button:hover{filter:brightness(1.22)}button:focus-visible{outline:2px solid var(--blue)}button.on{background:#354458;color:#ceE4ff;box-shadow:inset 0 0 0 1px #5378a4}button:disabled{opacity:.32;cursor:default}small,.dim{color:var(--dim);font-size:12px}header,.row,.bar,.controls,.seg,.foot,.meta,.ticker,.tile,.stageNav{display:flex;align-items:center;gap:10px}header{height:64px;padding:0 3vw;border-bottom:1px solid var(--line);background:#17181d}header strong{font-size:16px}i{font-style:normal}header i{display:grid;place-items:center;background:#207bf5;border-radius:10px;font-size:24px;width:33px;height:33px;color:white}.sp{flex:1}.seg{gap:3px;background:#121419;padding:3px;border-radius:10px}.seg button{padding:6px 14px;background:transparent}.seg button.on{background:#323640;box-shadow:none;color:white}main{max-width:1600px;margin:auto;padding:20px 3vw}h1{font-size:21px;font-weight:600;margin:0 0 4px}.bar{margin-bottom:16px;flex-wrap:wrap}.primary{background:#2877df;color:white}.controls{background:#191b20;border:1px solid var(--line);padding:15px 18px;border-radius:14px;flex-wrap:wrap;gap:15px 27px}.controls label{display:block;color:#aeb4bf;font-size:12px;margin-bottom:7px}.controls .seg button{padding:6px 12px}.screen{margin:15px auto 0;overflow:hidden;border-radius:14px;border:1px solid #353943;background:#0d1015;position:relative}.screen.narrow{max-width:760px}.screen.gmgn{background:#0a0b0c;--line:#242628;--green:#7fe1ad}.stageNav{height:47px;border-bottom:1px solid var(--line);padding:0 18px;gap:24px;white-space:nowrap;overflow:hidden;color:var(--dim)}.stageNav b{color:var(--green);letter-spacing:.6px;font-size:16px}.arena{position:relative;isolation:isolate;height:clamp(405px,52vh,660px);overflow:hidden}.market{position:absolute;inset:0 244px 0 0;padding:19px 20px;overflow:hidden}.ticker{font-size:17px}.avatar{width:34px;height:34px;display:grid;place-items:center;background:#393e76;color:#dde2ff;font-size:15px;font-weight:600;border-radius:10px;flex-shrink:0;line-height:1}.orange{background:#703922;color:#ffcd95}.jade{background:#194d44;color:#8fefca}.purple{background:#473661;color:#debcff}.price{font-size:28px;font-weight:550;margin:18px 0 15px;font-variant-numeric:tabular-nums}.green{color:var(--green)}.red{color:#ff778b}.meta{justify-content:space-between;margin:9px 0 24px;white-space:nowrap;gap:27px}.meta span{display:block;color:var(--dim);font-size:12px;margin-bottom:5px}table{width:100%;border-collapse:collapse;font-size:12px;text-align:right;font-variant-numeric:tabular-nums}td{padding:9px 0;border-top:1px solid var(--line)}td:first-child{text-align:left;color:#a3a8b5}aside{position:absolute;right:0;top:0;width:244px;bottom:0;border-left:1px solid var(--line);background:#ffffff03;padding:18px}aside div{margin:15px 0}aside .fake{background:#ffffff08;color:var(--dim);border:1px solid var(--line);border-radius:8px;padding:12px}aside .buy{text-align:center;padding:10px;color:var(--green);background:#25463b;border-radius:8px}.foot{padding:12px 16px;flex-wrap:wrap;background:#191b20;border-top:1px solid var(--line);font-size:12px}.foot em{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:7px}.note{line-height:1.85;margin:13px 2px;color:#a4aab5;font-size:12px}.stack{position:absolute;display:grid;gap:6px;transition:left .18s,top .18s;z-index:2}.label{color:#b2b9c8;font-size:11px;line-height:20px;display:flex;justify-content:space-between;padding:0 2px}.label b{font-weight:500;color:var(--blue)}.tile{width:100%;height:var(--h);padding:7px 9px;gap:9px;border:1px solid #414650;background:#20242b;box-shadow:0 3px 12px #0004;border-radius:11px;font-size:12px;line-height:18px}.gmgn .tile{background:#1b1e20;border-radius:8px}.gmgn .avatar{border-radius:50%}.tile .copy{min-width:0;flex:1}.tile .copy>div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tile b{font-weight:600;font-size:13px}.tile .minor{color:#b3bac6;font-size:11.5px}.tile .bad{font-size:10px;color:var(--accent);margin-left:5px}.tile.native{border-color:#347963}.tile.radar{border-color:color-mix(in srgb,var(--accent) 45%,#20242b);cursor:pointer}.tile button{padding:0 3px;font-size:16px;background:none;color:#b8c2d1;height:23px;min-width:21px}.tile button:hover{background:#ffffff15}.actions{display:flex;flex-direction:column}.tile .addr{padding:0;font:11px ui-monospace,monospace;color:#aeb6c4;min-width:auto;height:auto}.info{font-size:12px;padding:10px 12px;background:#20242b;border:1px solid #414650;border-radius:10px;line-height:1.8}.info button{float:right;padding:1px 5px}.gap{color:#858e9e}.chip{font-size:11px;background:#282c33;border-radius:6px;padding:3px 7px;color:#b5bdc9}.fold{color:var(--blue);font-size:12px}.mini .avatar{width:28px;height:28px;font-size:13px}.mini .tile{gap:6px;padding:5px 7px}.mini .tile b{font-size:12px}.mini .tile .minor{font-size:11px}.mini .tile .actions{flex-direction:row;gap:0}.mini .tile .actions button{font-size:14px;padding:0 2px;min-width:16px}.narrow .market{right:175px}.narrow aside{width:175px}.old .tile.radar{height:142px;align-items:flex-start;padding:14px}.old .tile .copy>div{margin:4px 0}.old .tile .minor{margin:12px 0}.old .tile .actions{gap:45px}.old .tile b{font-size:16px}.status{color:#bbd7fc}.placeholder{height:var(--h);border:1px dashed #535962;border-radius:9px;display:grid;place-items:center;color:#9aa1ad;font-size:12px}.screen .hidden,[hidden]{display:none!important}
+@media(max-width:850px){header small,.stageNav span{display:none}main{padding:12px}.controls{gap:10px;padding:12px}.market{right:160px;padding:12px}aside{width:160px;padding:12px}.seg button,.controls .seg button{padding:6px 9px}.bar{gap:6px}.bar>div:first-child{width:100%}.stageNav{gap:15px}.foot{gap:6px}}@media(max-width:520px){aside{display:none}.market,.narrow .market{right:0}header{gap:7px}header strong{font-size:14px}.seg button{padding:6px 8px}.controls label{margin:0 0 3px}.arena{height:490px}.bar button{padding:7px 9px}}
+</style>
+<header><i>◎</i><strong>Meme 雷达</strong><small> /　弹窗设计评审</small><div class="sp"></div><div class="seg" id="sites"><button data-site="debot">Debot</button><button data-site="gmgn">GMGN</button></div></header>
+<main>
+<div class="bar"><div><h1>跟随平台消息</h1><small>两列独立排列，首张卡片顶边对齐。切换平台可分别设置。</small></div><div class="sp"></div><button id="compare">对比旧版</button><button id="width">窄屏预览</button><button id="more" class="primary">＋ 新讨论</button></div>
+<div class="controls" id="controls"></div>
+<div id="screen" class="screen">
+<div class="stageNav"><b id="brand">DEBOT</b><span>行情　　 自选　　 追踪　　 持仓</span><div class="sp"></div><small>模拟行情页 · 无交易功能</small></div>
+<div class="arena" id="arena">
+<div class="market"><div class="ticker"><i class="avatar orange">柴</i><b>SHIB</b><small> ETH　0x95…4cce</small></div>
+<div class="price">$0.0000316　<small class="green">+2.38%</small></div>
+<div class="meta"><div><span>市值</span>$1.86B</div><div><span>流动性</span>$24.7M</div><div><span>持币人数</span>1,770,316</div><div><span>5 分钟成交</span>$213.6K</div></div>
+<div class="row" style="margin-bottom:12px"><b>最近交易</b> <small>实时成交　 大额交易</small></div><table id="trades"></table></div>
+<aside id="aside"><b>交易面板</b><div class="row"><span class="green">买入</span>　　 卖出</div><div class="fake">市价　　 限价</div><div class="fake">金额　　　 ETH</div><div class="buy">快捷操作区</div><small>雷达卡片避开此区域</small></aside>
+<div class="stack" id="native"></div><div class="stack" id="radar"></div>
+</div>
+<div class="foot"><div><em></em><span id="status"></span></div><div class="sp"></div><small id="size"></small><button id="reset">重置本平台</button></div>
+</div>
+<div class="note">试试把平台消息移到右侧，再选「吸附右边」。空间不足时，雷达会换到另一侧，双侧都放不下时收成一枚提示。点击雷达卡片查看详情，点击缩略地址可复制示例 CA。<br>交互原型使用模拟数据，消息尺寸为设计建议。偏好仅保存在本页，未连接钱包、群聊或正式插件。</div>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+const defaults=()=>({side:'left',size:'fit',anchor:'center',native:'two',gap:'8'})
+const config={debot:defaults(),gmgn:{...defaults(),side:'right'}}
+let site='debot',narrow=false,old=false,detail=null,expanded=false,n=2
+const sample=[
+['POPCAT','SOL','重点关注','阿屿','链上观察室','3人','约 $13.8K','#ffcd79','orange','猫'],
+['TIDE','BSC','多人共提','林舟','新币研究社','5人','约 $42.1K','#51deb8','jade','潮'],
+['MISO','SOL','普通讨论','Nina','早鸟小组','2人','约 $28.2K','#8bbcff','purple','米']]
+let cards=[0,1]
+const schema=[
+['side','雷达吸附方向',{left:'左边',right:'右边',auto:'自动'}],
+['size','卡片尺寸',{fit:'跟随平台',mini:'迷你'}],
+['gap','列间距',{'4':'4 px','8':'8 px','12':'12 px'}],
+['anchor','模拟平台消息位置',{left:'靠左',center:'居中',right:'靠右'}],
+['native','平台消息',{two:'两条',one:'一条',none:'消失'}]]
+$('trades').innerHTML='<tr><td>时间</td><td>方向</td><td>价格</td><td>金额</td><td>来源</td></tr>'+Array.from({length:9},(_,i)=>'<tr><td>14:58:'+String(59-i).padStart(2,'0')+'</td><td class="'+(i%3?'green':'red')+'">'+(i%3?'买入':'卖出')+'</td><td>$0.000031'+(6+i%3)+'</td><td>$'+[93,340,25,68,802][i%5]+'</td><td>0x7…'+(573+i)+'</td></tr>').join('')
+function tile(i){
+ const [sym,chain,type,user,group,count,cap,tone,cl,icon]=sample[i]
+ const ca=chain==='SOL'?(i?'B2qj':'8Rks')+'4'.repeat(35)+'pump':'0x'+String(i+1).repeat(40)
+ return '<div role="button" tabindex="0" class="tile radar" style="--accent:'+tone+'" data-detail="'+i+'"><i class="avatar '+cl+'">'+icon+'</i><div class="copy"><div><b>'+sym+'</b> <small>'+chain+'</small><span class="bad">'+type+'</span></div><div class="minor">'+user+' · '+count+'　<button class="addr" data-copy="'+ca+'">'+ca.slice(0,4)+'…'+ca.slice(-4)+' ⧉</button></div>'+(old?'<div class="minor">'+group+' · 2 群 · '+cap+'</div><div class="status">查看详情 ↗</div>':'')+'</div><div class="actions"><button aria-label="关闭" data-close="'+i+'">×</button><button aria-label="详情" data-detail="'+i+'">›</button></div></div>'+(detail===i?'<div class="info"><button data-detail="'+i+'">收起</button>'+user+' 在 '+group+' 提及<br>'+count+' · 2 群 · 6 次　市值 '+cap+'<br>14:58:42　模拟信号</div>':'')
+}
+function nativeTile(name,action,num,cl,icon){return '<div class="tile native"><i class="avatar '+cl+'">'+icon+'</i><div class="copy"><div><b>'+name+'</b>　<span class="green">'+action+'</span></div><div class="minor">'+num+'　 MC $13.8K</div></div><span class="green">↗</span></div>'}
+function render(){
+ const c=config[site],s=$('screen'),a=$('arena'),r=$('radar'),m=$('native')
+ s.className='screen '+site+(narrow?' narrow':'')+(old?' old':'')
+ $('brand').textContent=site.toUpperCase()
+ document.querySelectorAll('[data-site]').forEach(e=>e.classList.toggle('on',e.dataset.site===site))
+ $('controls').innerHTML=schema.map(([k,title,opts])=>'<div><label>'+title+'</label><div class="seg">'+Object.entries(opts).map(([v,name])=>'<button data-key="'+k+'" data-v="'+v+'" class="'+(c[k]===v?'on':'')+'">'+name+'</button>').join('')+'</div></div>').join('')
+ $('compare').textContent=old?'返回新版':'对比旧版'
+ $('width').textContent=narrow?'恢复宽屏':'窄屏预览'
+ const W=a.clientWidth, right=W-$('aside').offsetWidth-12
+ const mw=Math.min(site==='debot'?268:252,right-12),h=site==='debot'?60:56
+ const mini=c.size==='mini'&&!old, w=Math.min(right-12,old?356:mini?224:mw),rh=old?142:mini?50:h
+ const gap=+c.gap, mx=c.anchor==='center'?Math.max(12,Math.min(right-mw,Math.max((right+12-mw)/2,Math.min((W-mw)/2,right-mw-w-gap)))):c.anchor==='left'?12:right-mw
+ const left=mx-gap-w,rightX=mx+mw+gap
+ const fits={left:left>=12,right:rightX+w<=right}
+ let side=c.side==='auto'?(mx-12>right-mx-mw?'left':'right'):c.side
+ const wanted=side
+ if(!fits[side])side=side==='right'?'left':'right'
+ const fold=!fits[side]&&c.native!=='none'&&!old
+ const flip=!fits[wanted]&&fits[side]&&c.side!=='auto'
+ const pos=(el,x,y,width,height)=>{el.style.left=x+'px';el.style.top=y+'px';el.style.width=width+'px';el.style.setProperty('--h',height+'px')}
+ pos(m,mx,12,mw,h)
+ m.innerHTML='<div class="label"><span>平台消息 · 模拟</span><span>'+mw+' × '+h+'</span></div>'+(c.native==='none'?'<div class="placeholder">上次消息位置</div>':nativeTile('一粟','建仓','$295.4','orange','粟')+(c.native==='two'?nativeTile('AK','加仓','$118.9','purple','A'):''))
+ m.hidden=c.native==='none'&&(!fits[side]||old)
+ const y=fold?12+26+(h+6)*(c.native==='two'?2:1):12
+ const max=Math.max(1,Math.min(old?2:3,Math.floor((a.clientHeight-y-68-(detail===null?0:88))/(rh+6))))
+ const count=Math.min(max,cards.length)
+ r.className='stack'+(mini?' mini':'')
+ const x=old?right-w:fits[side]?(side==='left'?left:rightX):Math.min(right-w,mx)
+ pos(r,fold&&!expanded?mx:x,y,fold&&!expanded?Math.min(148,mw):w,rh)
+ const label=old?'旧版 · 固定右上':fold?'窄屏折叠':(!fits[side]?'独立显示':(flip?'空间不足，已换至':'吸附')+(side==='left'?'左边':'右边'))
+ r.innerHTML=fold&&!expanded&&cards.length?'<button class="fold" data-expand="1">◎　'+cards.length+' 条讨论　⌄</button>':'<div class="label"><b>◎　Meme 雷达</b><span>'+w+' × '+rh+'</span></div>'+cards.slice(0,count).map(tile).join('')+(fold&&expanded?'<button class="fold" data-expand="0">收起讨论</button>':cards.length>count?'<button class="fold" data-next="1">另有 '+(cards.length-count)+' 条　›</button>':'')
+ r.hidden=!cards.length
+ $('status').textContent=label+(c.native==='none'&&fits[side]?' · 保留上次位置':'')+(old?' · 可能遮挡原生通知':'')
+ $('size').textContent=w+' × '+rh+' px　'+(old?'旧版示意':'单卡面积减少约 '+Math.round(100-w*rh/356/142*100)+'%')
+}
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('button,[data-detail]');if(!b)return
+ const d=b.dataset
+ if(d.copy){try{await navigator.clipboard.writeText(d.copy);b.textContent='已复制'}catch{b.textContent=d.copy;b.style.userSelect='all'}return}
+ if(d.site)site=d.site
+ if(d.key)config[site][d.key]=d.v
+ if(b.id==='reset')config[site]={...defaults(),side:site==='debot'?'left':'right'}
+ if(b.id==='width')narrow=!narrow
+ if(b.id==='compare')old=!old
+ if(b.id==='more'){const i=n++%3;cards=[i,...cards.filter(k=>k!==i)]}
+ if(d.close!==undefined)cards=cards.filter(k=>k!==+d.close)
+ if(d.next)cards.push(cards.shift())
+ if(d.expand!==undefined)expanded=d.expand==='1'
+ else if(d.detail===undefined)expanded=false
+ detail=d.detail!==undefined&&detail!==+d.detail?+d.detail:null
+ render()
+})
+document.addEventListener('keydown',e=>{if(e.target.classList.contains('tile')&&e.key==='Enter')e.target.click()})
+window.addEventListener('resize',render);render()
+</script></html>

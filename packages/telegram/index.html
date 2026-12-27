@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meme 雷达 · Telegram 接入</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:,">
+<script defer src="/ui.js"></script>
+<header><div><svg viewBox="0 0 32 32" width="33" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M29 16A13 13 0 1 1 16 3M23 16A7 7 0 1 1 16 9M16 16 27 5"/><circle cx="16" cy="16" r="1.5"/></svg><b>Meme 雷达</b><span>本机工作台</span><small id="phase">读取中</small></div></header>
+<main>
+<h1>Telegram 机器人接入</h1>
+<p>连接专用机器人，选择允许统计的群聊。此页只展示本机接收到的数据。</p>
+<div class="layout">
+<section>
+<h2><em>01</em>连接机器人</h2>
+<form id="connect" autocomplete="off">
+<label for="token">Bot Token</label>
+<div class="bar"><input id="token" type="password" required autocomplete="off" placeholder="粘贴 BotFather 提供的 Token" spellcheck="false"><button>验证并连接</button></div>
+<p>仅在本机服务运行期间使用，断开后需重新输入。请勿与其他接收程序共用机器人。</p>
+</form>
+<div id="session" hidden><div class="bar"><strong id="name"></strong><button class="secondary" id="stop">断开连接</button></div><p id="privacy"></p><p id="sync"></p></div>
+<div id="error" role="alert"></div><div id="notice" role="status"></div>
+</section>
+<section class="guide"><h2>首次接入</h2>
+<ol><li>在 <a href="https://t.me/BotFather" rel="noreferrer" target="_blank">@BotFather ↗</a> 发送 <code>/newbot</code> 创建专用机器人。</li>
+<li>连接后，把机器人加入你有权统计的测试群。</li>
+<li>在下方检查权限，点击「开启」后再验证收信。</li></ol>
+</section></div>
+<section><h2><em>02</em>群聊管理<small id="count"></small></h2>
+<p>新群默认暂停。累计条数仅包含开启期间收到的文本和媒体说明，按消息去重。暂停保留历史。</p>
+<div id="groups"></div>
+</section>
+<section><h2><em>03</em>最近地址候选<small>最近 30 条</small></h2>
+<p><a href="http://127.0.0.1:3766/radar">雷达首页 ↗</a>　<a href="http://127.0.0.1:3766/">查看代币名称、链上验证和实时行情 ↗</a>　此处仅展示原始候选。</p>
+<div id="signals"></div></section>
+<footer>仅限本机 · SQLite 保存群信息、消息标识、时间、来源、可识别的发送者 ID 和地址候选，不保存消息正文。关闭网页不会停止接收。</footer>
+</main>
+</html>

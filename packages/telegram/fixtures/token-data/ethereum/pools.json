@@ -1,0 +1,191 @@
+{
+  "network": 1,
+  "source": "https://api.geckoterminal.com/api/v2/networks/eth/new_pools",
+  "pages": [
+    1,
+    2
+  ],
+  "captured": "2026-12-16T03:59Z",
+  "samples": [
+    {
+      "ca": "0xb032a9fe75ca62606d15bb095b385060860e6906",
+      "pool": "0xf13d27abeef04aed8a0865dbb48c5334dc4c6f7568c691cacb46ab780170663c",
+      "poolTime": "2026-12-16T03:51:23Z",
+      "url": "https://etherscan.io/address/0xb032a9fe75ca62606d15bb095b385060860e6906"
+    },
+    {
+      "ca": "0xdedba838ba3c3ce791fd96cddce89d131fc8b503",
+      "pool": "0xb089c488f43afff24a1ffc6a7d8dca20e82d4b2f4a2d6e8d6b0c0a49cde33cc2",
+      "poolTime": "2026-12-16T03:49:59Z",
+      "url": "https://etherscan.io/address/0xdedba838ba3c3ce791fd96cddce89d131fc8b503"
+    },
+    {
+      "ca": "0x1bf15de67598e3b07ecbe9f3cc3436398cb8c3c2",
+      "pool": "0xd75b8cabdd5f7b40be9d0ec3e9cfa55ce37702b6",
+      "poolTime": "2026-12-16T03:40:47Z",
+      "url": "https://etherscan.io/address/0x1bf15de67598e3b07ecbe9f3cc3436398cb8c3c2"
+    },
+    {
+      "ca": "0x3ed494ac92cec8b567b9b4ce535720f8d4f0297d",
+      "pool": "0x5d6f57b855113c39d3fc39cc6a52a9d4c7023bba",
+      "poolTime": "2026-12-16T03:40:35Z",
+      "url": "https://etherscan.io/address/0x3ed494ac92cec8b567b9b4ce535720f8d4f0297d"
+    },
+    {
+      "ca": "0xc610715875f78c8c64af10422613294475aca706",
+      "pool": "0xf1e26ae0f67843e9a075a0d52dd1db295d510b28a702ab13b2db1461f8ee51bf",
+      "poolTime": "2026-12-16T03:36:23Z",
+      "url": "https://etherscan.io/address/0xc610715875f78c8c64af10422613294475aca706"
+    },
+    {
+      "ca": "0x933d1e8c7811b44d7d11018625dd3c52c77b0b7c",
+      "pool": "0xb521e15718b57956481fdc4d09f5ddecc281aefc0fa2d1a6b28b945a24b43169",
+      "poolTime": "2026-12-16T03:10:47Z",
+      "url": "https://etherscan.io/address/0x933d1e8c7811b44d7d11018625dd3c52c77b0b7c"
+    },
+    {
+      "ca": "0xc5bc1736e062a0c5da53720c0f535f6d7c05f9eb",
+      "pool": "0x06284bf44b1d64b5ad6ff8450783c5925db43287",
+      "poolTime": "2026-12-16T03:06:35Z",
+      "url": "https://etherscan.io/address/0xc5bc1736e062a0c5da53720c0f535f6d7c05f9eb"
+    },
+    {
+      "ca": "0x020232ba86ae3b3e7a98399286b912092e643a3d",
+      "pool": "0xcfec16ec24df414e3d0b59b6831516a302743dfad949ad8f17f01504e07cd8d9",
+      "poolTime": "2026-12-16T02:52:47Z",
+      "url": "https://etherscan.io/address/0x020232ba86ae3b3e7a98399286b912092e643a3d"
+    },
+    {
+      "ca": "0x471bd3f9fc22be16bcd2c5938c9423b1b23ce28a",
+      "pool": "0xc71625717aabe48a1a61931b48a64dad0216bed88fe9b837345bae96d34f877e",
+      "poolTime": "2026-12-16T02:32:59Z",
+      "url": "https://etherscan.io/address/0x471bd3f9fc22be16bcd2c5938c9423b1b23ce28a"
+    },
+    {
+      "ca": "0xd778999fc416a9f9efedcabeb9d8164d474c86ce",
+      "pool": "0x45fe5588eb45f9fee7d0343f2bdfc756e1f7e5d1",
+      "poolTime": "2026-12-16T02:28:35Z",
+      "url": "https://etherscan.io/address/0xd778999fc416a9f9efedcabeb9d8164d474c86ce"
+    },
+    {
+      "ca": "0x1496c7f778987c7fc07c216d94bc04d6c4bd948c",
+      "pool": "0xc86f018538f69362d6441054071e6c8cb520535fc40b85d6b87223f9523bb76f",
+      "poolTime": "2026-12-16T02:28:35Z",
+      "url": "https://etherscan.io/address/0x1496c7f778987c7fc07c216d94bc04d6c4bd948c"
+    },
+    {
+      "ca": "0xbc251340d491cc0750afe3bfa032b0ae500551d9",
+      "pool": "0xeb6019a6dcc0d38e0e0ad8b92912f6e132e689184a2a0624219448ce13ccf4e2",
+      "poolTime": "2026-12-16T02:27:35Z",
+      "url": "https://etherscan.io/address/0xbc251340d491cc0750afe3bfa032b0ae500551d9"
+    },
+    {
+      "ca": "0x130572e190bffb39f2fe03bc3a072246d2fca2b5",
+      "pool": "0x9ec6dee0752a6db0ad29dee0d95e0480952439bcfd1996c56e200b1c0ed669d7",
+      "poolTime": "2026-12-16T02:24:59Z",
+      "url": "https://etherscan.io/address/0x130572e190bffb39f2fe03bc3a072246d2fca2b5"
+    },
+    {
+      "ca": "0x6a3502783bb2fd54ebf88b98a4ecc321d0a474fc",
+      "pool": "0xb6eadba734aad59346de902c4a5963b20c1bcef333a482db5577a51022a9d764",
+      "poolTime": "2026-12-16T02:24:47Z",
+      "url": "https://etherscan.io/address/0x6a3502783bb2fd54ebf88b98a4ecc321d0a474fc"
+    },
+    {
+      "ca": "0x6a3ec8270d166487bbbedd783935b36ad0ea9e4a",
+      "pool": "0x382c0296d04916a3622b01451af78430dfad5829098e469e5c0fe2c74a62f1ae",
+      "poolTime": "2026-12-16T02:22:11Z",
+      "url": "https://etherscan.io/address/0x6a3ec8270d166487bbbedd783935b36ad0ea9e4a"
+    },
+    {
+      "ca": "0x666069e66742fff97fcad8e316df11f2d61b5ae2",
+      "pool": "0x9689fcc341a55c35e37ad222f90118e52b9e1ce1b894a32769b6e6231ce3711b",
+      "poolTime": "2026-12-16T02:20:35Z",
+      "url": "https://etherscan.io/address/0x666069e66742fff97fcad8e316df11f2d61b5ae2"
+    },
+    {
+      "ca": "0xa0cfd5f67dda4f5c35117e114741083cb59a2fb0",
+      "pool": "0x98e27d602a6bf2b89c77709d9914dd9b1d353c5920421c16b37574097a308d1e",
+      "poolTime": "2026-12-16T02:16:23Z",
+      "url": "https://etherscan.io/address/0xa0cfd5f67dda4f5c35117e114741083cb59a2fb0"
+    },
+    {
+      "ca": "0x6b08a75a09bbc4761ec2e8b128a8d423dcef2f25",
+      "pool": "0x695622c4e182443caecc08eddda9abd1ed6ea756",
+      "poolTime": "2026-12-16T02:15:23Z",
+      "url": "https://etherscan.io/address/0x6b08a75a09bbc4761ec2e8b128a8d423dcef2f25"
+    },
+    {
+      "ca": "0xab06c532c5d13556664375d5e0966b6a9bea59c1",
+      "pool": "0xafe172aaa8d0ae1a1c501f9318800433c651677e8bdcc6261d9b162e22f7050f",
+      "poolTime": "2026-12-16T02:14:11Z",
+      "url": "https://etherscan.io/address/0xab06c532c5d13556664375d5e0966b6a9bea59c1"
+    },
+    {
+      "ca": "0x812b957e30a21173240f16190818c505eaa8578d",
+      "pool": "0x20e2876fcf867598847c10c6afa8c5841209602e32a3ef329169249b5f61a602",
+      "poolTime": "2026-12-16T02:14:11Z",
+      "url": "https://etherscan.io/address/0x812b957e30a21173240f16190818c505eaa8578d"
+    },
+    {
+      "ca": "0x1651545667424a13197a5f6e9d1cdc24846bc2d5",
+      "pool": "0xc874c303c2973ca1cb2e01ca253350301a5134538846a1b068c24005c1a97b27",
+      "poolTime": "2026-12-16T02:12:59Z",
+      "url": "https://etherscan.io/address/0x1651545667424a13197a5f6e9d1cdc24846bc2d5"
+    },
+    {
+      "ca": "0x3bc20a71e7ff7945d18bb76797c541974f162ac5",
+      "pool": "0x84d042f570ca31a499bfb9f5896dacea1fcb2982896390b0ea14af23faba3abd",
+      "poolTime": "2026-12-16T02:11:59Z",
+      "url": "https://etherscan.io/address/0x3bc20a71e7ff7945d18bb76797c541974f162ac5"
+    },
+    {
+      "ca": "0x37a5a21c8359b0eed7597c17d9990695947c3ba6",
+      "pool": "0xdb06b257d7bcd0226e7370b9a4584fa2fcd958ece6de0c085144f7e13a008560",
+      "poolTime": "2026-12-16T02:07:35Z",
+      "url": "https://etherscan.io/address/0x37a5a21c8359b0eed7597c17d9990695947c3ba6"
+    },
+    {
+      "ca": "0xc484ec19eec42b8a8c81e98283fedf6e14586fe0",
+      "pool": "0x73b8cb659c648ebdddce0cd9f394dd005adf64a0",
+      "poolTime": "2026-12-16T01:38:35Z",
+      "url": "https://etherscan.io/address/0xc484ec19eec42b8a8c81e98283fedf6e14586fe0"
+    },
+    {
+      "ca": "0xb6bb74a4409c15c5b33c61657d7583f467f3bbd0",
+      "pool": "0xf331472e8034c72adaa167127021a88c3617af69",
+      "poolTime": "2026-12-16T01:38:11Z",
+      "url": "https://etherscan.io/address/0xb6bb74a4409c15c5b33c61657d7583f467f3bbd0"
+    },
+    {
+      "ca": "0xe7d5252d5e54c170219fb9ef18c1a71b8b396b6d",
+      "pool": "0x5280cbf130c01d6df62d83813131562a7e0be368",
+      "poolTime": "2026-12-16T01:32:11Z",
+      "url": "https://etherscan.io/address/0xe7d5252d5e54c170219fb9ef18c1a71b8b396b6d"
+    },
+    {
+      "ca": "0xd46ba6d942050d489dbd938a2c909a5d5039a161",
+      "pool": "0x758e5020abd493d163e70e30fd70d767dd440e73",
+      "poolTime": "2026-12-16T01:17:47Z",
+      "url": "https://etherscan.io/address/0xd46ba6d942050d489dbd938a2c909a5d5039a161"
+    },
+    {
+      "ca": "0x5dd975e0fa3a85a674eecee6377ea28fea2a13ba",
+      "pool": "0xc3471fdfe76fba679d33659ab37e34f3112982be",
+      "poolTime": "2026-12-16T00:59:47Z",
+      "url": "https://etherscan.io/address/0x5dd975e0fa3a85a674eecee6377ea28fea2a13ba"
+    },
+    {
+      "ca": "0x621e395044a721896a5bd9da2947d2ccf39ac8e5",
+      "pool": "0x336bb1d0d5c077e8c82edf33b0f1dfb092811b090e54e454e571ad3f9815ad66",
+      "poolTime": "2026-12-16T00:59:47Z",
+      "url": "https://etherscan.io/address/0x621e395044a721896a5bd9da2947d2ccf39ac8e5"
+    },
+    {
+      "ca": "0x6c33d1730366fc71a3396f7dcb040617fc0cdcd1",
+      "pool": "0xb255a0243b7f634e98f536d8ab4772536763e47f534e42f1ae782c81b6490379",
+      "poolTime": "2026-12-16T00:56:35Z",
+      "url": "https://etherscan.io/address/0x6c33d1730366fc71a3396f7dcb040617fc0cdcd1"
+    }
+  ]
+}

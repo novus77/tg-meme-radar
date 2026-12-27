@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>同额订单如何区分 · Meme 雷达</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#101318;--paper:#191d24;--ink:#eff3fa;--soft:#a6b0c0;--line:#2e3542;--blue:#84b9ff;--green:#5ce1ae;--amber:#f7c068}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.56 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+body.day{color-scheme:light;--bg:#f4f6fa;--paper:#fff;--ink:#192133;--soft:#5b687e;--line:#dde3ee;--blue:#1766cc;--green:#027e59;--amber:#986005}
+h1,h2,p{margin:0}h1{font-size:29px;letter-spacing:-.6px;line-height:1.35}p,small,.dim{color:var(--soft)}small{font-size:12px}h2{font-weight:600;font-size:16px}
+nav{border-bottom:1px solid var(--line);background:var(--paper)}.wrap{width:min(1180px,92%);margin:auto}.flex,button{display:flex;align-items:center;gap:10px}.between{justify-content:space-between;gap:20px;flex-wrap:wrap}
+nav .wrap{height:62px}.logo{width:32px;height:32px;border-radius:10px;background:linear-gradient(140deg,#57c9ff,#0964fb);color:#fff;padding:4px}.brand{font-size:16px;font-weight:650}.slash{color:var(--line);padding:0 3px}
+button{font:inherit;border:0;background:none;color:var(--soft);cursor:pointer;border-radius:7px;justify-content:center;padding:7px 14px;font-size:13px;transition:background .16s}
+button:hover{background:var(--line);color:var(--ink)}button:focus-visible{outline:2px solid var(--blue)}button svg{width:17px;height:17px}
+.live{font-size:12px;display:flex;align-items:center;gap:7px;color:var(--blue)}.live:before,.status:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor}
+.hero{padding:33px 0 22px}.hero p{margin-top:7px}.toggles,.case{flex-wrap:wrap}.seg{background:color-mix(in srgb,var(--line) 67%,var(--bg));gap:3px;padding:4px;border-radius:10px}
+.seg button[aria-pressed=true]{box-shadow:0 1px 4px #0002;background:var(--paper);color:var(--ink);font-weight:600}
+.case{border-bottom:1px solid var(--line);gap:22px;margin-bottom:20px}
+.case button{border-radius:0;padding:11px 3px 12px;position:relative;font-size:14px}
+.case button[aria-pressed=true]{color:var(--blue);font-weight:600}
+.case button[aria-pressed=true]:after{position:absolute;content:"";height:2px;bottom:-1px;background:var(--blue);left:0;right:0}
+.panel{border:1px solid var(--line);background:var(--paper);border-radius:17px;overflow:hidden}
+.topline{padding:19px 24px;border-bottom:1px solid var(--line)}.number{font:500 12px ui-monospace,Menlo,monospace;letter-spacing:.2px}
+.summary{display:flex;align-items:center;gap:20px;color:var(--soft);font-size:13px}.summary b{margin-left:6px;color:var(--ink);font-size:16px}
+.map{padding:20px 24px 24px}.lane,.labels{display:grid;grid-template-columns:1fr 7% 1.2fr 7% 1fr;align-items:center}
+.labels{margin:0 0 11px;color:var(--soft);font-size:12px}.labels em{font:500 11px Menlo,monospace;letter-spacing:.3px;color:var(--blue);margin-right:9px}
+.lane+.lane{margin-top:14px}.node{border:1px solid var(--line);border-radius:12px;padding:16px 17px;display:flex;flex-direction:column;justify-content:center;gap:11px;min-width:0;min-height:114px;background:color-mix(in srgb,var(--bg) 46%,transparent)}
+.who{display:flex;gap:12px;align-items:center}.avatar{width:35px;height:35px;display:grid;place-items:center;font-size:16px;font-weight:600;border-radius:50%;background:color-mix(in srgb,currentColor 15%,transparent);color:var(--tone)}
+.name{font-size:16px;font-weight:600}.right{margin-left:auto}.price{font-size:17px;font-weight:600;letter-spacing:-.3px}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:4px;flex-wrap:wrap;color:var(--soft);font-size:13px}
+.dest{border-color:color-mix(in srgb,var(--tone) 39%,var(--line));background:color-mix(in srgb,var(--tone) 6%,transparent)}
+.dest .name{color:var(--tone)}.chip{font:500 11px Menlo,monospace;border:1px solid color-mix(in srgb,var(--tone) 28%,transparent);color:var(--tone);padding:3px 6px;border-radius:6px}
+.arrow{color:var(--line);padding:0 7px}.arrow.on{color:var(--tone)}.arrow svg{width:100%;height:22px;display:block}
+.status{display:flex;align-items:center;gap:8px;color:var(--soft);font-size:16px;font-weight:600}.ok{color:var(--green)}.warn{color:var(--amber)}.ok:before,.warn:before{box-shadow:0 0 0 4px color-mix(in srgb,currentColor 11%,transparent)}
+.note{display:flex;align-items:flex-start;gap:12px;padding:16px 24px 18px;background:color-mix(in srgb,var(--blue) 5%,transparent);border-top:1px solid var(--line)}.note svg{color:var(--blue);width:20px;height:20px;flex-shrink:0;margin-top:1px}.note p{font-size:13px;margin-top:3px}
+.lower{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin:16px 0}
+.lower .panel{padding:19px 23px}table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}th,td{padding:8px 0;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--soft);font-weight:400;font-size:12px}th:last-child,td:last-child{text-align:right}tbody tr:last-child td{border:0}
+.guide{display:grid;gap:9px;margin-top:12px}.guide div{display:flex;align-items:baseline;gap:12px;font-size:13px;color:var(--soft)}.guide b{color:var(--ink);white-space:nowrap;font-weight:500}
+footer{padding:0 0 24px;font-size:12px;color:var(--soft)}.sol{color:#39d8b0}.bnb{color:#f6bd28}.day .bnb{color:#9f7013}.day .sol{color:#11826d}
+@media(max-width:1000px){.lane,.labels{grid-template-columns:1fr 4% 1fr 4% 1fr}.arrow{padding:0 2px}.node{padding:11px}.lower{grid-template-columns:1fr}.price{font-size:14px}.map{padding:16px}.who{gap:7px}.meta{font-size:12px}}
+@media(max-width:800px){.labels,.trail{display:none}.hero{padding:20px 0 13px}h1{font-size:24px}.hero p{font-size:13px}.lane{grid-template-columns:1fr}.node{min-height:auto;padding:14px;gap:6px}.arrow{height:26px;display:grid;place-items:center}.arrow svg{width:26px;transform:rotate(90deg)}.lane+.lane{border-top:1px solid var(--line);margin-top:19px;padding-top:19px}.topline,.lower .panel,.note{padding:15px}.case{gap:7px 12px;justify-content:flex-start}.case button{font-size:13px;padding:7px 1px}.seg button{padding:6px 9px}.seg{gap:1px}.hero .between{gap:10px}.topline{gap:7px}.summary b{font-size:14px}.toggles{gap:7px}.toggles button{gap:5px}.lower td{font-size:12px}nav .wrap{height:54px}.live{font-size:11px;gap:4px}#theme{padding:6px}.brand{font-size:14px}.price{font-size:16px}}
+</style></head>
+<body><nav><div class="wrap flex between"><div class="flex"><svg class="logo" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.1"><path d="M24 14A10 10 0 1 1 14 4M20 14a6 6 0 1 1-6-6M14 14 24 4"/><circle cx="14" cy="14" r="1.7" fill="currentColor"/></svg><span class="brand">Meme 雷达</span><span class="trail"><span class="slash"> / </span>　收款方案</span></div><div class="flex"><span class="live">离线演示 · 无真实转账</span><button id="theme" aria-label="切换浅色或深色"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M4 20l3-3M17 7l3-3"/></svg></button></div></div></nav>
+<main class="wrap">
+<div class="flex between hero"><div><h1>两笔同额付款，如何分清归属？</h1><p>每张订单有独立的收款目标。系统先看钱到了哪里，再核对应付金额。</p></div>
+<div class="flex toggles"><div class="flex seg" role="group" aria-label="网络" id="network"><button data-key="bsc"><span class="bnb">◈</span>BSC</button><button data-key="sol"><span class="sol">≋</span>Solana</button></div>
+<div class="flex seg" role="group" aria-label="会员档次" id="plan"><button data-key="plus">进阶版</button><button data-key="vip">专业版</button></div></div></div>
+<div class="flex case" id="scenario" role="group" aria-label="付款场景"><button data-key="both">两人都付款</button><button data-key="A">仅阿屿付款</button><button data-key="B">仅林舟付款</button><button data-key="repeat">重复通知</button><button data-key="late">旧单迟付</button><button data-key="wrong">转错订单</button></div>
+<section class="panel" aria-live="polite"><div class="flex between topline"><h2 id="source"></h2><div class="summary" id="summary"></div></div>
+<div class="map"><div class="labels"><span><em>01</em>会员订单</span><i></i><span><em>02</em>独立收款目标</span><i></i><span><em>03</em>权益结果</span></div><div id="lanes"></div></div>
+<div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6m0-10v2"/></svg><div id="explain"></div></div></section>
+<div class="lower"><section class="panel"><div class="flex between"><h2>本次入账记录</h2><small id="ledgerLabel"></small></div><table><thead><tr><th>凭证代号</th><th>收款目标</th><th>匹配订单</th><th>处理结果</th></tr></thead><tbody id="records"></tbody></table></section>
+<section class="panel"><h2>收款与归集</h2><div id="steps" class="guide"></div></section></div>
+<footer>图中 A、B 等均为不可付款的示意代号。每张订单只使用一次收款目标，过期后保留原归属。演示不会连接钱包或修改会员。</footer></main>
+<script>
+const state={network:"bsc",plan:"plus",scenario:"both"}
+const byId=id=>document.getElementById(id)
+const show=(id,value)=>byId(id).innerHTML=value
+function arrow(on){
+ return '<div class="arrow '+(on?'on':'')+'"><svg aria-hidden="true" viewBox="0 0 60 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M1 11H56" '+(on?'':'stroke-dasharray="4 5"')+'/><path d="M50 5l7 6-7 6"/></svg></div>'
+}
+function draw(){
+ const sol=state.network==="sol"
+ const vip=state.plan==="vip"
+ const s=state.scenario
+ const price=vip?"19.9":"9.9"
+ const tier=vip?"专业版":"进阶版"
+ const net=sol?"Solana":"BSC"
+ const pay=s==="both"?"AB":s==="late"?"":s==="wrong"?"B":s==="repeat"?"A":s
+ const rows=[["阿屿","A","R-401","var(--blue)"],["林舟","B","R-402","var(--green)"]]
+ const ref=k=>sol?"签名 "+(k==="A"?"S1":"S2"):"T1 · 日志 "+(k==="A"?"2":"3")
+ for(const name of Object.keys(state))for(const b of byId(name).querySelectorAll("button"))b.setAttribute("aria-pressed",String(state[name]===b.dataset.key))
+ byId("source").textContent=net+" · "+tier+"　每单 "+price+" USDT"
+ show("summary",'<span>有效入账<b>'+pay.length+'</b></span><span>已开通<b>'+pay.length+' 人</b></span><span>待复核<b>'+(s==="late"?1:0)+'</b></span>')
+ show("lanes",rows.map(([user,key,order,tone])=>{
+  const ok=pay.includes(key)
+  const late=s==="late"&&key==="A"
+  const hit=ok||late
+  const reason=late?"超出有效期":ok?"到账 "+price+" USDT":"尚无入账"
+  const status=late?"迟付待复核":ok?"已开通 · "+tier:"等待付款"
+  return '<div class="lane" style="--tone:'+tone+'"><div class="node"><div class="who"><span class="avatar">'+user.slice(-1)+'</span><span class="name">'+user+'</span><span class="price right">'+price+' <small>USDT</small></span></div><div class="meta"><span class="number">'+order+'</span><span>'+(late?'已过期':'有效期 15 分钟')+'</span></div></div>'+arrow(true)+
+  '<div class="node dest"><div class="flex between"><span class="name">'+(sol?'钱包 '+key+' → ATA '+key:'收款地址 '+key)+'</span><span class="chip">'+(sol?'SPL':'BEP-20')+'</span></div><div class="meta"><span>'+reason+'</span><span>'+(hit?ref(key):'无凭证')+'</span></div></div>'+arrow(hit)+
+  '<div class="node"><div class="status '+(late?'warn':ok?'ok':'')+'">'+status+'</div><div class="meta"><span>'+(ok?(vip?'20':'10')+' 个私人群':'保留原有权益')+'</span><span>'+(ok?'1 个自然月':late?'不自动发放':'未开通')+'</span></div></div></div>'
+ }).join(""))
+ const copy={
+  both:sol?["同一来源、同一槽号，两笔钱分别进入两个代币账户。","系统按 USDT 关联代币账户匹配订单，再核对签名、指令和实际净增。"]:["同一笔交易也能同时付两张订单。","即使付款地址、金额和交易哈希都相同，日志 2 与日志 3 分别记录了不同收款目标。每张订单只开通一次。"],
+  A:["只有阿屿的订单到账。","林舟选择了同样的套餐，目标 B 没有收到有效转账，他的订单继续等待付款。"],
+  B:["后创建的订单可以先开通。","目标 B 对应林舟的订单。系统不会因为阿屿先下单，就把同额转账分给阿屿。"],
+  repeat:["同一凭证读取两次，会员只发放一次。","第一次入账后，系统保留网络、交易和事件序号。重复通知不会再次增加有效期。若确有第二笔转账，则另行复核。"],
+  late:["迟付款留在旧订单，不能抵扣新订单。","阿屿又创建了 R-403，使用全新的目标 C。钱在旧单截止后才转入 A，因此进入复核，R-403 仍待付款。"],
+  wrong:["阿屿误把钱付到了林舟的有效地址。","链上只显示目标 B 收到足额付款，系统据此为林舟开通。转账前务必核对受益账号和订单号。争议由财务查证。"]
+ }[s]
+ show("explain","<b>"+copy[0]+"</b><p>"+copy[1]+"</p>")
+ const records=rows.filter(r=>pay.includes(r[1])||s==="late"&&r[1]==="A").map(r=>[ref(r[1]),r[1],r[2],s==="late"?"已转复核":"入账成功",s==="late"?"warn":"ok"])
+ if(s==="repeat")records.push([ref("A"),"A","R-401","重复已忽略","dim"])
+ if(s==="late")records.push(["—","C","R-403","新单待付","dim"])
+ show("records",records.map(r=>'<tr>'+r.map((v,i)=>i<4?'<td class="'+(i===3?r[4]:'')+'">'+v+'</td>':'').join("")+'</tr>').join(""))
+ byId("ledgerLabel").textContent=sol?"按签名和指令去重":"按交易和日志去重"
+ show("steps",'<div><b>用户付款</b><span>'+(sol?'转到订单专属钱包，核对 USDT 代币账户。':'只向本订单的 BSC 地址转入指定 USDT。')+'</span></div><div><b>确认开通</b><span>校验目标、资产、金额、时间与最终确认。</span></div><div><b>资金归集</b><span>独立核对后再转入 '+net+' 金库，不影响开通。</span></div>')
+}
+for(const group of Object.keys(state))byId(group).onclick=e=>{
+ const b=e.target.closest("button")
+ if(b){state[group]=b.dataset.key;draw()}
+}
+byId("theme").onclick=()=>document.body.classList.toggle("day")
+draw()
+</script></body></html>

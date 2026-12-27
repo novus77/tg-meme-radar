@@ -1,0 +1,324 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Meme 雷达 · V2.0 交互原型</title>
+<style>
+*{box-sizing:border-box}body{margin:0;--bg:#f4f5f8;--card:#fff;--fg:#171a22;--mut:#737989;--line:#e7e9ef;--hover:#f7f9fc;--well:#ebedf2;--blue:#146df3;--tint:#e7f0ff;--green:#00875d;--red:#cd4349;--shadow:0 2px 5px #161e3404;--rail:#fafbfd;background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+body.dark,.night{color-scheme:dark;--bg:#101115;--card:#1b1d23;--fg:#f4f5fc;--mut:#a0a6b4;--line:#30333c;--hover:#242832;--well:#282b33;--blue:#73adff;--tint:#203554;--green:#52d5a3;--red:#ff878c;--rail:#15171c}
+button,input{font:inherit;color:inherit}button{border:0;background:none;cursor:pointer;padding:0;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:500}button:hover{color:var(--blue);filter:brightness(.96)}button:disabled{opacity:.47;cursor:default}button:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}input{min-width:0;background:var(--hover);border:1px solid var(--line);border-radius:9px;padding:10px 12px;width:100%}svg{flex:none;vertical-align:middle}h1,h2,h3,p{margin:0}h1{font-size:24px;letter-spacing:-.7px}h2{font-size:16px;letter-spacing:-.25px}h3{font-size:14px}small,.mut{font-size:12px;color:var(--mut);font-weight:400}small{display:block}b{font-weight:600}.row,.between,header,nav button,.btn,.seg,.navtop,.brand,.stat,.top,.user,.title{display:flex;align-items:center;gap:10px}.between,.top,.title{justify-content:space-between}.grow{flex:1;min-width:0}.wrap{flex-wrap:wrap}.stack{display:grid;gap:16px;align-content:start}.navtop{height:60px;position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);padding:0 23px;z-index:6;justify-content:space-between}.brand{font-size:18px;font-weight:690;letter-spacing:-.6px}.logo{border-radius:10px;background:linear-gradient(145deg,#43baff,#075bf5 80%);color:white;padding:5px;box-shadow:0 3px 8px #006aff26}.seg{background:var(--well);gap:2px;padding:3px;border-radius:10px;max-width:100%;overflow:auto}.seg button{padding:6px 13px;font-size:13px;color:var(--mut);border-radius:7px}.seg .sel{background:var(--card);box-shadow:0 1px 4px #1112;color:var(--fg);font-weight:600}.navtop .seg .sel{color:var(--blue)}.icon{width:32px;height:32px;border-radius:8px;color:var(--mut)}.icon:hover{background:var(--well)}.tag,.online,.bad{display:inline-flex;align-items:center;gap:5px;background:var(--tint);color:var(--blue);border-radius:6px;font-size:11px;padding:3px 7px;font-weight:500;white-space:nowrap;letter-spacing:0}.online{background:color-mix(in srgb,var(--green) 10%,transparent);color:var(--green)}.bad{color:var(--red);background:color-mix(in srgb,var(--red) 9%,transparent)}.dim{background:var(--well);color:var(--mut)}.dot{display:inline-block;background:#19bf82;border-radius:100%;width:7px;height:7px;box-shadow:0 0 0 3px #17ba7917}
+.shell{display:grid;grid-template-columns:194px minmax(0,1fr)}nav{background:var(--rail);border-right:1px solid var(--line);padding:24px 13px 16px;display:flex;flex-direction:column;position:sticky;top:60px;height:calc(100vh - 60px);gap:4px;overflow:auto}nav button{justify-content:flex-start;text-align:left;padding:12px 15px;gap:12px;border-radius:10px;width:100%}nav button svg{color:var(--mut)}nav button:hover{background:var(--well)}nav .sel,nav .sel svg{background:var(--tint);color:var(--blue);font-weight:600}nav label{font-size:11px;color:var(--mut);margin:3px 15px 9px}nav hr{width:86%;border:0;border-top:1px solid var(--line);margin:15px auto}.user{border-top:1px solid var(--line);border-radius:0;padding:17px 5px 4px}.face,.tile{height:35px;width:35px;border-radius:50%;background:linear-gradient(140deg,#8baafa,#3857b3);font-size:14px;color:white;display:grid;place-items:center;flex:none}.tile{border-radius:11px;background:color-mix(in srgb,var(--c) 11%,var(--card));color:var(--c)}main{min-width:0;padding:24px 28px 36px;width:100%;max-width:1660px;margin:auto;margin-top:0}.top{margin-bottom:20px}.top p{margin-top:4px}.btn{justify-content:center;padding:8px 13px;background:var(--card);border:1px solid var(--line);border-radius:9px;font-size:13px;box-shadow:var(--shadow);display:inline-flex;gap:6px}.primary{color:white!important;background:#156ff1;border-color:transparent}.link{color:var(--blue);font-size:13px}.danger{color:var(--red)}.search{background:var(--card);border:1px solid var(--line);padding:7px 12px;border-radius:10px;color:var(--mut);width:min(25vw,300px);justify-content:flex-start;font-weight:400;font-size:13px}.card{background:var(--card);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow);min-width:0;overflow:hidden}.title{padding:16px 18px;min-height:56px}.title h2{display:flex;align-items:center;gap:8px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.stat{padding:17px;gap:13px}.stat .tile{width:40px;height:40px;border-radius:12px}.stat strong{font-size:26px;line-height:1.2;letter-spacing:-.7px}.stat small{margin-bottom:4px}.columns{display:grid;grid-template-columns:minmax(0,1.94fr) minmax(305px,1fr);gap:16px;align-items:start}.overflow{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left;white-space:nowrap}td,th{border-top:1px solid var(--line);padding:12px 13px}th{color:var(--mut);background:var(--hover);font-weight:500;font-size:12px;padding-block:10px}td:first-child,th:first-child{padding-left:19px}td:last-child,th:last-child{padding-right:19px;text-align:right}tbody tr[data-do],.item[data-do]{cursor:pointer}tbody tr[data-do]:hover,.item[data-do]:hover{background:var(--hover)}.rank{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;font-size:12px;color:var(--mut);font-weight:600}.r0{background:#fff0cd;color:#bf7400}.r1{background:#eaf0fa;color:#657a9d}.r2{background:#ffe6d8;color:#c4622a}.token{position:relative;flex:none;display:inline-flex}.token>svg{border-radius:50%}.token i{position:absolute;bottom:-2px;right:-3px;background:#15171c;border:1.5px solid var(--card);width:16px;height:16px;display:grid;place-items:center;border-radius:50%}.coin b{font-size:14px}.coin small{margin-top:1px;font-size:11px}.heat{display:flex;gap:7px;align-items:center;color:var(--blue);font-weight:600}.heat i{width:48px;border-radius:5px;height:5px;background:var(--well);overflow:hidden}.heat em{display:block;height:100%;background:#3687ff;border-radius:6px}.up{color:var(--green)}.down{color:var(--red)}.item{padding:14px 18px;border-top:1px solid var(--line);display:flex;align-items:center;gap:12px;min-width:0}.dense .item{padding-block:11px}.item .end{margin-left:auto;text-align:right}.pad{padding:20px}.pill{padding:5px 9px;border-radius:7px;font-size:12px;background:var(--well)}.switch{height:22px;width:38px;background:#b9c0ce;padding:3px;border-radius:20px;flex:none;justify-content:start}.switch:before{content:"";width:16px;height:16px;border-radius:50%;background:white;box-shadow:0 1px 3px #1113}.switch.on{background:#1878f8;justify-content:end}.empty{text-align:center;padding:48px 10px;color:var(--mut);font-size:13px}.empty svg{display:block;margin:0 auto 10px}.form{display:grid;gap:9px}.form label{font-size:13px;color:var(--mut)}.hint{background:var(--hover);border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.7;color:var(--mut)}.break{overflow-wrap:anywhere;white-space:normal}.login{margin:7vh auto;max-width:420px;padding:32px}.login .logo{width:50px;height:50px}.sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(325px,100%),1fr));gap:14px}.sources .card{padding:18px;display:grid;gap:17px}.star{color:#f5a915}.star svg{fill:currentColor}.stat strong,.nowrap{white-space:nowrap}.qty{font-size:12px;font-weight:500;background:var(--well);border-radius:6px;padding:2px 7px;color:var(--mut)}.chart{display:flex;align-items:end;height:182px;gap:8px;padding:29px 22px 0}.chart i{display:block;position:relative;flex:1;background:linear-gradient(#398aff,#a6cfff);border-radius:5px 5px 1px 1px}.chart i:after{content:attr(data-n);position:absolute;top:-19px;width:100%;text-align:center;font:11px system-ui;color:var(--mut)}.chart i:hover{background:#146df3}.modal{position:fixed;inset:0;display:grid;place-items:center;z-index:22;background:#10192c55;backdrop-filter:blur(5px);padding:16px}.dialog{max-height:90vh;overflow:auto;max-width:100%;width:455px;box-shadow:0 20px 80px #1113}.dialog>.title{position:sticky;top:0;z-index:1;background:var(--card);border-bottom:1px solid var(--line)}.dialog .item{padding-inline:0}.dialog .coin{min-width:125px}.notice{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--fg);color:var(--card);padding:11px 18px;border-radius:12px;z-index:55;box-shadow:0 6px 28px #1113;max-width:90%;pointer-events:none}
+.split{display:grid;grid-template-columns:minmax(0,1fr) 380px;height:calc(100vh - 60px)}.market{position:relative;overflow:auto;background:#0e0f12;color:var(--fg);padding:18px}.market .card{border-radius:11px}.market .item{padding:17px 13px}.market .grow{overflow:hidden}.market h1{font-size:19px}.trades{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sidebar{overflow:auto;padding:16px;background:var(--bg);border-left:1px solid var(--line)}.sidebar .item{padding:12px}.sidebar .seg button{flex:1;padding:6px 7px;font-size:12px}.sidebar .seg{width:100%}.sim{position:relative;height:118px;display:flex;align-items:center;gap:8px;justify-content:center}.toastcard,.native{width:268px;border-radius:9px;min-height:70px;display:flex;align-items:center;padding:9px;gap:8px;background:#1f2126;color:white;box-shadow:inset 0 0 0 1px #464e5b}.toastcard{font-size:11.5px}.toastcard .row{gap:5px}.toastcard .link,.toastcard b{color:var(--ink);font-size:12px}.toastcard .pill{background:#ffffff12;color:var(--ink);padding:3px 8px;font-size:11px}.toastcard .coin{flex:none}.toastcard .icon{height:18px;width:18px;color:#ddd}.ellipsis{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.toastcard small{color:#d3d4df}.toastcard .token i{width:auto;bottom:-5px;right:0;font:9px system-ui;padding:1px 4px;border:0;color:var(--ink)}.native{font-size:12px;border:1px solid #386d50;box-shadow:none;background:#212121}.p0{--ink:#78f2ce;background:linear-gradient(112deg,#392451,#28233c 54%,#133a36);box-shadow:inset 0 0 0 1px #8f73d0}.p1{--ink:#ffda68;background:linear-gradient(105deg,#423416,#2d281b);box-shadow:inset 0 0 0 1px #b38c2e}.p2{--ink:#a6beff;background:linear-gradient(105deg,#25345b,#21243c);box-shadow:inset 0 0 0 1px #678ae6}.p3{--ink:#99c8ff}.sim.right{flex-direction:row-reverse}.tiny{font-size:11px}.wide{width:100%}.menu{display:none}
+@media(max-width:1220px){.shell{grid-template-columns:168px minmax(0,1fr)}main{padding:19px 16px}.stat{padding:14px;gap:9px}td,th{padding-inline:8px}.heat i{width:32px}.columns{grid-template-columns:minmax(0,1.9fr) minmax(270px,1fr)}.item{padding-inline:13px}.desktop{display:none}}
+@media(max-width:1060px){.columns{grid-template-columns:1fr}.columns>.stack{grid-template-columns:1fr 1fr}.trades{grid-template-columns:1fr}.sim .native{display:none}.stat .tile{display:none}.navtop{padding:0 12px}.seg button{padding:6px 9px}.stats{gap:8px}.top,.between{flex-wrap:wrap}.navtop .seg svg{display:none}}
+@media(max-width:800px){.shell{display:block}nav{position:fixed;z-index:8;width:210px;left:0;display:none;box-shadow:8px 12px 24px #0002}nav.open{display:flex}.menu{display:inline-flex}.navtop .brand span,.navtop .tag,.hide-sm{display:none}.navtop{gap:5px}.navtop .row{gap:2px}.navtop .seg button{font-size:12px;padding:6px}.split{display:flex;flex-direction:column;height:auto}.sidebar{order:-1;width:min(100%,420px);margin:auto;min-height:540px}.market{padding:12px}.sim{height:96px}.stats{grid-template-columns:1fr 1fr}.stat .tile{display:grid}.columns>.stack{grid-template-columns:1fr}.top{gap:12px}.top h1{font-size:20px}.search{width:auto}.search span{display:none}.item{flex-wrap:wrap;gap:8px}.card .item .grow{min-width:105px}.stat strong{font-size:22px}.stat{padding:11px}.navtop .logo{width:29px;height:29px}.seg button{font-size:12px}.card .title{padding:13px}.form .seg{flex-wrap:wrap}.dialog .row{flex-wrap:wrap}main{padding:15px 12px}.stack{gap:12px}}
+</style>
+<body><div id="app"></div><div id="overlay"></div><div id="status" role="status"></div>
+<script>
+const $=id=>document.getElementById(id)
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const paths={
+radar:'M21 12a9 9 0 1 1-9-9 M17 12a5 5 0 1 1-5-5 M12 12l9-9 M12 11v2',
+grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+pulse:'M2 12h5l3-9 4 18 3-9h5',star:'M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z',
+source:'M4 4h16v5H4zM4 15h16v5H4zM8 6.5h.1M8 17.5h.1',
+gear:'M10 2h4l.7 2.5 2.4 1.3 2.5-.5 2 3.4-1.8 2v2.6l1.8 2-2 3.4-2.5-.5-2.4 1.3L14 22h-4l-.7-2.5-2.4-1.3-2.5.5-2-3.4 1.8-2v-2.6l-1.8-2 2-3.4 2.5.5 2.4-1.3z M15.4 12a3.4 3.4 0 1 1-6.8 0 3.4 3.4 0 1 1 6.8 0',
+screen:'M2 4h20v13H2zM12 17v4M8 21h8',plugin:'M3 4h18v16H3zM14 4v16M17 8h1',
+admin:'M12 2l8 3v7q0 6-8 10-8-4-8-10V5zM8 12l3 3 5-6',
+moon:'M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10z',sun:'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1',
+reset:'M3 4v6h6M4 9a8.5 8.5 0 1 1 1 9',search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
+people:'M15 20v-2a6 5 0 0 0-12 0v2M12.5 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0M16 4a3 3 0 0 1 0 6m1 4q4 0 4 5',
+chat:'M4 4h16v13H9l-5 4zM8 9h8m-8 4h5',box:'M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M8 5l8 5',
+spark:'M10 3Q9 10 2 12q7 1 8 9 1-8 8-9-7-2-8-9z M19 2v6m-3-3h6',
+fire:'M12 22C2 21 2 12 8 7q0 4 2 4 4-5 2-9 8 4 8 12 0 7-8 8zM10 21q-2-3 2-7 4 4 2 7',
+trend:'M3 17l6-6 4 4 8-9m-6 0h6v6',arrow:'M9 6l6 6-6 6',down:'M6 9l6 6 6-6',plus:'M12 5v14M5 12h14',x:'M6 6l12 12M6 18L18 6',menu:'M3 6h18M3 12h18M3 18h18',
+bot:'M4 7h16v13H4zM12 7V3m-2 0h4M8 12v2m8-2v2M2 12v4m20-4v4',key:'M13 14a6 6 0 1 0-3-3l-8 8v3h4l2-2v-2h2zM16 7h1',
+lock:'M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3M12 14v3',world:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20',
+log:'M5 3h14v18H5zM9 8h6M9 12h6M9 16h4',copy:'M9 9h12v12H9zM15 6V3H3v12h3',check:'M4 12l5 5 11-11',link:'M9 15l6-6m-4-2 2-2a4 4 0 1 1 6 6l-2 2M7 11l-2 2a4 4 0 1 0 6 6l2-2',send:'M2 11l20-8-5 18-6-5-4 2 1-5 9-6-10 5z'}
+function ic(n,size=17,c='currentColor'){return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" stroke="'+c+'" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[n]+'"/></svg>'}
+const logo=ic('radar',34).replace('<svg','<svg class="logo"')
+const btn=(label,action,style='btn',icon='')=>'<button class="'+style+'" data-do="'+action+'">'+(icon?ic(icon,16):'')+label+'</button>'
+const ib=(i,a,t)=>'<button class="icon" data-do="'+a+'" title="'+t+'" aria-label="'+t+'">'+ic(i)+'</button>'
+const tag=(s,c='')=>'<span class="tag '+c+'">'+s+'</span>'
+const seg=(list,idx,a)=>'<div class="seg">'+list.map((t,i)=>btn(t,a+':'+i,idx===i?'sel':'')).join('')+'</div>'
+const sw=(on,a,label)=>'<button class="switch '+(on?'on':'')+'" role="switch" aria-checked="'+on+'" aria-label="'+label+'" data-do="'+a+'"></button>'
+const colors=['#2077fb','#9256e5','#0caa9e','#f49423','#e85374','#5686ba']
+const tile=(i,n=0)=>'<span class="tile" style="--c:'+colors[n%6]+'">'+ic(i,19)+'</span>'
+const chains=['Solana','BSC','Ethereum']
+const ci=i=>'<svg width="14" height="14" viewBox="0 0 20 20">'+['<path fill="#23ddb2" d="M4 3h14l-3 3H1z"/><path fill="#7875ed" d="M1 8h14l3 3H4z"/><path fill="#a968ff" d="M4 13h14l-3 3H1z"/>','<path fill="#edb000" d="M10 0l6 6-2 2-4-4-4 4-2-2zM0 10l3-3 3 3-3 3zm14 0 3-3 3 3-3 3zM10 20l-6-6 2-2 4 4 4-4 2 2zM7 10l3-3 3 3-3 3z"/>','<path fill="#7186ff" d="M10 0l6 10-6 3-6-3zM4 11l6 4 6-4-6 9z"/><path fill="#5262c7" d="M10 0l6 10-6 3zM10 15l6-4-6 9z"/>'][i]+'</svg>'
+const names=['Mochi','蓝鲸','Orbit','KUMA','MoonCat','豆豆','Pico','Nova','小橘','Bubbles','Echo','MINT']
+const net=[0,1,2,0,0,1,2,1,0,2,1,0]
+const caps=['2.41M','865K','1.08M','328K','642K','183K','5.6M','96K','742K','46K','107K','89K']
+const art=['#ffbe74','#52b8ed','#7374eb','#d68361','#97aafa','#b6de84','#f0a9c7','#1a2949','#ffcc98','#57c9d3','#a494eb','#3cb997']
+function avatar(i,size=35,toast=false){
+const face=['<path d="M7 21L8 7l9 6h7l8-6 1 15C37 38 4 38 7 21" fill="#fff5dc"/><path d="M9 9l6 5-6 3m22-8-6 5 6 3" fill="#fa967e"/>','<path fill="#136fb5" d="M4 21q0-13 16-9 7 1 10 10l7-6-2 10Q13 38 4 21"/><path fill="#d7fbff" d="M5 22q15 6 28 3Q13 38 5 22"/><circle cx="12" cy="18" r="2"/><path d="M17 9q-2-7-6-3m7 3q3-7 6-4" fill="none" stroke="white" stroke-width="2"/>','<circle cx="20" cy="20" r="11" fill="#fff1dc"/><ellipse transform="rotate(-32 20 20)" cx="20" cy="20" rx="19" ry="5" fill="none" stroke="#ffb25c" stroke-width="3"/>','<g fill="#633a2d"><circle cx="10" cy="13" r="6"/><circle cx="30" cy="13" r="6"/><circle cx="20" cy="22" r="13"/></g><ellipse cx="20" cy="24" rx="9" ry="7" fill="#ffe4c3"/>','<path fill="#24233e" d="M6 26L8 7l9 6h7l7-6 3 19Q20 41 6 26"/><path fill="#fff" d="M15 19h-4v4h4zM28 19h-4v4h4z"/>','<path d="M8 24Q3 12 16 9Q35 5 32 24Q29 34 18 33Q8 33 8 24" fill="#f6ffdf"/><path d="M20 12Q18 4 28 4Q29 11 20 12" fill="#368853"/>'][i%6]
+return '<span class="token"><svg width="'+size+'" height="'+size+'" viewBox="0 0 40 40"><rect width="40" height="40" fill="'+art[i]+'"/>'+face+([0,3,5].includes(i%6)?'<g fill="#282539"><circle cx="14" cy="21" r="1.7"/><circle cx="26" cy="21" r="1.7"/><path d="M18 24h4l-2 3z"/></g>':'')+'</svg><i>'+(toast?['SOL','BSC','ETH'][net[i]]:ci(net[i]))+'</i></span>'}
+const address=i=>net[i]?'0x'+(1835+i*974).toString(16).padStart(4,'b')+'abcd'.repeat(8)+(1002+i*371):'7vyE'+('kT8m'+(12+i)).repeat(6)+'pump'
+const short=i=>address(i).slice(0,6)+'…'+address(i).slice(-5)
+const coin=(i,size)=>'<div class="row coin">'+avatar(i,size)+'<div><b>'+names[i]+'</b><small>'+short(i)+'</small></div></div>'
+const key='meme-radar-review-2.0'
+const members=['阿屿','林舟','小北','松子','阿洛','青禾','江屿','泽宇','南风','山川','星野','海盐']
+const account=(name,vip,groups,subs)=>({name,vip,groups,subs,seen:[...groups,6],off:[],stars:[],follow:[0,1],disabled:false,devices:true,plugin:true,alerts:[true,true],bg:0,side:0,count:3,period:1,defaultNet:0})
+const source=(name,pub=false,on=true)=>({name,pub,on,grant:true})
+function initial(){return {uid:0,dark:false,login:true,users:[account('陆遥',true,[0,1,2],[3,4]),account('陈安',false,[1],[]),account('许夏',true,[2],[4])],sources:[source('链上研究所'),source('早鸟交流群'),source('深海俱乐部'),source('北极星精选',true),source('鲸鱼观察站',true),source('新币风向标',true),source('夜航研究社')],bot:true,market:true,requests:[{uid:1,name:'朝阳研习社',state:0}],codes:[{code:'DEMO-2026',used:false}],log:['主机器人已连接','群主已授权「北极星精选」公开分发','陆遥已登录 Chrome 插件'],extra:[]}}
+function read(){try{return JSON.parse(localStorage.getItem(key))||initial()}catch{return initial()}}
+let db=read(),surface=0,page=0,tab=0,chain=0,period=1,sourceId=-1,site=0,panelNet=1,plug=0,sort=0,dismissed=[],shot=true,selected=-1,modal='',timer
+const u=()=>db.users[db.uid],src=i=>db.sources[i],valid=()=>db.login&&!u().disabled
+function allowed(i){const s=src(i);return !!s&&s.on&&s.grant&&(s.pub?u().vip&&u().subs.includes(i):u().groups.includes(i))}
+const active=()=>db.sources.map((s,i)=>i).filter(i=>allowed(i)&&!u().off.includes(i))
+function save(msg){if(msg)db.log.unshift(msg);try{localStorage.setItem(key,JSON.stringify(db))}catch{}}
+const toggle=(a,i)=>a.includes(i)?a.splice(a.indexOf(i),1):a.push(i)
+const times=[5,15,60]
+const minutes=['5 分钟','15 分钟','1 小时']
+function signals(all=false,limit=times[period]){
+ if(!all&&!valid())return []
+ const ids=all?db.sources.map((s,i)=>i).filter(i=>src(i).on&&src(i).grant):active()
+ const events=[]
+ for(const id of ids){
+ if(id>6)continue
+ for(let i=0;i<12;i++){
+ if((id+i*2)%7===6||i>7&&id!==i%5)continue
+ const count=Math.max(1,Math.round((12-i)*.68)-((id+i)%3))
+ for(let k=0;k<count;k++){
+ const age=((i*37+id*19+k*53)%3570)+(i===0?4:12)
+ const t=k===0?([8,21,49,71,93,173,235,343,392,510,725,55][i]+id*13):k>=3?300+((k*823+id*353+i*941)%3270):age
+ if(t<limit*60)events.push({id,i,t,a:(id*5+i+k*3)%members.length})
+ }}}
+ return [...db.extra.filter(e=>ids.includes(e.id)),...events].filter(e=>all||((!chain||net[e.i]===chain-1)&&(sourceId<0||sourceId===e.id))).sort((a,b)=>a.t-b.t)
+}
+const who=e=>src(e.id).pub?'匿名成员':members[e.a]
+const persons=a=>new Set(a.map(e=>src(e.id).pub?'anon'+e.id+'-'+e.a:e.a)).size
+function board(events=signals()){
+ return names.flatMap((_,i)=>{
+ const list=events.filter(e=>e.i===i)
+ if(!list.length)return []
+ const groups=new Set(list.map(e=>e.id)).size,people=persons(list),mentions=list.length
+ const recent=list.filter(e=>e.t<times[period]*30).length
+ return [{i,list,groups,people,mentions,age:list.at(-1).t,delta:recent*2-mentions,score:Math.min(99,Math.round(11*Math.sqrt(mentions)+people*1.6+groups*3))}]
+ }).sort((a,b)=>b.score-a.score||b.mentions-a.mentions)
+}
+const age=t=>t<60?t+' 秒前':Math.floor(t/60)+' 分钟前'
+const money=i=>db.market?'$'+caps[i]:'—'
+const empty=(t='当前筛选下暂无信号')=>'<div class="empty">'+ic('pulse',25)+t+'</div>'
+const title=(s,right='',i='',color='currentColor')=>'<div class="title"><h2>'+(i?ic(i,18,color):'')+s+'</h2>'+right+'</div>'
+const card=(s,h,r='',i='',c)=>'<section class="card">'+title(s,r,i,c)+h+'</section>'
+const row=(a,b='',c='',action='')=>'<div class="item" '+(action?'data-do="'+action+'" tabindex="0" role="button"':'')+'>'+a+'<div class="grow">'+b+'</div>'+c+'</div>'
+const table=(cols,rows)=>'<div class="overflow"><table><thead><tr>'+cols.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table></div>'+(!rows.length?empty():'')
+const tr=(cols,a='')=>'<tr '+(a?'data-do="'+a+'" tabindex="0"':'')+'>'+cols.map(c=>'<td>'+c+'</td>').join('')+'</tr>'
+const stats=list=>'<div class="stats">'+list.map(([n,v,i],j)=>'<div class="stat card">'+tile(i,j)+'<div><small>'+n+'</small><strong>'+v+'</strong></div></div>').join('')+'</div>'
+const label=(a,b)=>'<b>'+a+'</b><small>'+b+'</small>'
+const groupName=i=>src(i).pub?'公共信号源':'私人群聊'
+const link=(t,a)=>btn(t,a,'link')
+const go=(n,t='查看全部')=>link(t+ic('arrow',13),'page:'+n)
+function notify(t){clearTimeout(timer);$('status').innerHTML='<div class="notice">'+esc(t)+'</div>';timer=setTimeout(()=>$("status").innerHTML='',2900)}
+function pop(t,html){$('overlay').innerHTML='<div class="modal"><div class="dialog card" role="dialog" aria-modal="true" aria-label="'+t+'">'+title(t,ib('x','close','关闭'))+'<div class="pad stack">'+html+'</div></div></div>';document.body.style.overflow='hidden';$('overlay').querySelector('input')?.focus()}
+function close(){modal='';$('overlay').innerHTML='';document.body.style.overflow=''}
+const deskNav=['雷达首页','实时信号','重点追踪','信号源管理','系统设置']
+const opsNav=['数据概览','用户管理','授权码管理','群聊管理','公共信号源','机器人管理','行情管理','系统日志']
+function nav(){
+ if(surface===0&&!valid())return '<nav><label>账号访问</label>'+btn('演示登录','accounts','sel','send')+'</nav>'
+ const admin=surface===2,items=admin?opsNav:deskNav,icons=admin?['grid','people','key','lock','world','bot','pulse','log']:['grid','pulse','star','source','gear']
+ return '<nav><label>'+(admin?'平台管理':'我的工作台')+'</label>'+items.map((n,i)=>(i===3?'<hr><label>'+(admin?'数据与服务':'管理')+'</label>':'')+btn(ic(icons[i],18)+n+(i===1&&!admin&&db.bot?'<i class="dot" style="margin-left:auto"></i>':i===3&&admin&&db.requests.some(r=>!r.state)?tag('待审'):''),'page:'+i,i===page?'sel':'')).join('')+'<div class="grow"></div>'+(!admin?btn(tile('source',2)+'<div>'+label('监控中 · '+active().length,'管理信号源')+'</div>','page:3',''):'')+btn('<span class="face">'+(admin?'管':u().name[0])+'</span><div class="grow">'+label(admin?'运营管理员':u().name,admin?'演示角色':u().vip?'专业会员':'基础用户')+'</div>'+ic('down',15),'accounts','user')+'</nav>'
+}
+function header(){
+ return '<div class="navtop"><div class="row">'+(surface!==1?btn(ic('menu'),'menu','icon menu'):'')+'<div class="brand">'+logo+'<span>Meme 雷达</span>'+tag('V2.0')+'</div></div>'+seg(['用户工作台','Chrome 插件','管理后台'].map((n,i)=>ic(['screen','plugin','admin'][i],16)+n),surface,'surface')+'<div class="row"><span class="mut hide-sm">交互原型 · 模拟数据</span>'+ib(db.dark?'sun':'moon','theme','切换黑白主题')+ib('reset','reset','重置演示')+'</div></div>'
+}
+function filter(){
+ return '<div class="between"><div class="row wrap">'+btn(ic('source',16)+(sourceId<0?'全部来源 · '+active().length:src(sourceId).name)+ic('down',14),'choose')+seg(['全部链',...chains.map((n,i)=>ci(i)+n)],chain,'chain')+'</div>'+seg(minutes,period,'period')+'</div>'
+}
+function ranking(rows){
+ const list=rows.slice().sort((a,b)=>sort?b.mentions-a.mentions:b.score-a.score)
+ const me=i=>'<button aria-label="'+(u().stars.includes(i)?'取消关注':'关注')+names[i]+'" data-do="star:'+i+'" class="'+(u().stars.includes(i)?'star':'mut')+'">'+ic('star',15)+'</button>'
+ return card('热度榜',table(['#','代币 / CA',link('热度'+(!sort?' ↓':''),'sort:0'),link('提及'+(sort?' ↓':''),'sort:1'),'人数','来源','市值','关注'],list.map((r,n)=>tr(['<span class="rank r'+n+'">'+(n+1)+'</span>',coin(r.i),'<div class="heat">'+r.score+'<i><em style="width:'+r.score+'%"></em></i></div>',r.mentions,r.people,r.groups,money(r.i),me(r.i)],'detail:'+r.i))),tag(minutes[period]+' · '+rows.length+' 币','dim'),'fire','#f3712a')
+}
+function home(){
+ const list=signals(),rs=board(list),first=rs.slice().sort((a,b)=>a.age-b.age)
+ const trending=rs.filter(r=>r.delta>0).sort((a,b)=>b.delta-a.delta)
+ const mini=(set,delta)=>'<div class="dense">'+(set.slice(0,4).map(r=>row(coin(r.i,30),'','<div class="end">'+(delta?'<b class="up">+'+r.delta+' 次</b><small>较前半段</small>':label(age(r.age),src(r.list.at(-1).id).name))+'</div>','detail:'+r.i)).join('')||empty())+'</div>'
+ return filter()+stats([['有效提及',list.length,'chat'],['参与账号',persons(list),'people'],['活跃代币',rs.length,'box'],['监控来源',sourceId<0?active().length:1,'source']])+'<div class="columns">'+ranking(rs)+'<div class="stack">'+card('热度飙升',mini(trending,true),link('查看全部 ›','more:0'),'trend','#247af8')+card('窗口内首次发现',mini(first,false),link('查看全部 ›','more:1'),'spark','#ed9a26')+'</div></div>'
+}
+function feed(list,mini=false){
+ return list.map(e=>row(avatar(e.i,mini?29:34),'<b>'+who(e)+'</b> <span class="mut">提及</span> <b>'+names[e.i]+'</b><small>'+src(e.id).name+' · '+chains[net[e.i]]+'</small>',(mini?'':tag(groupName(e.id),src(e.id).pub?'':'dim'))+'<span class="mut">'+age(e.t)+'</span>','detail:'+e.i)).join('')||empty()
+}
+function tracking(){const a=signals(),people=[...new Set(a.filter(e=>!src(e.id).pub).map(e=>e.a))];return filter()+seg(['关注代币','关注人员','共同提及'],tab,'tab')+(tab===0?card('关注代币',board(a).filter(r=>u().stars.includes(r.i)).map(r=>row(coin(r.i),r.mentions+' 次提及',link('查看详情','detail:'+r.i))).join('')||empty('在热度榜点击星标，关注的代币会显示在这里。'),go(0,'前往热度榜')):tab===1?card('私人群活跃成员',people.map(i=>row(tile('people',i),label(members[i],a.filter(e=>!src(e.id).pub&&e.a===i).length+' 次提及'),btn(u().follow.includes(i)?'取消关注':'关注','follow:'+i))).join('')||empty()):card('至少两位关注成员共同提及',board(a).filter(r=>new Set(r.list.filter(e=>!src(e.id).pub&&u().follow.includes(e.a)).map(e=>e.a)).size>=2).map(r=>row(coin(r.i),[...new Set(r.list.filter(e=>!src(e.id).pub&&u().follow.includes(e.a)).map(who))].join('、'),link('详情','detail:'+r.i))).join('')||empty('试试关注更多私人群成员')))
+}
+function sources(){
+ const pub=tab===1
+ return '<div class="between">'+seg(['我的群聊','公共信号源','申请记录'],tab,'tab')+btn('申请接入','apply','btn primary','plus')+'</div>'+
+ (tab===2?card('申请记录',db.requests.filter(r=>r.uid===db.uid).map(r=>row(tile('lock'),label(r.name,'私人群聊 · 接入申请'),tag(['待审核','已接入 · 待验证','已拒绝'][r.state]))).join('')||empty('还没有申请记录')):
+ '<div class="hint">'+(pub?'仅展示群主明确授权分发的信号源。专业会员可订阅，发言人默认匿名。':'每个群只接入一个官方机器人。验证本人 Telegram 群成员身份后才能监控，退出群聊即失去权限。')+'</div><div class="sources">'+db.sources.map((s,i)=>{
+ if(s.pub!==pub||!s.grant||!s.on||(!pub&&!u().groups.includes(i)&&!u().seen.includes(i)&&!db.requests.some(r=>r.name===s.name&&r.uid===db.uid&&r.state===1)))return ''
+ const ok=allowed(i),on=active().includes(i)
+ return '<section class="card"><div class="row">'+tile(pub?'world':'lock',i)+'<div class="grow">'+label(s.name,pub?'已授权分发 · 匿名':'官方机器人已接入')+'</div>'+tag(ok?pub?'已订阅':'已验证':pub?'可订阅':'待验证',ok?'online':'dim')+'</div><div class="between">'+(ok?'<div class="row">'+sw(on,'monitor:'+i,'监控'+s.name)+(on?'监控中':'已暂停')+'</div>'+link(pub?'取消订阅':'模拟退群',(pub?'sub:':'leave:')+i):'<span class="mut">'+(pub?'专业会员可用':'需核对本人群身份')+'</span>'+btn(pub?u().vip?'订阅':'激活会员':'验证身份',(pub?'sub:':'verify:')+i,'btn primary'))+'</div></section>'
+ }).join('')+'</div>')
+}
+const alertPrefs=()=>'<div class="stack">'+['GMGN','Debot'].map((s,i)=>row(tile('chat',i),s+' 网页提醒',sw(u().alerts[i],'alerts:'+i,s+' 网页提醒'))).join('')+'<div class="form"><label>背景颜色</label>'+seg(['跟随当前链','跟随代币链','平台原色'],u().bg,'bg')+'<label>吸附位置</label>'+seg(['原生通知左侧','原生通知右侧'],u().side,'side')+'<label>最多同时显示</label>'+seg(['1 张','2 张','3 张'],u().count-1,'count')+'</div><div class="hint">紧凑卡片 · 停留 8 秒 · 返回交易面板时补弹最近 30 秒内的未读信号</div></div>'
+function settings(){return seg(['我的账号','会员中心','设备管理','弹窗设置','看板偏好'],tab,'tab')+
+ [()=>card('我的账号',row('<span class="face">'+u().name[0]+'</span>',label(u().name,'Telegram · 演示账号 00'+(db.uid+1)),btn('切换账号','accounts'))+row(tile('key'),u().vip?'专业会员':'基础用户',link('管理会员','tab:1'))+row(tile('link',2),'Telegram 授权登录',btn('退出登录','logout','btn danger'))),
+ ()=>card('会员中心','<div class="pad stack"><h2>'+(u().vip?'专业会员 · 有效':'基础用户')+'</h2><p>私人群需验证成员身份。专业会员可额外订阅已授权的公共信号源。</p><div>'+btn('输入授权码','activate','btn primary')+'</div></div>',tag('权益演示')),
+ ()=>card('登录设备',row(tile('screen'),'本机工作台',tag('当前设备','online'))+row(tile('plugin',1),'Chrome 侧栏',u().devices&&u().plugin?btn('移除设备','removeDevice'):link('重新登录','surface:1'))),
+ ()=>card('交易面板弹窗','<div class="pad">'+alertPrefs()+'</div>',link('查看效果','surface:1')),
+ ()=>card('看板偏好','<div class="pad stack"><b>首页主榜优先</b><small>默认网络</small>'+seg(['全部链',...chains],u().defaultNet,'defaultNet')+'<small>统计窗口</small>'+seg(minutes,u().period,'defaultTime')+'<small>偏好自动保存，工作台与插件共用。</small></div>')][tab]()}
+function login(){return '<div class="login card stack">'+logo+'<h1>'+(surface?'连接工作台账号':'登录 Meme 雷达')+'</h1><p class="mut">使用模拟 Telegram 身份继续，无需创建机器人或输入真实凭证。</p>'+db.users.map((a,i)=>btn(a.name+' · '+(a.disabled?'账号已停用':a.vip?'专业会员':'基础用户'),'login:'+i,'btn','send')).join('')+'</div>'}
+function desktop(){
+ if(!valid())return login()
+ const sync=db.bot?'<span class="row mut"><i class="dot"></i> 已同步</span>':tag('机器人离线','bad')
+ return '<div class="top"><h1>'+deskNav[page]+'</h1><div class="row">'+(page<3?btn(ic('search')+'<span>搜索代币、CA 或成员</span>','search','search'):'')+sync+(page<3?btn('模拟新信号','simulate','btn','plus'):'')+'</div></div><div class="stack">'+(!db.bot?'<div class="hint">主机器人已断开，仅显示已有记录。</div>':'')+[home,()=>filter()+card('实时信号',feed(signals().slice(0,60)),tag('最近 '+minutes[period])),tracking,sources,settings][page]()+'</div>'
+}
+function signalCard(e){
+ const i=e.i,c=u().bg===0?panelNet:u().bg===1?net[i]:3
+ const ev=signals().filter(x=>x.i===i),n=persons(ev),type=new Set(ev.filter(x=>!src(x.id).pub&&u().follow.includes(x.a)).map(x=>x.a)).size>=2?'共同提及':!src(e.id).pub&&u().follow.includes(e.a)?'重点关注':'普通讨论'
+ return '<div class="toastcard p'+c+'">'+avatar(i,35,true)+'<div class="grow stack" style="gap:5px"><div class="row"><span style="background:#2a9fdb;border-radius:50%;padding:1px;display:flex">'+ic('send',12)+'</span><span class="ellipsis">'+who(e)+'</span><b class="nowrap">'+type+'</b><span class="ellipsis grow">'+names[i]+'</span>'+ib('x','dismiss:'+i,'关闭提醒')+'</div><div class="row"><b>'+n+' 人</b>'+btn(short(i)+ic('copy',11),'copy:'+i,'tiny')+'<span class="grow"></span>'+btn('详情','detail:'+i,'pill')+'</div></div></div>'
+}
+function plugin(){
+ const signed=valid()&&u().devices&&u().plugin
+ const list=signed?signals():[],rs=board(list),shown=rs.find(r=>r.i===selected)||rs[0]
+ const tokenRows=rs.map(r=>row(coin(r.i,31),'<div class="end">'+label(money(r.i),r.mentions+' 次提及')+'</div>',ic('arrow',14),'pick:'+r.i)).join('')
+ const control='<div class="stack"><div class="between"><div class="brand">'+logo+'Meme 雷达</div><div class="row">'+ib('gear','prefs','弹窗设置')+ib('x','hidePanel','收起侧栏')+'</div></div>'
+ const side=signed?'<div class="between">'+btn('<span class="face" style="width:26px;height:26px">'+u().name[0]+'</span>'+u().name+ic('down',13),'accounts','')+tag(db.bot?'已同步 · '+active().length+' 个来源':'机器人离线',db.bot?'online':'bad')+'</div>'+seg(['热度榜','实时信号','代币详情'],plug,'plug')+seg(['全部链',...chains],chain,'chain')+'<div class="between">'+btn('来源 · '+(sourceId<0?'全部':src(sourceId).name)+ic('down',13),'choose','mut')+btn(minutes[period]+ic('down',13),'time','mut')+'</div>'+(plug===2?shown?'<div class="card">'+title(coin(shown.i),btn('复制 CA','copy:'+shown.i,'pill'))+'<div class="pad between">'+label(money(shown.i),'市值')+label(shown.people,'人数')+label(shown.mentions,'提及')+'</div>'+feed(shown.list.slice(0,6),true)+'</div>':empty():'<div class="card">'+(plug?feed(list.slice(0,14),true):tokenRows||empty())+'</div>')+link('打开完整工作台 ↗','surface:0'):login()
+ const marketList=names.map((_,i)=>i).filter(i=>net[i]===panelNet)
+ const boards=['新创建','已开盘'].map((n,k)=>card(n,marketList.filter((i,j)=>j%2===k).map(i=>row(coin(i),'<div class="end">'+label(money(i),'市值')+'</div>',btn('查看','marketToken:'+i,'pill'))).join(''),ci(panelNet))).join('')
+ const monitor=shot&&signed&&u().alerts[site]&&list.length
+ const stack=monitor?'<div class="stack" style="gap:6px">'+[...new Set(list.map(e=>e.i))].slice(0,u().count).filter(i=>!dismissed.includes(i)).map(i=>signalCard(list.find(e=>e.i===i))).join('')+'</div>':''
+ return '<div class="split" '+(hiddenSide?'style="grid-template-columns:1fr"':'')+'><div class="market night stack"><div class="between"><div class="row"><h1>'+(site?'Debot':'GMGN')+'</h1>'+tag('交易页模拟','dim')+'</div><div class="row">'+seg(['GMGN','Debot'],site,'site')+(hiddenSide?btn('展开侧栏','hidePanel','btn','plugin'):'')+'</div></div><div class="between">'+seg(chains.map((n,i)=>ci(i)+n),panelNet,'panelNet')+btn('模拟群消息','simulate','btn primary','send')+'</div><div class="sim '+(u().side?'right':'')+'" style="height:auto;min-height:92px;align-items:flex-start;padding:4px 0">'+stack+'<div class="native">'+avatar(net.indexOf(panelNet))+'<div class="grow">'+label('平台原生通知 · '+names[net.indexOf(panelNet)],chains[panelNet]+' · '+money(net.indexOf(panelNet)))+'</div><span class="up">关注动态</span></div></div><div class="between"><h2>战壕</h2><small>独立行情模拟 · 无交易操作</small></div><div class="trades">'+boards+'</div><div class="hint">选择站点和链，点击「模拟群消息」查看吸附效果。预览卡片保持显示，可手动关闭。'+(signed&&!list.length?' 当前没有符合筛选的信号。':'')+'</div></div>'+(hiddenSide?'':'<div class="sidebar">'+control+side+'</div></div>')+'</div>'
+}
+let hiddenSide=false
+const opsLog=()=>db.log.map((l,i)=>row(tile('log',i%3),l,'<small>#'+(db.log.length-i)+'</small>')).join('')
+function approvals(){return db.requests.map((r,i)=>row(tile('lock'),label(r.name,db.users[r.uid].name+' · 私人群接入'),r.state?tag(r.state===1?'已接入':'已拒绝','dim'):btn('审核','review:'+i))).join('')||empty('暂无申请')}
+function admin(){
+ const total=db.users.length,available=db.sources.filter(s=>s.grant&&s.on),list=signals(true,60)
+ const toolbar=[btn('查看日志','page:7','btn','log'),btn('创建账号','newUser','btn primary','plus'),btn('生成授权码','generate','btn primary','key'),' ',btn('添加信号源','addSource','btn primary','plus'),'','',''][page]
+ const counts=Array.from({length:12},(_,i)=>list.filter(e=>Math.floor(e.t/300)===11-i).length)
+ const content=[
+ ()=>stats([['用户总数',total,'people'],['专业会员',db.users.filter(a=>a.vip&&!a.disabled).length,'key'],['启用信号源',available.length,'source'],['近 1 小时提及',list.length,'chat']])+
+ '<div class="columns">'+card('信号采集量','<div class="chart">'+counts.map((n,i)=>'<i data-n="'+n+'" title="'+(12-i)*5+' 分钟前 · '+n+' 次" style="height:'+Math.max(1,n/Math.max(1,...counts)*100)+'%"></i>').join('')+'</div><div class="between pad mut"><span>60 分钟前</span><span>30 分钟前</span><span>现在</span></div>',tag('每 5 分钟','dim'))+card('服务状态',row(tile('bot',2),label('官方主机器人',db.sources.length+' 个接入源'),tag(db.bot?'在线':'已断开',db.bot?'online':'bad'),'page:5')+row(tile('pulse'),label('代币行情','Solana · BSC · ETH'),tag(db.market?'正常':'已暂停',db.market?'online':'bad'),'page:6')+row(tile('key',1),'可用授权码',String(db.codes.filter(c=>!c.used).length),'page:2'))+'</div>'+card('群聊接入申请',approvals(),go(3))+card('最近操作','<div class="dense">'+db.log.slice(0,4).map(l=>row(ic('log'),l)).join('')+'</div>',go(7)),
+ ()=>card('平台账号',table(['用户','会员','已验证私人群','订阅记录','状态','操作'],db.users.map((a,i)=>tr(['<div class="row"><span class="face">'+a.name[0]+'</span>'+a.name+'</div>',a.vip?'专业会员':'基础用户',a.groups.length,a.subs.length,tag(a.disabled?'已停用':'正常',a.disabled?'bad':'online'),btn('管理','manage:'+i)])))),
+ ()=>card('会员授权码',table(['授权码','权益','状态','操作'],db.codes.map((c,i)=>tr([c.code,'专业会员',tag(c.used||'未使用',c.used?'dim':'online'),c.used?'—':link('复制','copyCode:'+i)+'　'+link('作废','void:'+i)])))+'<div class="pad mut">仅用于演示激活，每个授权码只能使用一次。</div>'),
+ ()=>card('接入审核',approvals())+card('私人群聊',sourcesTable(false)),
+ ()=>card('授权分发目录',sourcesTable(true))+'<div class="hint">撤销群主授权会立即停止向所有账号分发。重新上架需再次模拟群主授权。</div>',
+ ()=>card('官方主机器人',row(tile('bot',2),label('Meme 雷达 · 统一接收',db.bot?'群聊消息接收中':'收信已暂停'),btn(db.bot?'模拟断线':'重新连接','bot'))+row(tile('source'),'接入来源',db.sources.length+' 个')+row(tile('pulse'),'当前状态',tag(db.bot?'正常':'离线',db.bot?'online':'bad'))+'<div class="pad mut">用户端无需配置 Bot Token。断线期间保留已有记录，暂停新增信号。</div>'),
+ ()=>card('行情服务',row(tile('pulse'),'行情更新',sw(db.market,'market','行情更新'))+chains.map((n,i)=>row(ci(i),n,tag(db.market?'正常':'已暂停',db.market?'online':'dim'))).join('')+'<div class="pad mut">关闭行情后仍然采集群聊信号，市值显示为 —。</div>'),
+ ()=>card('操作记录',opsLog(),tag('本次演示'))
+ ][page]()
+ return '<div class="top"><h1>'+opsNav[page]+'</h1><div class="row">'+tag('管理员视角','dim')+toolbar+'</div></div><div class="stack">'+content+'</div>'
+}
+function sourcesTable(pub){return table(['名称',pub?'订阅记录':'已验证成员','群主授权','启用','操作'],db.sources.map((s,i)=>s.pub===pub?tr([s.name,db.users.filter(a=>(pub?a.subs:a.groups).includes(i)).length,tag(s.grant?pub?'允许匿名分发':'允许采集':'已撤销',s.grant?'online':'bad'),s.grant?sw(s.on,'publish:'+i,s.name):'—',link(s.grant?'撤销授权':'重新授权','grant:'+i)]):'').filter(Boolean))}
+function render(){
+ document.body.classList.toggle('dark',db.dark)
+ if(!active().includes(sourceId))sourceId=-1
+ if(!valid()&&surface!==2)sourceId=-1
+ $('app').innerHTML=header()+(surface===1?plugin():'<div class="shell">'+nav()+'<main>'+(surface===2?admin():desktop())+'</main></div>')
+ document.title=['用户工作台','Chrome 插件','管理后台'][surface]+' · Meme 雷达 V2.0'
+}
+function resetFilter(){sourceId=-1;chain=u().defaultNet;period=u().period;selected=-1;plug=0;tab=0;page=0;hiddenSide=false;shot=true;dismissed=[]}
+function detail(i){
+ const r=board().find(r=>r.i===i)
+ if(!r)return notify('当前账号或筛选范围内没有该信号')
+ const followed=u().stars.includes(i)
+ pop('代币详情','<div class="between">'+coin(i,42)+btn(followed?'已关注':'加入追踪','star:'+i,'btn','star')+'</div><div class="between">'+label(money(i),'市值')+label(r.mentions,'提及')+label(r.people,'人数')+label(r.groups,'来源')+'</div><div class="hint break">'+address(i)+' '+link('复制','copy:'+i)+'</div><div class="between"><h3>讨论记录</h3>'+tag('模拟 CA','dim')+'</div><div>'+r.list.slice(0,12).map(e=>row(tile(src(e.id).pub?'world':'people',e.id),label(who(e),src(e.id).name),'<small>'+age(e.t)+'</small>')).join('')+'</div>')
+ modal='detail'
+}
+function accounts(){pop('切换演示账号','<div class="hint">选择用户后，工作台和插件会一起切换。管理员视角仅用于原型评审。</div>'+db.users.map((a,i)=>btn(a.name+' · '+(a.disabled?'已停用':a.vip?'专业会员':'基础用户')+(i===db.uid?' ✓':''),'login:'+i)).join('')+btn('查看登录页','logout'))}
+function confirmBox(t,msg,a,yes='确认'){pop(t,'<p>'+msg+'</p><div class="between">'+btn('取消','close')+btn(yes,a,'btn primary')+'</div>')}
+function form(t,name,a,desc,placeholder=''){pop(t,'<div class="hint">'+desc+'</div><form class="form" data-submit="'+a+'"><label for="input">'+name+'</label><input id="input" required maxlength="30" autocomplete="off" placeholder="'+placeholder+'"><button class="btn primary">确认</button></form>')}
+function activate(){form('激活专业会员','演示授权码','redeem','可在管理后台生成一次性授权码。'+(db.codes.find(c=>!c.used)?' 可用示例 '+db.codes.find(c=>!c.used).code:' 暂无可用授权码。'),'输入演示授权码')}
+function manage(i){const a=db.users[i];pop('管理账号 · '+a.name,row(tile('people'),'允许登录',sw(!a.disabled,'disable:'+i,'允许登录'))+row(tile('key',1),'专业会员',sw(a.vip,'vip:'+i,'专业会员'))+'<h3>私人群成员验证</h3><div>'+a.groups.map(j=>row(tile('lock'),src(j).name,link('撤销验证','revoke:'+i+':'+j))).join('')+'</div><h3>公共订阅记录</h3><p class="mut">'+(a.subs.map(j=>src(j).name).join('、')||'暂无订阅')+'</p>'+btn('完成','close','btn primary'))}
+function search(q=''){const val=q.toLowerCase().trim();$('hits').innerHTML=board().filter(r=>[names[r.i],address(r.i),...r.list.map(who)].some(v=>v.toLowerCase().includes(val))).map(r=>row(coin(r.i),'',ic('arrow'),'detail:'+r.i)).join('')||empty('未找到已授权的结果')}
+function sync(msg){save(msg);close();render();if(msg)notify(msg);else $('status').innerHTML=''}
+function locationView(){$('status').innerHTML='';const n=['desk','plugin','admin'].indexOf(location.hash.slice(1));surface=Math.max(n,0);page=tab=plug=0;hiddenSide=false;close();render();window.scrollTo(0,0)}
+function change(n){if(surface!==n)history.pushState(null,'','#'+['desk','plugin','admin'][n]);locationView()}
+async function copy(v){try{await navigator.clipboard.writeText(v);notify('已复制演示内容')}catch{pop('请手动复制','<code class="break">'+esc(v)+'</code>')}}
+function action(value){
+ const [a,x,y]=value.split(':'),i=Number(x),j=Number(y),me=u()
+ switch(a){
+ case 'close':return close()
+ case 'menu':return document.querySelector('nav').classList.toggle('open')
+ case 'surface':return change(i)
+ case 'theme':db.dark=!db.dark;break
+ case 'reset':return confirmBox('重置演示','清除本地原型中的修改并还原示例账号。正式数据不会受到影响。','clear','重置')
+ case 'clear':db=initial();site=sort=0;panelNet=1;resetFilter();break
+ case 'page':page=i;tab=0;window.scrollTo(0,0);break
+ case 'tab':tab=i;break
+ case 'chain':chain=i;break
+ case 'period':period=i;break
+ case 'sort':sort=i;break
+ case 'choose':return pop('选择监控来源',btn('全部来源 · '+active().length,'scope:-1')+active().map(k=>btn(src(k).name+' · '+groupName(k),'scope:'+k)).join('')+btn('管理信号源','sources','btn primary'))
+ case 'sources':if(surface!==0){history.pushState(null,'','#desk');surface=0}page=3;tab=0;break
+ case 'scope':sourceId=i;break
+ case 'time':return pop('统计窗口',seg(minutes,period,'period'))
+ case 'detail':return detail(i)
+ case 'search':pop('搜索当前信号','<input id="query" placeholder="代币、合约地址或成员"><div id="hits"></div>');return search()
+ case 'more':{const list=board().filter(r=>i||r.delta>0).sort((a,b)=>i?a.age-b.age:b.delta-a.delta);return pop(i?'窗口内首次发现':'热度飙升',list.map(r=>row(coin(r.i),'',i?age(r.age):'+'+r.delta+' 次','detail:'+r.i)).join('')||empty())}
+ case 'copy':return copy(address(i))
+ case 'star':{const opened=modal==='detail';toggle(me.stars,i);sync(me.stars.includes(i)?'已关注 '+names[i]:'已取消关注 '+names[i]);if(opened)detail(i);return}
+ case 'follow':toggle(me.follow,i);break
+ case 'monitor':if(allowed(i))toggle(me.off,i);return sync(src(i).name+(me.off.includes(i)?' 已暂停监控':' 已恢复监控'))
+ case 'verify':return pop('模拟成员验证','<p>核对 '+me.name+' 在「'+src(i).name+'」的成员状态。</p><small>此处模拟 Telegram 返回结果，不会实际加入任何群。</small>'+btn('验证通过 · 已在群内','join:'+i,'btn primary')+btn('验证失败 · 不在群内','denied'))
+ case 'join':if(!me.groups.includes(i))me.groups.push(i);if(!me.seen.includes(i))me.seen.push(i);me.off=me.off.filter(k=>k!==i);return sync('验证通过，已接入 '+src(i).name)
+ case 'denied':close();return notify('未验证到群成员身份，无法访问私人信号')
+ case 'leave':return confirmBox('模拟退出私人群','将立即移除 '+src(i).name+' 的监控权限及其贡献的榜单数据。','exit:'+i,'模拟退群')
+ case 'exit':me.groups=me.groups.filter(k=>k!==i);return sync('已退出 '+src(i).name)
+ case 'sub':if(!me.vip)return activate();toggle(me.subs,i);me.off=me.off.filter(k=>k!==i);return sync((me.subs.includes(i)?'已订阅 ':'已取消订阅 ')+src(i).name)
+ case 'apply':return form('申请接入私人群','示例群名','request','模拟群主允许官方机器人接入，交由平台审核。请勿输入真实群链接或凭证。','例如 银河研究社')
+ case 'review':return pop('审核接入申请','<p>'+db.requests[i].name+' · '+db.users[db.requests[i].uid].name+'</p><small>模拟核对群主授权与主机器人入群状态。通过后仍需用户验证成员身份。</small>'+btn('确认已授权并接入','approve:'+i,'btn primary')+btn('拒绝申请','reject:'+i))
+ case 'approve':db.requests[i].state=1;db.sources.push(source(db.requests[i].name));return sync('已接入 '+db.requests[i].name)
+ case 'reject':db.requests[i].state=2;return sync('已拒绝接入申请')
+ case 'accounts':return accounts()
+ case 'logout':db.login=false;resetFilter();if(surface===2){surface=0;history.pushState(null,'','#desk')}break
+ case 'login':if(db.users[i].disabled)return notify('账号已停用，请联系管理员');db.uid=i;db.login=true;if(surface===1)u().plugin=u().devices=true;resetFilter();if(surface===2){surface=0;history.pushState(null,'','#desk')}return sync('已登录 '+u().name)
+ case 'removeDevice':me.devices=false;me.plugin=false;return sync('已移除 Chrome 设备')
+ case 'activate':return activate()
+ case 'defaultNet':me.defaultNet=chain=i;break
+ case 'defaultTime':me.period=period=i;break
+ case 'prefs':if(!valid()||!me.devices||!me.plugin)return notify('请先登录');return pop('弹窗设置',alertPrefs()+btn('完成','close','btn primary'))
+ case 'side':case 'bg':case 'count':case 'alerts':
+ if(a==='alerts')me.alerts[i]=!me.alerts[i];else me[a]=i+(a==='count'?1:0)
+ shot=true;dismissed=[];sync();if(surface===1)action('prefs');return
+ case 'site':site=i;shot=true;dismissed=[];break
+ case 'panelNet':panelNet=i;shot=true;dismissed=[];break
+ case 'plug':plug=i;break
+ case 'hidePanel':hiddenSide=!hiddenSide;break
+ case 'dismiss':dismissed.push(i);break
+ case 'pick':plug=2;selected=i;break
+ case 'marketToken':if(!valid()||!me.devices||!me.plugin)return notify('请先登录插件');if(!board().some(r=>r.i===i))return notify('当前筛选范围内暂无该代币信号');selected=i;plug=2;hiddenSide=false;break
+ case 'simulate':{
+ if(!db.bot)return notify('机器人已断开，请在管理后台重连')
+ if(!valid()||surface===1&&!me.devices)return notify('请先登录')
+ const id=sourceId<0?active()[0]:sourceId
+ if(id==null)return notify('请先开启一个已授权信号源')
+ const choices=names.map((n,k)=>k).filter(k=>!chain||net[k]===chain-1)
+ const k=choices[(db.extra.length+1)%choices.length]
+ db.extra.unshift({id,i:k,a:(db.extra.length+1)%members.length,t:0});shot=true;dismissed=[];return sync('已模拟 '+names[k]+' 群聊提及'+(surface===1&&!me.alerts[site]?' · 本站提醒已关闭':''))}
+ case 'manage':return manage(i)
+ case 'disable':case 'vip':case 'revoke':{
+ const user=db.users[i]
+ if(a==='disable')user.disabled=!user.disabled
+ if(a==='vip')user.vip=!user.vip
+ if(a==='revoke')user.groups=user.groups.filter(k=>k!==j)
+ sync('已更新 '+user.name+' 的访问权限');return manage(i)}
+ case 'newUser':return form('创建演示账号','用户昵称','user','新用户默认无私人群访问权。')
+ case 'generate':{const code='DEMO-'+Math.random().toString(36).slice(2,8).toUpperCase();db.codes.unshift({code,used:false});sync('已生成会员授权码');return pop('新授权码','<h2>'+code+'</h2>'+btn('复制授权码','copyCode:0','btn primary'))}
+ case 'copyCode':return copy(db.codes[i].code)
+ case 'void':db.codes[i].used='已作废';return sync('授权码已作废')
+ case 'publish':src(i).on=!src(i).on;return sync(src(i).name+(src(i).on?' 已启用':' 已停用'))
+ case 'grant':return confirmBox('群主授权 · '+src(i).name,src(i).grant?'撤销后所有用户都将失去此来源的信号。':'模拟群主明确同意'+(src(i).pub?'匿名对外分发信号':'采集私人群消息')+'，恢复服务。','grantOk:'+i)
+ case 'grantOk':src(i).grant=!src(i).grant;src(i).on=src(i).grant;return sync('群主授权已更新')
+ case 'addSource':return form('添加公共信号源','信号源名称','public','提交即模拟群主已明确授权匿名分发。新来源初始无历史消息。')
+ case 'bot':db.bot=!db.bot;return sync(db.bot?'主机器人已重新连接':'主机器人已断开')
+ case 'market':db.market=!db.market;return sync(db.market?'行情已恢复':'行情已暂停')
+ }
+ sync()
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-do]');if(b){e.preventDefault();action(b.dataset.do)}else if(e.target.classList.contains('modal'))close()})
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if(e.key==='Enter'&&e.target.matches('tr[data-do],div[data-do]'))action(e.target.dataset.do)})
+document.addEventListener('input',e=>{if(e.target.id==='query')search(e.target.value)})
+document.addEventListener('submit',e=>{
+ e.preventDefault();const a=e.target.dataset.submit,v=$('input').value.trim()
+ if(!v)return notify('请填写内容')
+ if(a==='redeem'){const c=db.codes.find(c=>c.code===v.toUpperCase()&&!c.used);if(!c)return notify('授权码无效或已使用');c.used='已激活 · '+u().name;u().vip=true;return sync('会员已激活')}
+ if(!/^[\p{L}\p{N} _-]{1,24}$/u.test(v))return notify('请输入 1 至 24 个文字、数字、空格或短横线')
+ if(a==='user'){if(db.users.some(m=>m.name===v))return notify('昵称已存在');db.users.push(account(v,false,[],[]));return sync('已创建演示用户 '+v)}
+ if(db.sources.some(s=>s.name===v)||db.requests.some(r=>r.name===v&&r.state===0))return notify('来源已存在或正在审核')
+ if(a==='request'){db.requests.unshift({uid:db.uid,name:v,state:0});tab=2;return sync('已提交接入申请')}
+ if(a==='public'){db.sources.push(source(v,true));return sync('已添加 '+v)}
+})
+window.addEventListener('hashchange',locationView)
+window.addEventListener('storage',e=>{if(e.key===key){const id=db.uid;db=read();if(id!==db.uid)resetFilter();close();render()}})
+resetFilter();locationView()
+</script></body></html>

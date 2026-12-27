@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Meme 雷达 · 官网设计评审</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="review.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#"><img src="mark.svg" width="31" height="31" alt="">Meme 雷达</a>
+<nav><a href="#gallery">设计对比</a><a href="#flow">后台入口</a><a href="#refs">设计参考</a></nav></div></header>
+<main class="wrap">
+<section id="gallery">
+  <div class="hero"><div><small>WEBSITE DESIGN &nbsp; / &nbsp; 01 — 03</small>
+  <h1>同一部雷达，三种第一印象</h1>
+  <p>切换设备，对比三版首屏。点击任一画面进入完整的交互页面。</p></div>
+  <div role="radiogroup" aria-label="切换预览设备"><label><input type="radio" name="size" value="desktop" checked><span>桌面端</span></label><label><input type="radio" name="size" value="phone"><span>手机端</span></label></div></div>
+  <div class="grid">
+    <article class="blue">
+      <a class="preview" href="blue.html" aria-label="打开群聊热度榜">
+        <img src="blue.jpg" alt="群聊热度榜桌面首屏" width="1440" height="900">
+        <img src="blue-phone.jpg" alt="群聊热度榜手机首屏" width="390" height="844">
+      </a>
+      <div class="caption">
+        <div class="tag"><span>A &nbsp; / &nbsp; 看懂产品</span><strong>适合看榜体验</strong></div>
+        <h2><a href="blue.html">群聊热度榜 <b>↗</b></a></h2>
+        <p>让第一次到访的人先试用。切换时间窗、挑一个代币，再看讨论从哪个群传出来。</p>
+        <a class="open" href="blue.html">体验A版 <span>→</span></a>
+        <details><summary>建议体验与取舍</summary><p>选中 TIDE，切到 1 小时，打开详情。</p><p>适合长期使用，和现有工作台衔接最自然。首屏信息较多，需要保留清晰的列标题。</p></details>
+      </div>
+    </article>
+    <article class="scope">
+      <a class="preview" href="scope.html" aria-label="打开深夜雷达站">
+        <img src="scope.jpg" alt="深夜雷达站桌面首屏" width="1440" height="900">
+        <img src="scope-phone.jpg" alt="深夜雷达站手机首屏" width="390" height="844">
+      </a>
+      <div class="caption">
+        <div class="tag"><span>B &nbsp; / &nbsp; 感受信号</span><strong>适合产品演示</strong></div>
+        <h2><a href="scope.html">深夜雷达站 <b>↗</b></a></h2>
+        <p>扫描线扫过模拟信号。点亮的代币是入口，打开就能看有多少人、多少群正在提及。</p>
+        <a class="open" href="scope.html">体验B版 <span>→</span></a>
+        <details><summary>建议体验与取舍</summary><p>点雷达上的 SUNCAT，再暂停扫描。</p><p>适合熟悉数据工具的用户。品牌辨识度强，完整榜单需要再向下滚动一屏。</p></details>
+      </div>
+    </article>
+    <article class="cat">
+      <a class="preview" href="cat.html" aria-label="打开雷达猫值班室">
+        <img src="cat.jpg" alt="雷达猫值班室桌面首屏" width="1440" height="900">
+        <img src="cat-phone.jpg" alt="雷达猫值班室手机首屏" width="390" height="844">
+      </a>
+      <div class="caption">
+        <div class="tag"><span>C &nbsp; / &nbsp; 理解场景</span><strong>当前官网主方案</strong></div>
+        <h2><a href="cat.html">雷达猫值班室 <b>↗</b></a></h2>
+        <p>用一个熟悉的问题介绍雷达。消息数量相同，三个人讨论和一个人连发到底差多少？</p>
+        <a class="open" href="cat.html">体验C版 <span>→</span></a>
+        <details><summary>建议体验与取舍</summary><p>切换「多群都在聊」和「一个人反复发」。</p><p>适合从 Telegram 邀请链接进入的访客。角色亲切，工作台具体长相需要登录后再看。</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="why"><h2><a href="cat.html">C 版 · 雷达猫值班室 ↗</a></h2><p>本机预览默认打开 C 版。切换两组聊天，看看同样三条消息，参与人数和来源群数有什么变化。想看完整榜单时，点击「进入工作台」。</p></section>
+<section class="section" id="flow"><small>ACCESS</small><h2>从官网进入后台</h2>
+<div class="routes">
+  <div><h3>用户工作台</h3><p>点击导航或首屏「进入工作台」 → 现有登录页 → 选择演示账号「陆遥」 → 雷达首页。</p><a href="cat.html#start">浏览接入流程 ↗</a></div>
+  <div><h3>运营管理后台</h3><p>滚动到任一版页脚 → 「管理后台」 → 「以管理员 ops 登录」 → 数据概览。原有权限保持独立。</p><a href="cat.html#bottom">前往页脚入口 ↗</a></div>
+  <div><h3>隔离演示</h3><p>本机服务使用内存样例，未连接真实 Telegram 群，未开放真实收款。离线打开 HTML 也能体验官网，进入后台需本机服务。</p><a href="cat.html#plans">查看三档会员方案 ↗</a></div>
+</div></section>
+<section class="section" id="refs"><small>DESIGN REFERENCES</small><h2>六个设计参考</h2>
+<p>点击站名可查看原站。右侧是我们在雷达上的具体取舍。</p>
+<div class="refs"><div><a href="https://linear.app/" target="_blank" rel="noopener noreferrer">Linear ↗</a><p>把工作区内容直接展示在产品首页。</p><p>A 用可以点选的榜单替代大段功能说明。</p></div>
+<div><a href="https://birdeye.so/" target="_blank" rel="noopener noreferrer">Birdeye ↗</a><p>首页把进入终端与了解产品并列。</p><p>三版均提供进入工作台和试用示例两条路径。</p></div>
+<div><a href="https://kaito.ai/mindshare-arena/voices" target="_blank" rel="noopener noreferrer">Kaito ↗</a><p>用榜单和时间选择器组织关注度变化。</p><p>A、B 沿用雷达自己的 5 分钟、15 分钟和 1 小时窗口。</p></div>
+<div><a href="https://nansen.ai/" target="_blank" rel="noopener noreferrer">Nansen ↗</a><p>将发现新币、查看排行等具体任务逐项呈现。</p><p>A、B 用同一代币演示跨群、升温、重复提及、重点追踪。</p></div>
+<div><a href="https://www.raycast.com/" target="_blank" rel="noopener noreferrer">Raycast ↗</a><p>用键盘和产品操作来解释工具体验。</p><p>B 让雷达信号直接打开详情，动画可以暂停。</p></div>
+<div><a href="https://posthog.com/blog/drawing-hedgehogs" target="_blank" rel="noopener noreferrer">PostHog ↗</a><p>用有个性的角色表达品牌语气。</p><p>C 原创戴耳机的橘猫与雷达台，演示区保留可核对的数字。</p></div></div>
+</section></main><footer class="wrap">Meme 雷达 &nbsp; / &nbsp; 官网选稿 · 本机交互预览</footer></body></html>

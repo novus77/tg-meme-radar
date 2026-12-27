@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN" class="scope">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="在已授权的 Telegram 群聊中，按链和合约地址汇总讨论，查看提及、人数、来源和短时变化。">
+  <meta name="theme-color" content="#080c0d">
+  <title>Meme 雷达 · 群聊信号监测</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+  <script defer src="art.js"></script>
+</head>
+<body id="top">
+  <header></header>
+  <main>
+    <section class="hero">
+      <div class="wrap field">
+        <div class="copy">
+          <div class="kicker"><i class="pulse"></i> TELEGRAM &nbsp;/&nbsp; 群聊信号监测</div>
+          <h1>捕捉群聊里的<br><em>第一波热度</em></h1>
+          <p>追踪同一合约在多个 Telegram 群里的传播。<br>发现讨论升温，回看来源，关注最早提及的人。</p>
+          <div class="actions"></div>
+          <div class="bands" aria-label="支持的网络"></div>
+        </div>
+        <div class="instrument">
+          <canvas id="scope" aria-hidden="true"></canvas>
+          <div class="sweep" aria-hidden="true"></div>
+          <div id="targets"></div>
+          <div class="instrument-meta"><span>15 MIN &nbsp; / &nbsp; 模拟信号</span><button id="pause" aria-label="暂停扫描"></button></div>
+        </div>
+      </div>
+      <div id="tape"></div>
+    </section>
+    <div id="content"></div>
+    <noscript>请开启 JavaScript 体验示例与浏览完整页面。<a href="/">进入工作台</a></noscript>
+  </main>
+  <footer id="bottom"></footer>
+  <dialog aria-labelledby="dialog-title"></dialog>
+</body>
+</html>

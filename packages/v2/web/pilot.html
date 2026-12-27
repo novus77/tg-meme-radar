@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/assets/reception.css">
+<title>Meme 雷达 · Telegram 隔离联调</title>
+<style>
+:root{font:15px/1.65 system-ui;color-scheme:light dark;background:light-dark(#f5f5f7,#151517);color:light-dark(#202124,#eee)}
+main{max-width:540px;margin:8vh auto;padding:20px}section{border:1px solid #8883;background:light-dark(white,#212125);padding:26px;border-radius:22px;margin:15px 0}
+h1{font-size:26px;margin:4px 0}h2{font-size:17px;margin:0 0 8px}p,small{color:light-dark(#636368,#aaaab0)}
+input,button,a,code{font:inherit;border-radius:11px;padding:10px 15px;box-sizing:border-box}
+input,code{width:100%;background:transparent;border:1px solid #8885;margin:10px 0}
+code{display:block;overflow-wrap:anywhere;user-select:all;font-family:monospace}
+button,a{background:#076add;color:white;display:inline-block;border:0;cursor:pointer;text-decoration:none}
+[hidden]{display:none}summary{cursor:pointer}#error{color:light-dark(#b53426,#ffb4a6)}
+</style>
+<main><small>MEME 雷达　 /　 V2 独立测试</small><h1>Telegram 接入</h1>
+<div class="reception" id="reception" hidden></div>
+<p>仅限本机隔离联调，请使用专用测试机器人。</p>
+<section id="setup"><h2>连接专用测试机器人</h2><p>仅支持普通成员接入。请先在 BotFather 关闭测试机器人的群隐私模式，设置变更后重新加群。无需授予管理权限。</p>Token 仅在本机进程内存中使用，只向 Telegram 官方接口发送。请勿输入 V1 的 Token。
+<form id="connect" method="post" autocomplete="off"><input type="password" id="token" placeholder="粘贴 BotFather 签发的 Token" required autocomplete="off"><button>核对并连接</button></form></section>
+<section id="identify" hidden><h2>核验你的 Telegram 身份</h2><p>打开测试机器人并点击开始。请使用测试群群主账号，勿转发验证链接。</p><a id="start" target="_blank" rel="noreferrer">前往 Telegram 验证</a></section>
+<section id="bind" hidden><h2>绑定一个独立测试群</h2>请用刚刚验证的群主账号在测试群内发送以下命令。请勿匿名发送。机器人应为群内普通成员。<code id="command"></code><p id="bindingError"></p></section>
+<section id="approve" hidden><h2>确认私人群试点</h2>仅限本次测试。确认后会记录该群新消息中的链、CA、发送者及时间，供本机工作台及授权扩展查看。不会发布为公共源。成员验证限时有效，无法核实将暂停访问，退群识别可能延迟。关闭服务后清空。<p><button id="yes">同意采集并核验成员</button></p></section>
+<section id="active" hidden><h2>已接入测试群</h2><p>请在群里发一条新 CA。EVM 地址请在同一行注明 BSC 或 ETH。</p><a href="/">打开工作台</a><details><summary>登记隔离版 Chrome 扩展</summary><form id="ext" method="post"><input id="key" placeholder="已加载测试扩展的 ID" required><button>登记</button></form></details></section>
+<button id="refresh" hidden>重新申请验证</button><p id="error" role="alert"></p><small id="summary"></small></main>
+<script type="module" src="/assets/pilot.js"></script></html>

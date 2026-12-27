@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/assets/reception.css">
+<title>Meme 雷达 · 独立联调</title>
+<style>
+:root{color-scheme:light dark;font:14px/1.65 system-ui;color:light-dark(#181b20,#eef0f3);background:light-dark(#f5f6fa,#131417)}
+main{margin:5vh auto;width:min(470px,88vw)}article{padding:26px;background:light-dark(white,#202126);border-radius:22px;box-shadow:0 4px 32px #00000009}h2{margin:6px 0;font-size:21px}small,p{color:light-dark(#616570,#abaebb)}label{display:block;margin:15px 0}input:not([type=checkbox]),button,a{font:inherit;padding:10px 13px;border-radius:10px;box-sizing:border-box;width:100%;display:block;margin-top:6px;border:1px solid #8885}a,button{background:#1771ea;color:white;border:none;text-align:center;text-decoration:none;cursor:pointer}button:disabled{opacity:.5}b{color:#3284ff}output{display:block;margin-top:14px;color:#dc7040}code{display:block;user-select:all;padding:10px;background:#8882;border-radius:9px}footer{text-align:center;margin-top:12px}
+</style>
+<main><article><b>MEME 雷达　/　V2.1</b><h2>测试机器人核验</h2>
+<form autocomplete="off"><p>仅使用空闲测试机器人。将检查机器人身份、隐私模式和 Webhook，再独占轮询。Token 仅驻留本次进程内存。自动判链与行情补全会将公开 CA 发给链节点和行情商，不附带群名、成员或消息正文。</p>
+<label>机器人用户名（可留空自动识别）<input id="bot" placeholder="自动识别后请核对" spellcheck="false" pattern="@?[a-zA-Z0-9_]{5,32}"></label>
+<label>测试 Bot Token<input id="secret" required type="password" autocomplete="new-password"></label>
+<label>独立测试群的完整群名<input id="group" required placeholder="与 Telegram 中的群名完全一致"></label>
+<label><input type="checkbox" required> 已获该测试群许可，仅分析开启后的新 CA 提及。机器人为普通成员。</label>
+<button>核验并连接测试机器人</button></form>
+<section hidden><div id="reception" class="reception" hidden></div><p id="state"></p><div id="start">向测试机器人私聊发送下方命令，专属参数只在本次有效。<code></code></div>
+<p>在机器人私聊中分别领取工作台码和插件码，在两个界面分别输入。选择「添加监控群」，选取上面登记的测试群。按私聊提示完成验证后，确认监控已开启后，在测试群单独发送完整 CA，无需填写链名。</p>
+<a href="/" target="_blank" rel="noreferrer">打开工作台</a></section>
+<output role="status"></output></article><footer><small>本机专用 · 无演示数据 · 关闭测试浏览器结束联调</small></footer></main>
+<script type="module">
+import { showReception } from "/assets/reception.js"
+const key=location.hash.slice(1)
+history.replaceState(null,"","/setup")
+const pick=s=>document.querySelector(s)
+const form=pick('form'),notice=pick('output')
+async function update(data){
+ const res=await fetch('/control',{method:'POST',signal:AbortSignal.timeout(form.hidden?5000:90000),headers:{'Content-Type':'application/json','X-Test':key},body:JSON.stringify(data)})
+ if(!res.ok){
+   if(res.status>=500&&form.hidden)return showReception(pick('#reception'),{state:'unavailable'})
+   pick('#reception').hidden=true
+   notice.textContent=res.status>=500?'服务暂不可用，请稍后重试':'接入页失效，请使用独立测试窗口'
+   return
+ }
+ const s=await res.json()
+ notice.textContent=s.error||(s.active&&s.renewalFailed?'群成员续验暂时失败，正在重试':'')
+ if(s.name){
+   pick('#bot').value='@'+s.name
+   pick("button").textContent=s.code==='CHECK_NAME'?'确认并连接 @'+s.name:'重新核验 @'+s.name
+ }
+ if(s.active||form.hidden)showReception(pick("#reception"),s.reception,true)
+ if(!s.active&&!form.hidden)return
+ pick('#secret').value=''
+ form.hidden=true
+ pick("section").hidden=false
+ pick("#start").hidden=!s.active||s.paired
+ pick("code").textContent=s.command||''
+ pick("#state").textContent=(s.paired?'已确认本人':'等待私聊')+'　工作台 '+s.web+'　插件 '+s.extension+'　监控 '+s.groups+' 群　提及 '+s.mentions
+}
+form.onsubmit=async e=>{
+ e.preventDefault()
+ const token=pick('#secret').value.trim()
+ pick('button').disabled=true
+ notice.textContent='正在核验…'
+ await update({token,name:pick('#bot').value.trim().replace(/^@/,''),title:pick('#group').value.trim()}).catch(()=>notice.textContent='服务不可用')
+ pick('button').disabled=false
+}
+async function refresh(){
+ if(form.hidden)await update({}).catch(()=>showReception(pick('#reception'),{state:'service'}))
+ setTimeout(refresh,2500)
+}
+refresh()
+</script></html>

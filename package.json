@@ -1,0 +1,12 @@
+{
+  "name": "meme-radar",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "telegram": "bun packages/telegram/start.ts",
+    "check": "bun run --cwd packages/telegram typecheck && bun build packages/telegram/desk/web-alerts.js --target browser --no-bundle --outfile /tmp/meme-radar-web-alerts-check.js && bun build packages/telegram/desk/app.js packages/telegram/ui.js packages/telegram/feed.js packages/telegram/radar.js packages/telegram/focus.js packages/sidepanel/side.js packages/sidepanel/background.js packages/sidepanel/web-frame.js packages/sidepanel/web-host.js packages/sidepanel/web-settings.js --target browser --outdir /tmp/meme-radar-check && bun run --cwd packages/v2 check",
+    "package:sidepanel": "bun packages/sidepanel/package.js"
+  }
+}

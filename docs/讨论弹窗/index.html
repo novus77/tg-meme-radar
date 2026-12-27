@@ -1,0 +1,123 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>讨论弹窗 · Meme 雷达</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:14px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--fg);--bg:#101114;--fg:#f5f5f7;--muted:#a0a2aa;--panel:#1b1c20;--field:#2b2c32;--line:#ffffff14;--blue:#68acff;--green:#47dfae;--gold:#ffbe53;--glass:#24262b;--active:#1f344c;color-scheme:dark}body.light{--bg:#f3f4f7;--fg:#16171b;--muted:#656975;--panel:#fff;--field:#edeef2;--line:#14192917;--blue:#006acf;--green:#008863;--gold:#aa6100;--glass:#fff;--active:#e3f0ff;color-scheme:light}
+button{font:inherit;border:0;cursor:pointer;background:var(--field);color:inherit;padding:9px 13px;border-radius:10px;white-space:nowrap}button:hover{filter:brightness(1.16);box-shadow:inset 0 0 0 1px var(--line)}button:active{transform:scale(.98)}button.on{color:var(--blue);background:var(--active);box-shadow:inset 0 0 0 1px var(--blue)}.primary{background:#0075e7;color:white}.flat{background:none;color:var(--muted);padding:6px}.muted,small{color:var(--muted)}small{font-size:12px}.flex,header,.row,.person,.tag,.actions{display:flex;align-items:center;gap:10px}.between,header,.row{justify-content:space-between}header{height:70px;border-bottom:1px solid var(--line);padding:0 26px;background:var(--panel)}header b{font-size:16px}.logo{background:linear-gradient(145deg,#299fff,#075add);width:32px;height:32px;border-radius:10px;display:grid;place-items:center;color:white;font-size:24px}.tag{font-size:12px;padding:5px 8px;background:var(--field);border-radius:7px;color:var(--muted)}main{display:grid;grid-template-columns:314px 1fr;gap:18px;padding:20px;max-width:1700px;margin:auto}aside,.stage{border-radius:18px;border:1px solid var(--line);background:var(--panel);min-width:0}aside{padding:20px}h2,h3,p{margin:0}h2{font-size:18px}h3{font-weight:500;font-size:13px;margin:19px 0 10px}h3:first-child{margin-top:0}.switch{width:39px;height:23px;padding:3px;border-radius:24px;background:var(--field)}.switch:before{content:"";display:block;background:white;border-radius:50%;height:17px;width:17px;transition:.2s}.switch[aria-pressed=true]{background:#28b873}.switch[aria-pressed=true]:before{transform:translateX(16px)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.grid button{font-size:12px;padding:8px}.screen{display:block;height:37px;border:1px solid var(--line);background:var(--bg);border-radius:5px;position:relative;margin-bottom:6px}.screen i{position:absolute;height:10px;width:25px;background:var(--muted);border-radius:3px}.on i{background:var(--blue)}.screen i:before{content:"";display:block;background:var(--bg);width:5px;height:5px;margin:2px;border-radius:50%}.seg{display:flex;gap:4px;padding:4px;background:var(--field);border-radius:11px}.seg button{flex:1;padding:7px 3px;font-size:13px}.seg .on{background:var(--panel);color:var(--fg);box-shadow:0 1px 5px #0002}.rule{border-top:1px solid var(--line);margin-top:18px;padding-top:15px}.rule .row+ .row{margin-top:12px}aside p{font-size:12px;line-height:1.65;margin:13px 0}.stage{display:flex;flex-direction:column;overflow:hidden}.tools{padding:16px 20px;border-bottom:1px solid var(--line);flex-wrap:wrap}.tools button{font-size:13px}.canvas{position:relative;flex:1;min-height:520px;overflow:hidden;padding:24px;background:var(--bg)}.board{background:var(--panel);border-radius:15px;border:1px solid var(--line);overflow:hidden}.tab{padding:18px 16px;border-bottom:1px solid var(--line);display:flex;gap:22px;font-size:13px}.tab b{color:var(--blue)}.entry{display:grid;grid-template-columns:75px minmax(140px,1.1fr) 1fr 1fr 78px;align-items:center;padding:15px;gap:8px;border-bottom:1px solid var(--line);font-size:13px}.entry:last-child{border:none}.entry small,.coin small{display:block;margin-top:5px}.entry button{font-size:12px}.token{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;box-shadow:inset 0 0 0 1px #ffffff28}.token svg{width:84%;height:84%}.top{margin-bottom:20px}.top span{font-size:12px}.dot{color:var(--green)}.stack{position:absolute;display:flex;flex-direction:column;gap:10px;width:min(365px,calc(100% - 24px));z-index:2;max-height:calc(100% - 32px);overflow:auto;padding:0;scrollbar-width:none;border-radius:15px;box-shadow:0 15px 36px #0002}.notice{background:var(--glass);border:1px solid color-mix(in srgb,var(--tone) 48%,var(--line));border-radius:15px;padding:13px 14px 11px;position:relative;overflow:hidden;flex:none;animation:show .21s ease-out}.notice .token{width:45px;height:45px;border-radius:13px}.notice b{font-size:15px}.notice .row{gap:5px}.notice .meta{display:flex;gap:8px;font-size:12px;color:var(--muted);margin:11px 0}.notice .meta strong{font-weight:500;color:var(--fg)}.notice .flat{font-size:12px;padding:4px 1px}.notice .close{font:21px/1 sans-serif;padding:6px}.notice .badge{font-size:11px;color:var(--tone);background:color-mix(in srgb,var(--tone) 11%,transparent);padding:3px 6px;border-radius:6px}.notice .bar{height:2px;position:absolute;bottom:0;left:0;background:var(--tone);opacity:.75}.notice .open{padding:6px 10px;font-size:12px;color:var(--blue);background:var(--active)}.notice .person{font-size:13px;margin-top:5px;gap:5px}.notice .person span{color:var(--muted)}.notice .actions{gap:14px}.tip{padding:14px 18px;font-size:12px;color:var(--muted);line-height:1.65}.wide main{grid-template-columns:1fr}.wide aside{display:none}.wide .canvas{min-height:calc(100vh - 245px)}dialog{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--fg);width:min(410px,92vw)}dialog::backdrop{background:#0006}dialog p{overflow-wrap:anywhere;line-height:1.8;margin:14px 0}dialog .row{margin-top:14px}.entry .flex{min-width:0}button:focus-visible{outline:2px solid var(--blue)}@keyframes show{from{opacity:0;transform:translateY(-6px)}}@media(max-width:1080px){.entry{grid-template-columns:64px 1fr 1fr 70px}.entry>:nth-child(4){display:none}.canvas{padding:14px}}@media(max-width:850px){main{grid-template-columns:1fr;padding:10px}.stage{grid-row:1}.canvas{min-height:505px}.tools{padding:10px}.actions{flex-wrap:wrap;gap:6px}header{padding:0 12px}header .tag,header .muted,#wide{display:none}.entry{grid-template-columns:1fr 1fr 64px;padding:12px}.entry>:first-child{display:none}.tools button{padding:8px}.top small{display:none}.stack{max-height:calc(100% - 24px)}}@media(max-width:450px){.canvas{padding:8px}.notice{padding:11px}.notice .meta{gap:5px;font-size:11px}.notice .token{width:36px;height:36px}.notice .person{font-size:12px}.notice .actions{gap:8px}.notice .row{gap:3px}.entry{font-size:12px}.entry .token{width:26px;height:26px}.tab{gap:14px}.top{margin:8px}.notice .close{padding:3px}}
+</style>
+<header><div class="flex"><div class="logo">◎</div><b>Meme 雷达</b><span class="muted">/　讨论弹窗</span><span class="tag">交互原型 · 模拟信号</span></div><div class="flex"><button id="theme">☀　浅色</button><button id="wide">全屏预览</button></div></header>
+<main><aside><div class="row"><h2>讨论弹窗</h2><button class="switch" id="enabled" aria-label="讨论弹窗"></button></div>
+<h3>提醒范围</h3><div id="scope" class="seg"></div>
+<h3>弹出位置</h3><div id="pos" class="grid"></div>
+<h3>新消息位置</h3><div id="order" class="seg"></div>
+<h3>最多同时显示</h3><div id="max" class="seg"></div>
+<h3>停留时间</h3><div id="time" class="seg"></div>
+<div class="rule"><div class="row">合并同币讨论<button class="switch" id="merge" aria-label="合并同币讨论"></button></div><div class="row">提示音<button class="switch" id="sound" aria-label="提示音"></button></div></div>
+<p class="muted">同链同 CA 在 30 秒内合并，更新提及人数与群数。鼠标移入卡片可暂停倒计时。</p>
+<div class="flex"><button id="reset">恢复默认</button><button class="primary" style="flex:1" id="save">保存偏好</button></div></aside>
+<section class="stage"><div class="row tools"><b>工作台预览</b><div class="actions"><button id="again">同币提及 +1</button><button id="burst">模拟连发</button><button class="primary" id="push">＋ 新信号</button></div></div>
+<div class="canvas"><div class="row top"><h2>实时信号</h2><span class="muted"><span class="dot">●</span> 模拟数据　<small>全部监控群　/　全部链</small></span></div><div class="board"><div class="tab muted"><b>全部信号</b>成员提及　重点关注　多人共提</div><div id="feed"></div></div><div id="stack" class="stack" aria-live="polite"></div></div>
+<div class="row tip"><span id="info">预览卡片会保留，点击「新信号」体验实际倒计时。</span><button id="clear" class="flat">清空弹窗</button></div></section></main>
+<dialog id="detail"></dialog>
+<script>
+const $=id=>document.getElementById(id)
+const defaults={enabled:true,pos:2,scope:0,order:0,max:3,time:8,merge:true,sound:false}
+const saved=localStorage.getItem('meme-toast-demo')
+let cfg={...defaults,...JSON.parse(saved||'{}')}
+const tokens=[{"ca": "BCQ6uKSD2HRVeejkZawEMuwRNpZYX7fwoTMAqnCNHfNH", "name": "POPCAT", "chain": "SOL", "info": "市值 $13.8K · 5 分钟 +8.2%"}, {"ca": "0x6bcb095ef063b4c9c66da1c53c49c1e35a027777", "name": "火羊", "chain": "BSC", "info": "市值 $4.1K · 内盘 11.32%"}, {"ca": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce", "name": "SHIB", "chain": "ETH", "info": "行情更新中"}, {"ca": "DbeXB1TcAaFTfKrj8j3rzBD6EeRscYpJGFP8Hpkw7vzi", "name": "STAIR", "chain": "SOL", "info": "流动性不足 · 暂停报价"}]
+const drawings=['<path d="M9 17 7 5l12 6h10l12-6-2 12c7 30-37 30-30 0" fill="#ffe6c3"/><path d="M15 21h4m10 0h4M21 29l3 2 3-2" stroke="#241e2c" stroke-width="3" stroke-linecap="round"/>','<path d="M9 18Q-2 2 14 8L24 18 34 8Q50 2 39 18Q49 23 38 36L24 43 10 36Q-1 23 9 18" fill="#fae6cf"/><path d="M13 15 24 24 35 15M19 32l5 3 5-3" stroke="#46291b" fill="none" stroke-width="4"/>','<path d="M24 3 43 24 24 45 5 24Z" fill="#e4e6ff"/><path d="M24 3v42l19-21Z" fill="#999de5"/>','<circle cx="24" cy="24" r="17" fill="#f2faff"/><path d="M11 24h26M24 8q-16 16 0 32M24 8q16 16 0 32" stroke="#087f91" fill="none" stroke-width="3"/>']
+const colors=['#a24d2e','#bc690c','#5558ae','#047482']
+const groups=['链上观察室','新币研究社','早鸟小组','交易笔记']
+const people=['阿屿','林舟','Nina','小北','Kimi','七月','阿远','安然']
+const labels=['群聊提及','重点关注','多人共提']
+const short=t=>t.ca.slice(0,5)+'…'+t.ca.slice(-5)
+const avatar=i=>'<div class="token" style="background:'+colors[i]+'"><svg viewBox="0 0 48 48">'+drawings[i]+'</svg></div>'
+const format=t=>t.toTimeString().slice(0,8)
+let serial=0,rows=[],cards=[],cursor=0,timer,ctx
+function event(i,who=i,group=i,age=0){
+ return {id:++serial,i,who,group,at:new Date(Date.now()-age*1000),kind:[1,2,0,0][i]}
+}
+function displayFeed(){
+ $('feed').innerHTML=rows.slice(0,8).map(e=>{const t=tokens[e.i];return '<div class="entry"><small>'+format(e.at)+'</small><div class="flex">'+avatar(e.i)+'<div><b>'+t.name+'</b><small>'+t.chain+'</small></div></div><div>'+people[e.who]+'<small>'+groups[e.group]+'</small></div><div class="muted">'+short(t)+'</div><button data-detail="'+e.i+'">详情 ↗</button></div>'}).join('')
+}
+function render(){
+ const list=cfg.order?[...cards].reverse():cards
+ const box=$('stack')
+ box.style.cssText=['left:12px','left:50%;transform:translateX(-50%)','right:12px'][cfg.pos%3]+';'+(cfg.pos<3?'top':'bottom')+':12px'
+ box.innerHTML=list.map(c=>{
+ const t=tokens[c.i],tone=['blue','gold','green'][c.kind]
+ const count=new Set(c.events.map(e=>e.who)).size,groupsCount=new Set(c.events.map(e=>e.group)).size
+ return '<article class="notice" style="--tone:var(--'+tone+')" data-card="'+c.id+'"><div class="flex">'+avatar(c.i)+'<div style="flex:1"><div class="row"><div class="flex"><b>'+t.name+'</b><small>'+t.chain+'</small><span class="badge">'+labels[c.kind]+'</span></div><button class="flat close" data-close="'+c.id+'" aria-label="关闭">×</button></div><div class="person">'+people[c.who]+'<span>在</span>'+groups[c.group]+'<span>提及</span></div></div></div><div class="meta"><strong>'+count+' 人 · '+groupsCount+' 群 · '+c.events.length+' 次</strong>　'+t.info+'</div><div class="row"><button class="flat" data-copy="'+c.i+'" title="'+t.ca+'">'+short(t)+'　⧉</button><div class="actions"><small>'+format(c.at)+'</small><button class="open" data-detail="'+c.i+'">查看详情 ↗</button></div></div><div class="bar" style="width:'+(c.left===Infinity?100:c.left/c.total*100)+'%"></div></article>'
+ }).join('')
+ box.scrollTop=cfg.order?box.scrollHeight:0
+}
+function add(e,preview=false){
+ rows.unshift(e)
+ displayFeed()
+ if(!cfg.enabled||cfg.scope&&cfg.scope!==e.kind)return
+ const hit=cfg.merge&&cards.find(c=>c.i===e.i&&e.at-c.at<=30000)
+ const total=preview||!cfg.time?Infinity:cfg.time*1000
+ const events=hit?hit.events.filter(x=>e.at-x.at<=30000):[]
+ if(hit)cards.splice(cards.indexOf(hit),1)
+ cards.unshift({...e,events:[...events,e],left:total,total})
+ cards=cards.slice(0,cfg.max)
+ render()
+ if(!preview&&cfg.sound){
+ ctx??=new AudioContext()
+ const osc=ctx.createOscillator(),gain=ctx.createGain()
+ osc.frequency.value=780;gain.gain.setValueAtTime(.07,ctx.currentTime);gain.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.19);osc.connect(gain).connect(ctx.destination);osc.start();osc.stop(ctx.currentTime+.2)
+ }
+}
+function demo(){
+ clearInterval(timer);cards=[];rows=[]
+ for(let n=7;n>=0;n--)rows.push(event(n%4,n%8,n%4,60+n*42))
+ rows.reverse()
+ add(event(1,4,3,9),true);add(event(1,5,2,6),true);add(event(1,1,1,4),true);add(event(0),true)
+ displayFeed();render()
+}
+function live(){
+ cards=cards.filter(c=>!c.preview)
+ for(const c of cards)if(c.left===Infinity&&cfg.time)c.left=c.total=cfg.time*1000
+ $('info').textContent='模拟信号运行中 · 关闭弹窗后，原信号仍保留在列表里。'
+}
+function next(){
+ const i=cfg.scope?cfg.scope===1?0:1:[2,3,1,0][cursor++%4]
+ add(event(i,serial%8,Math.floor(serial/2)%4))
+}
+$('push').onclick=()=>{live();next()}
+$('again').onclick=()=>{live();const c=cards[0]||rows[0];add(event(c.i,(c.who+1)%8,(c.group+1)%4))}
+$('burst').onclick=()=>{live();clearInterval(timer);let n=0;next();timer=setInterval(()=>{next();if(++n===5)clearInterval(timer)},700)}
+$('clear').onclick=()=>{clearInterval(timer);cards=[];render()}
+setInterval(()=>{
+ let changed=false
+ for(const c of cards){
+ const el=document.querySelector('[data-card="'+c.id+'"]')
+ if(!el||el.matches(':hover,:focus-within')||$('detail').open||document.hidden||c.left===Infinity)continue
+ c.left-=100;el.querySelector('.bar').style.width=c.left/c.total*100+'%'
+ if(c.left<=0)changed=true
+ }
+ if(changed){cards=cards.filter(c=>c.left>0);render()}
+},100)
+function settings(){
+ for(const [key,values,names] of [['pos',[0,1,2,3,4,5],['左上','中上','右上','左下','中下','右下']],['scope',[0,1,2],['全部讨论','重点关注','多人共提']],['max',[1,2,3,4]],['time',[5,8,15,0],['5 秒','8 秒','15 秒','手动关闭']],['order',[0,1],['最新在上','最新在下']]]){
+ $(key).innerHTML=values.map((v,i)=>'<button data-key="'+key+'" data-val="'+v+'" class="'+(cfg[key]===v?'on':'')+'">'+(key==='pos'?'<span class="screen"><i style="'+['left:4px','left:50%;transform:translateX(-50%)','right:4px'][v%3]+';'+(v<3?'top':'bottom')+':4px"></i></span>':'')+(names?names[i]:v)+'</button>').join('')
+ }
+ for(const k of ['enabled','merge','sound'])$(k).setAttribute('aria-pressed',cfg[k])
+}
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('button');if(!b)return
+ const d=b.dataset
+ if(d.key){cfg[d.key]=+d.val;settings();demo();return}
+ if(['enabled','merge','sound'].includes(b.id)){cfg[b.id]=!cfg[b.id];settings();if(b.id!=='sound')demo()}
+ if(d.close){cards=cards.filter(c=>c.id!==+d.close);render()}
+ if(d.copy){try{await navigator.clipboard.writeText(tokens[d.copy].ca);b.textContent='已复制 CA ✓'}catch{$('info').textContent=tokens[d.copy].ca}}
+ if(d.detail){
+ const t=tokens[d.detail],box=$('detail')
+ box.innerHTML='<div class="row"><div class="flex">'+avatar(+d.detail)+'<h2>'+t.name+'</h2>'+t.chain+'</div><button onclick="this.closest(\'dialog\').close()">关闭</button></div><p>'+t.info+'</p><p class="muted">'+t.ca+'</p><button data-copy="'+d.detail+'">复制 CA</button><h3 class="rule">最近提及 · 演示</h3>'+rows.filter(x=>x.i===+d.detail).slice(0,5).map(x=>'<div class="row">'+people[x.who]+' · '+groups[x.group]+'<small>'+format(x.at)+'</small></div>').join('')
+ box.showModal()
+ }
+})
+$('reset').onclick=()=>{cfg={...defaults};settings();demo()}
+$('save').onclick=()=>{localStorage.setItem('meme-toast-demo',JSON.stringify(cfg));$('save').textContent='已保存 ✓';setTimeout(()=>$('save').textContent='保存偏好',1600)}
+$('wide').onclick=()=>{$('wide').textContent=document.body.classList.toggle('wide')?'返回设置':'全屏预览'}
+$('theme').onclick=()=>{$('theme').textContent=document.body.classList.toggle('light')?'☾　深色':'☀　浅色'}
+settings();demo()
+</script></html>

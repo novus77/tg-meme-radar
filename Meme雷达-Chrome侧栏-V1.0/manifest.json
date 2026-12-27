@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Meme 雷达 · 实时侧栏",
+  "description": "跟随 Debot、GMGN 和 DEX Screener，查看本机 Telegram 讨论、三榜和重点人员动态。",
+  "version": "1.6.4",
+  "minimum_chrome_version": "116",
+  "permissions": ["sidePanel", "storage"],
+  "host_permissions": ["https://debot.ai/*", "https://gmgn.ai/*", "https://dexscreener.com/*", "http://127.0.0.1/*"],
+  "side_panel": { "default_path": "side.html" },
+  "action": { "default_title": "打开 Meme 雷达" },
+  "icons": { "128": "radar.png" },
+  "content_scripts": [{
+    "matches": ["https://debot.ai/*", "https://gmgn.ai/*", "https://dexscreener.com/*"],
+    "js": ["web-host.js"], "all_frames": false
+  }],
+  "web_accessible_resources": [{
+    "matches": ["https://debot.ai/*", "https://gmgn.ai/*", "https://dexscreener.com/*"],
+    "resources": ["web-frame.html"]
+  }],
+  "background": { "service_worker": "background.js", "type": "module" }
+}

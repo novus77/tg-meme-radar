@@ -1,0 +1,18 @@
+.c14{background:linear-gradient(115deg,var(--selection),var(--field));border:1px solid var(--border);padding:14px}
+.c14 .fundbar{margin:14px 0 6px}.c14 .track{height:6px}.c14 .fundbar b{font-size:22px}
+.c14 .foot14{border-top:1px solid var(--border);padding-top:10px;margin-top:12px;display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--blue)}
+.foot14 span:before{content:"";display:inline-block;width:6px;height:6px;background:#16b382;border-radius:50%;margin-right:6px;vertical-align:2px}
+.amber .foot14 span:before{background:#f59b22}.amber .track i{background:#eea239}.amber .foot14 span{color:var(--muted)}
+.foot14 button,.phaseBar button{color:var(--blue);font-weight:550}.phaseBar{padding:5px 8px;flex-wrap:wrap}
+.dial strong{font-size:30px;color:var(--blue);font-weight:600}.dial input{display:block;width:100%;accent-color:var(--blue);margin:20px 0 5px}
+.apply14{padding:12px;background:var(--blue);color:white;width:100%;border-radius:12px}
+#s14{display:flex;gap:5px;background:var(--field);padding:4px;border-radius:10px}
+#s14 button{padding:7px 0;flex:1;font-size:12px;border-radius:8px}
+#s14 .on{background:var(--panel);color:var(--blue)}
+#list14{max-height:48vh;overflow:auto}
+#list14 details{border-bottom:1px solid var(--border);padding:12px 1px;overflow-wrap:anywhere}
+#list14 summary{display:flex;justify-content:space-between;gap:6px;cursor:pointer;font-size:13px}
+#list14 summary b{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#list14 summary span{font-size:11px;color:var(--blue);flex-shrink:0}
+#list14 small{display:block;padding:8px;line-height:1.8;background:var(--field);border-radius:10px;margin-top:6px}
+.badge14{display:block;font-size:10px;font-weight:500;color:var(--blue);margin-top:3px;white-space:nowrap}

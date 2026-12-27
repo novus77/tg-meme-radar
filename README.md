@@ -1,8 +1,54 @@
 # Meme 雷达
 
-用于查看 Telegram 群聊中代币合约地址（CA）的讨论热度。当前版本包含独立面板、Chrome 侧栏原型和单独的 macOS 群聊验证工具源码。
+用于查看 Telegram 群聊中代币合约地址（CA）的讨论热度。本地版包含 Telegram Bot 接收、代币行情、热度榜、飙升榜和首次发现。Chrome 实时侧栏读取本机数据，旧版插件和离线原型保留为独立演示。
 
 ![网页联动预览](07-网页自动联动.png)
+
+## 当前产品方案
+
+[《Meme 雷达 V1.0｜产品设计方案》](Meme雷达-V1.0-产品设计方案.md) 是当前开发和验收依据。第十一章列出开发优先级，第十二章列出 11 项验收场景。
+
+本机工作台通过 Telegram 机器人接收消息，支持 Solana、BSC 和以太坊。已安装的 Chrome 侧栏 V1.3.0 同步支持这三条链。TDLib 个人账号接入列为 P2。下方原型用于体验交互，功能完成情况以实际验收为准。
+
+## Ethereum 时间核验 V1.3.0
+
+[正式联调记录](docs/superpowers/plans/2026-12-16-ethereum-launch-deployment.md) · [Chrome 安装包](dist/Meme雷达-Chrome侧栏-V1.3.0.zip)
+
+分别展示合约部署、平台参考和当前池创建时间。实时拍卖进度仍关闭。
+
+## 独立行情 V1.2.0
+
+[开发计划](docs/superpowers/plans/2026-12-16-independent-market.SPACE.md) · [验证记录](docs/superpowers/plans/2026-12-16-independent-market-verification.md) · [Chrome 安装包](dist/Meme雷达-Chrome侧栏-V1.2.0.zip)
+
+启动启用了独立查询的工作台后，查看代币可以单独查询公开行情。无需先向群内发送地址。浏览不会创建群聊提及、首见记录或提醒。查询入口、启用开关、扩展 ID 和回退方法见[服务说明](packages/telegram/README.md)及[侧栏使用说明](packages/sidepanel/README.md)。本机工作台与日常 Chrome 已同步更新，见[正式联调记录](docs/superpowers/plans/2026-12-16-independent-market-deployment.md)。
+
+## 双端代币详情 V1.1.0
+
+[开发计划](docs/superpowers/plans/2026-12-16-token-data.SPACE.md) · [验收及未测范围](docs/superpowers/plans/2026-12-16-token-data-verification.md) · [Chrome V1.1.0 安装包](dist/Meme雷达-Chrome侧栏-V1.1.0.zip)
+
+工作台和侧栏共用发行阶段、持币地址和 5 分钟、1 小时买卖数据。本机已切换，[正式联调记录与回退说明](docs/superpowers/plans/2026-12-16-token-data-deployment.md)列出了实测范围。
+
+## 统一工作台
+
+[雷达首页](http://127.0.0.1:3766/#home) · [实时信号](http://127.0.0.1:3766/#stream) · [重点追踪](http://127.0.0.1:3766/#focus) · [群聊管理](http://127.0.0.1:3766/#groups) · [系统设置](http://127.0.0.1:3766/#settings)
+
+[SPACE 开发计划](docs/superpowers/plans/2026-12-16-meme-radar-workbench.SPACE.md) · [工作台验收记录](docs/superpowers/plans/2026-12-16-workbench-verification.md) · [早期三榜示例](docs/三榜验收/README.md)
+
+首页固定以热度榜为主，可切换 5 分钟、15 分钟和 1 小时。实时信号展示近一小时的逐条记录，可合并同一代币。主题与看板偏好保存在当前浏览器。
+
+[热度榜、飙升榜、首次发现与真实首页开发规格](docs/Meme雷达-V1.0-三榜与真实首页开发规格.md) · 已实现，真实多群及新消息时延仍待验证。包含计分示例、SQLite 迁移、接口、V2.2 页面接入和 15 项验收场景。
+
+[V1.0.1 行情校验与 Debot 联动](docs/行情校验与Debot联动.md) · 选池和异常报价处理以此为准。
+
+[代币行情数据接入开发规格](docs/Meme雷达-V1.0-代币行情数据接入开发规格.md) · 数字行情与首笔报价对比已接入。真实多群首见采样及端到端时延待验证。
+
+[重点人员追踪与共同提及开发计划](docs/superpowers/plans/2026-12-15-focus-tracking.md) · [打开重点追踪](http://127.0.0.1:3766/focus) · [验收记录与合成示例](docs/重点追踪验收/README.md)。已接入本机，真实多人触发与延迟待验。
+
+[Chrome 侧栏真实联动开发计划](docs/superpowers/plans/2026-12-15-chrome-sidepanel.md) · [正式包](Meme雷达-Chrome侧栏-V1.0.zip) · [安装说明](packages/sidepanel/README.md) · [验收记录](docs/Chrome侧栏验收/README.md)。新版已接入本机数据，已在日常 Chrome 验证 Solana 代币的 GMGN 站内切换、DEX Screener 跨站跟随和锁定解锁。
+
+## Telegram 机器人接入
+
+Mac 本机双击 [启动机器人接入.command](启动机器人接入.command)，或在安装依赖后运行 `bun run telegram`。在[系统设置](http://127.0.0.1:3766/#settings)接入专用机器人，在群聊管理里选择监控范围。打开[实时信号](http://127.0.0.1:3766/#stream)查看链上校验、主池行情和提及来源。详见[接入与验证说明](packages/telegram/README.md)。本机接入页与下方模拟热榜独立运行。
 
 ## 快速体验
 
@@ -12,6 +58,10 @@
 
 ## 开发资料
 
-- [实现方案](TG群聊CA热度面板-实现方案.md)
+- [早期实现方案（历史参考）](TG群聊CA热度面板-实现方案.md)
 - [预览源码](预览源码/) 和 [提及记录示例](提及记录示例.json)
 - [本机验证源码](本机验证/源码/) 和 [使用说明](本机验证/使用说明.md)。仓库不包含编译好的应用、验证进度或登录数据。
+
+[链上内盘数据与验收](docs/链上内盘数据.md) · Four.meme、Pump.fun 发行进度和实际储备。
+
+[新币行情覆盖与验收](docs/新币行情覆盖.md) · 发行进度、聚合参考报价、首分钟复查及主池切换。

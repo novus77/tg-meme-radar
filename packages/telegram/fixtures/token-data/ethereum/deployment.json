@@ -1,0 +1,542 @@
+[
+  {
+    "ca": "0xb032a9fe75ca62606d15bb095b385060860e6906",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:00:52.278Z",
+    "moment": {
+      "atMs": 1797392807000,
+      "blockNumber": 26640285,
+      "blockHash": "0x620f1732ff5bfabad45e8a9deb958f89a1292beb23d662219b10ce5fda550a67",
+      "txHash": "0x7455aa2f66a5f014296e0d8204c0986203bb709c36903ae0c428539285d3af05",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x7455aa2f66a5f014296e0d8204c0986203bb709c36903ae0c428539285d3af05",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0xdedba838ba3c3ce791fd96cddce89d131fc8b503",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:00:56.283Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0xdedba838ba3c3ce791fd96cddce89d131fc8b503",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x1bf15de67598e3b07ecbe9f3cc3436398cb8c3c2",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:01:46.186Z",
+    "moment": {
+      "atMs": 1797392399000,
+      "blockNumber": 26640251,
+      "blockHash": "0x8d643f83e80793a3df9ed64922c8f2915de11837137acc93bbfe387d46370be3",
+      "txHash": "0x51c99708eabe26e4498b9bfa6bb36b01bef752469563cfb5bd32042db099ab8d",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x51c99708eabe26e4498b9bfa6bb36b01bef752469563cfb5bd32042db099ab8d",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x3ed494ac92cec8b567b9b4ce535720f8d4f0297d",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:01:52.149Z",
+    "moment": {
+      "atMs": 1797392375000,
+      "blockNumber": 26640249,
+      "blockHash": "0x02e5490706bd301c8c2672183a9d5898824acb727f94d012a895ac00aa05e46c",
+      "txHash": "0x3dc04a5d0152b659a8e25cc8ba2269b31151ebcdfce1ebe7d293079668953d50",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x3dc04a5d0152b659a8e25cc8ba2269b31151ebcdfce1ebe7d293079668953d50",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0xc610715875f78c8c64af10422613294475aca706",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:01:55.051Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0xc610715875f78c8c64af10422613294475aca706",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x933d1e8c7811b44d7d11018625dd3c52c77b0b7c",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:02:00.273Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0x933d1e8c7811b44d7d11018625dd3c52c77b0b7c",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0xc5bc1736e062a0c5da53720c0f535f6d7c05f9eb",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:02:48.664Z",
+    "moment": {
+      "atMs": 1797390347000,
+      "blockNumber": 26640080,
+      "blockHash": "0x3857ec6d879d589aea9d2da5a5c60522cf897ff407f277b4a311cc49e5462cc2",
+      "txHash": "0x53baefccb148fe7b54fa58c966c92971313527ecc65e8b7eadeedf39c3b0122e",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x53baefccb148fe7b54fa58c966c92971313527ecc65e8b7eadeedf39c3b0122e",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x020232ba86ae3b3e7a98399286b912092e643a3d",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:02:54.699Z",
+    "moment": null,
+    "reason": "request_failed",
+    "url": "https://etherscan.io/address/0x020232ba86ae3b3e7a98399286b912092e643a3d",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x471bd3f9fc22be16bcd2c5938c9423b1b23ce28a",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:02:57.412Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0x471bd3f9fc22be16bcd2c5938c9423b1b23ce28a",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0xd778999fc416a9f9efedcabeb9d8164d474c86ce",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:03:00.048Z",
+    "moment": {
+      "atMs": 1797388043000,
+      "blockNumber": 26639888,
+      "blockHash": "0xe58657136e1d50a87da46bbe5f27bdbf5cf7bdc936b973d8f66f1585e37a0e5b",
+      "txHash": "0xc530b80021b10b8d20f8ad054957e1ad89fad25fa0fda7b9099076592593f8a0",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0xc530b80021b10b8d20f8ad054957e1ad89fad25fa0fda7b9099076592593f8a0",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x1496c7f778987c7fc07c216d94bc04d6c4bd948c",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:03:48.760Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0x1496c7f778987c7fc07c216d94bc04d6c4bd948c",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0xbc251340d491cc0750afe3bfa032b0ae500551d9",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:03:55.120Z",
+    "moment": {
+      "atMs": 1797387887000,
+      "blockNumber": 26639875,
+      "blockHash": "0xb1ed2b0554a256ad1e3c3b767009415506847905899d6b6769eb02323627fe2a",
+      "txHash": "0x62bf130dcb31685b5520690c8ef2b4820f5e2c8e590aea1b65ea72d060dee86e",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x62bf130dcb31685b5520690c8ef2b4820f5e2c8e590aea1b65ea72d060dee86e",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x130572e190bffb39f2fe03bc3a072246d2fca2b5",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:04:01.150Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0x130572e190bffb39f2fe03bc3a072246d2fca2b5",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x6a3502783bb2fd54ebf88b98a4ecc321d0a474fc",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:04:48.678Z",
+    "moment": {
+      "atMs": 1797387887000,
+      "blockNumber": 26639875,
+      "blockHash": "0xb1ed2b0554a256ad1e3c3b767009415506847905899d6b6769eb02323627fe2a",
+      "txHash": "0xfa5b21633e00551e0a8c3407db2be23b3abfebdebe8d7d25b4b0c21e1314a1fa",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0xfa5b21633e00551e0a8c3407db2be23b3abfebdebe8d7d25b4b0c21e1314a1fa",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x6a3ec8270d166487bbbedd783935b36ad0ea9e4a",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:04:50.470Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0x6a3ec8270d166487bbbedd783935b36ad0ea9e4a",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x666069e66742fff97fcad8e316df11f2d61b5ae2",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:04:53.475Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0x666069e66742fff97fcad8e316df11f2d61b5ae2",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0xa0cfd5f67dda4f5c35117e114741083cb59a2fb0",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:05:00.499Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0xa0cfd5f67dda4f5c35117e114741083cb59a2fb0",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x6b08a75a09bbc4761ec2e8b128a8d423dcef2f25",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:05:45.304Z",
+    "moment": {
+      "atMs": 1797387323000,
+      "blockNumber": 26639828,
+      "blockHash": "0xf9918ee44972c97050770c1a607b4393d9a161bcceac6fc3e1644502ccd68336",
+      "txHash": "0x834ff9a602739d6936342255172e88ee3458dac8cba80528150d23419ba83770",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x834ff9a602739d6936342255172e88ee3458dac8cba80528150d23419ba83770",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0xab06c532c5d13556664375d5e0966b6a9bea59c1",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:05:53.765Z",
+    "moment": null,
+    "reason": "request_failed",
+    "url": "https://etherscan.io/address/0xab06c532c5d13556664375d5e0966b6a9bea59c1",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x812b957e30a21173240f16190818c505eaa8578d",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:06:06.525Z",
+    "moment": {
+      "atMs": 1797387143000,
+      "blockNumber": 26639813,
+      "blockHash": "0xcbdcf3f605bba030bc3e3d204c2387b52cfcf37c4b1253f929edb1e66171f642",
+      "txHash": "0x57996523d8ff2fcd021c138daab8d6304f05e16d70763dfd408a5e76e619a36b",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x57996523d8ff2fcd021c138daab8d6304f05e16d70763dfd408a5e76e619a36b",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x1651545667424a13197a5f6e9d1cdc24846bc2d5",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:06:12.116Z",
+    "moment": null,
+    "reason": "request_failed",
+    "url": "https://etherscan.io/address/0x1651545667424a13197a5f6e9d1cdc24846bc2d5",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x3bc20a71e7ff7945d18bb76797c541974f162ac5",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:06:49.667Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0x3bc20a71e7ff7945d18bb76797c541974f162ac5",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x37a5a21c8359b0eed7597c17d9990695947c3ba6",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:06:52.937Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0x37a5a21c8359b0eed7597c17d9990695947c3ba6",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0xc484ec19eec42b8a8c81e98283fedf6e14586fe0",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:07:02.540Z",
+    "moment": {
+      "atMs": 1797385043000,
+      "blockNumber": 26639638,
+      "blockHash": "0x5b2536d49a0253efb2358721cfe2692737cb5d588edd5c2058a7d013ab1e420c",
+      "txHash": "0x89c5e182a9820d6f0916c749e73b35ae728805ea495916cde71bb68724be2fe3",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x89c5e182a9820d6f0916c749e73b35ae728805ea495916cde71bb68724be2fe3",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0xb6bb74a4409c15c5b33c61657d7583f467f3bbd0",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:07:50.082Z",
+    "moment": {
+      "atMs": 1797226007000,
+      "blockNumber": 26626417,
+      "blockHash": "0x9bd5618e87c446b7d5b49d2bcc3dbc3614b6ea69242f10b1b39a54a2712fde23",
+      "txHash": "0xe838457d09fb6aa13099678197ea825182ea03c1589f3d1eb98523126f2394eb",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0xe838457d09fb6aa13099678197ea825182ea03c1589f3d1eb98523126f2394eb",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0xe7d5252d5e54c170219fb9ef18c1a71b8b396b6d",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:07:57.685Z",
+    "moment": {
+      "atMs": 1797384587000,
+      "blockNumber": 26639600,
+      "blockHash": "0xd5b684979104557009c072109674e27f20b4636d08ea019b28d61ce058355120",
+      "txHash": "0x92da0fc116147fa68169d135fad2162e1eb898203d518512485e2235c2b75380",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x92da0fc116147fa68169d135fad2162e1eb898203d518512485e2235c2b75380",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0xd46ba6d942050d489dbd938a2c909a5d5039a161",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:08:02.417Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0xd46ba6d942050d489dbd938a2c909a5d5039a161",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x5dd975e0fa3a85a674eecee6377ea28fea2a13ba",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:08:50.107Z",
+    "moment": {
+      "atMs": 1797382739000,
+      "blockNumber": 26639446,
+      "blockHash": "0xd4002dfd608fb268236e1f0c7898cf79f9dd0a18f76d6149bdcae5493d90add8",
+      "txHash": "0x145bdeeb08ab4e9d51d66f01184df11f5cab6c204ef72bafb5a45f4489fefa63",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x145bdeeb08ab4e9d51d66f01184df11f5cab6c204ef72bafb5a45f4489fefa63",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x621e395044a721896a5bd9da2947d2ccf39ac8e5",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:08:57.925Z",
+    "moment": {
+      "atMs": 1797250535000,
+      "blockNumber": 26628451,
+      "blockHash": "0x70a32912b65071915a1ad4d6297ccc62c7f3c1f34af1a017d19cfdffe60cbf5b",
+      "txHash": "0x1928c236f8e1a24923b76be0dd453125298f44257db420dde9a5497b9a85e925",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x1928c236f8e1a24923b76be0dd453125298f44257db420dde9a5497b9a85e925",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x6c33d1730366fc71a3396f7dcb040617fc0cdcd1",
+    "group": "pool",
+    "checkedAt": "2026-12-16T04:09:02.695Z",
+    "moment": null,
+    "reason": "time_unverified",
+    "url": "https://etherscan.io/address/0x6c33d1730366fc71a3396f7dcb040617fc0cdcd1",
+    "endpoint": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "ca": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "group": "control",
+    "checkedAt": "2026-12-16T04:03:44.012Z",
+    "moment": {
+      "atMs": 1681483895000,
+      "blockNumber": 17046105,
+      "blockHash": "0xa4cf20c9c9e367e225464eba8dc7a6bb6af4de523144fd400345a0467c7d7041",
+      "txHash": "0x2afae7763487e60b893cb57803694810e6d3d136186a6de6719921afd7ca304a",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x2afae7763487e60b893cb57803694810e6d3d136186a6de6719921afd7ca304a",
+    "endpoint": "https://eth.drpc.org"
+  },
+  {
+    "ca": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+    "group": "control",
+    "checkedAt": "2026-12-16T04:03:50.703Z",
+    "moment": {
+      "atMs": 1596220363000,
+      "blockNumber": 10569013,
+      "blockHash": "0x678dc99c448fc2dbc10081160066b5f654c916340c79c3b239fe4aaad200dca9",
+      "txHash": "0x0a4022e61c49c59b2538b78a6c7c9a0e4bb8c8fce2d1b4a725baef3c55fb7363",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x0a4022e61c49c59b2538b78a6c7c9a0e4bb8c8fce2d1b4a725baef3c55fb7363",
+    "endpoint": "https://eth.drpc.org"
+  },
+  {
+    "ca": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+    "group": "control",
+    "checkedAt": "2026-12-16T04:04:43.338Z",
+    "moment": {
+      "atMs": 1600107086000,
+      "blockNumber": 10861674,
+      "blockHash": "0x32e4dd857b5b7e756551a00271e44b61dbda0a91db951cf79a3e58adb28f5c09",
+      "txHash": "0x4b37d2f343608457ca3322accdab2811c707acf3eb07a40dd8d9567093ea5b82",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x4b37d2f343608457ca3322accdab2811c707acf3eb07a40dd8d9567093ea5b82",
+    "endpoint": "https://eth.drpc.org"
+  },
+  {
+    "ca": "0x514910771af9ca656af840dff83e8264ecf986ca",
+    "group": "control",
+    "checkedAt": "2026-12-16T04:04:48.724Z",
+    "moment": null,
+    "reason": "request_failed",
+    "url": "https://etherscan.io/address/0x514910771af9ca656af840dff83e8264ecf986ca",
+    "endpoint": "https://eth.drpc.org"
+  },
+  {
+    "ca": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+    "group": "control",
+    "checkedAt": "2026-12-16T04:04:56.357Z",
+    "moment": {
+      "atMs": 1600970788000,
+      "blockNumber": 10926829,
+      "blockHash": "0xad7fdc2da846d8b607b99459b78c7946f9d1ca648d3a4eb06e2eb0749c6fc349",
+      "txHash": "0xfd5f0c65fdea26d0b94362532554d4c6cb4935b198d75e1cc07c7df4bfd8d1ad",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0xfd5f0c65fdea26d0b94362532554d4c6cb4935b198d75e1cc07c7df4bfd8d1ad",
+    "endpoint": "https://eth.drpc.org"
+  },
+  {
+    "ca": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+    "group": "control",
+    "checkedAt": "2026-12-16T04:05:01.655Z",
+    "moment": null,
+    "reason": "request_failed",
+    "url": "https://etherscan.io/address/0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+    "endpoint": "https://eth.drpc.org"
+  },
+  {
+    "ca": "0x6b175474e89094c44da98b954eedeac495271d0f",
+    "group": "control",
+    "checkedAt": "2026-12-16T04:05:06.913Z",
+    "moment": null,
+    "reason": "request_failed",
+    "url": "https://etherscan.io/address/0x6b175474e89094c44da98b954eedeac495271d0f",
+    "endpoint": "https://eth.drpc.org"
+  },
+  {
+    "ca": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+    "group": "control",
+    "checkedAt": "2026-12-16T04:05:48.137Z",
+    "moment": {
+      "atMs": 1543095952000,
+      "blockNumber": 6766284,
+      "blockHash": "0x63baa5fa01a06cb5121871b235544d0eb7fa4e73a2d3e0c03307cbf7b3486ca5",
+      "txHash": "0xdaaa0b08e0fa932ebf1ebc9ed2de9a6eb4db3f03c77e9ed937d9c9a3a49e2b81",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0xdaaa0b08e0fa932ebf1ebc9ed2de9a6eb4db3f03c77e9ed937d9c9a3a49e2b81",
+    "endpoint": "https://eth.drpc.org"
+  },
+  {
+    "ca": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "group": "control",
+    "checkedAt": "2026-12-16T04:05:54.185Z",
+    "moment": null,
+    "reason": "request_failed",
+    "url": "https://etherscan.io/address/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "endpoint": "https://eth.drpc.org"
+  },
+  {
+    "ca": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "group": "control",
+    "checkedAt": "2026-12-16T04:06:01.147Z",
+    "moment": {
+      "atMs": 1511829681000,
+      "blockNumber": 4634748,
+      "blockHash": "0x1420761dbff0321c42a4bda163af2d7500d723b0139a72267c009d0eedfa9e6f",
+      "txHash": "0x2f1c5c2b44f771e942a8506148e256f94f1a464babc938ae0690c6e34cd79190",
+      "kind": "deployed",
+      "proof": "receipt",
+      "source": "rpc",
+      "finality": "finalized"
+    },
+    "reason": null,
+    "url": "https://etherscan.io/tx/0x2f1c5c2b44f771e942a8506148e256f94f1a464babc938ae0690c6e34cd79190",
+    "endpoint": "https://eth.drpc.org"
+  }
+]

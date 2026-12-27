@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <link rel="icon" href="data:," />
+  <title>Meme 雷达 · 统一工作台</title>
+  <link rel="stylesheet" href="/desk/style.css" />
+  <body>
+    <aside class="rail">
+      <button aria-label="Meme 雷达首页" class="brand" data-a="nav" data-id="home">
+        <span id="logo"></span><span>Meme 雷达</span>
+      </button>
+      <nav id="nav" aria-label="工作台"></nav>
+      <div class="bottom">
+        <button id="account" data-a="nav" data-id="settings"></button>
+      </div>
+    </aside>
+    <header>
+      <div class="hTitle">
+        <h1></h1>
+        <button id="connection" data-a="nav" data-id="settings"></button>
+      </div>
+      <div class="searchBox">
+        <div id="searchIcon"></div>
+        <input
+          type="search"
+          id="search"
+          placeholder="搜索代币、CA 或成员"
+          autocomplete="off"
+          aria-label="全局搜索"
+        /><kbd>/</kbd>
+        <div id="matches" hidden></div>
+      </div>
+      <div class="utilities">
+        <div id="sync"></div>
+        <div id="appearance" role="group" aria-label="外观"></div>
+      </div>
+    </header>
+    <main id="view"><p>正在同步雷达数据…</p></main>
+    <div id="veil" hidden data-a="closeSheet"></div>
+    <aside id="sheet" hidden role="dialog" aria-labelledby="sheetTitle"></aside>
+    <dialog id="pop" aria-labelledby="popTitle"></dialog>
+    <div id="choices" role="listbox" hidden></div>
+    <div id="toast" hidden role="status"></div>
+    <script type="module" src="/desk/app.js"></script>
+  </body>
+</html>

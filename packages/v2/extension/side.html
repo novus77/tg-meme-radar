@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="reception.css">
+<title>Meme 雷达 V2.1.1</title>
+<link rel="stylesheet" href="side.css">
+<header><img src="radar.png" width="24" height="24" alt=""><strong>Meme 雷达</strong><small>V2.1.1</small></header>
+<div class="reception" id="reception" hidden></div>
+<div id="monitoring" class="monitoring" hidden><div role="status"><strong></strong><small></small></div><a target="_blank" rel="noreferrer" id="review">查看群聊 →</a></div>
+<p id="status" role="status"></p>
+<button id="disconnect" hidden>清除本机登录</button>
+<section id="login" hidden>
+<h2>绑定 Chrome 插件</h2>
+<p>在 Telegram 私聊机器人选择「绑定插件」。插件码 5 分钟内有效，仅可使用一次。</p>
+<form id="pin">
+<input id="digits" aria-label="8 位插件绑定码" inputmode="numeric" autocomplete="off" placeholder="0000 0000">
+<button id="confirm" disabled>确认绑定</button>
+</form>
+<a id="bot" hidden target="_blank" rel="noreferrer">前往 Telegram 获取绑定码</a>
+<!-- extra -->
+</section>
+<dialog id="unbind">
+<form method="dialog">
+<p>解除此插件绑定？其他设备将保持登录。</p>
+<button value="cancel" autofocus>取消</button>
+<button value="unbind" id="accept">确认解绑</button>
+</form>
+</dialog>
+<main hidden>
+<header><strong id="name"></strong><span id="usage"></span></header>
+<nav><button>热度榜</button><button>实时信号</button><button>账号</button></nav>
+<section id="account" hidden>
+<div id="plan"></div>
+<h2>登录设备</h2>
+<div id="devices"></div>
+<button id="settings">网页提醒设置</button>
+<form id="prefs" hidden></form>
+<a id="desk" target="_blank" rel="noreferrer">打开工作台</a>
+<button id="logout">解除此插件绑定</button>
+</section>
+<div id="feed">
+<div id="filters"><select id="source" aria-label="来源"></select><select id="chain" aria-label="链"></select><select id="minutes" aria-label="窗口"></select></div>
+<select id="rank" aria-label="榜单"><option>热度榜</option><option>飙升榜</option><option>首次发现</option></select>
+<div id="stats"></div>
+<section id="rows"></section>
+</div>
+</main>
+<script type="module" src="side.js"></script>
+</html>

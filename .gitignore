@@ -8,3 +8,35 @@ node_modules/
 本机验证/*
 !本机验证/源码/
 !本机验证/使用说明.md
+/.radar/
+
+# Local credentials, runtimes and build output
+/.superpowers/
+dist/
+*.db
+*.db-*
+*.sqlite*
+*.key
+*.pem
+*.p12
+*.log
+__pycache__/
+*.pyc
+
+# Retain the acceptance programs and their public test fixtures only.
+/packages/telegram/acceptance/*/
+/packages/v2/evidence/
+/docs/讨论弹窗/V21实测/
+/docs/讨论弹窗/GMGN战壕原图.png
+/docs/讨论弹窗/GMGN战壕吸附.html
+/docs/讨论弹窗/*.png
+/docs/*验收/*
+
+!/docs/*验收/*.md
+/docs/官网设计/验收/
+/docs/superpowers/plans/*.json
+/docs/新币覆盖评审/06-部署抽查.png
+/docs/收款钱包与订单归属/*.txt
+/docs/收款钱包与订单归属/*.json
+
+/docs/新币覆盖评审/源码/raw/

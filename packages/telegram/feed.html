@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meme 雷达 · 代币信号</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:,">
+<script type="module" src="/feed.js"></script>
+<header><div><svg viewBox="0 0 32 32" width="33" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M29 16A13 13 0 1 1 16 3M23 16A7 7 0 1 1 16 9M16 16 27 5"/><circle cx="16" cy="16" r="1.5"/></svg><b>Meme 雷达</b><span>Telegram 实时信号</span><small id="phase">正在同步</small></div></header>
+<main class="feed">
+<div class="bar"><h1>代币信号</h1><a href="/radar">雷达首页 ↗</a><a href="http://127.0.0.1:3765/">机器人管理 ↗</a></div>
+<a class="focusLink" href="/focus">☆ 重点追踪 ↗</a><p id="sync"></p>
+<div class="filters"><button data-filter="all" aria-pressed="true">全部</button><button data-filter="solana">Solana</button><button data-filter="bsc">BSC</button><button data-filter="pending">待确认</button><small id="total"></small></div>
+<div id="cards"></div>
+<footer>最多展示最近 30 条含地址的群消息，按地址合并。次数为消息条数，未做防刷。链上查询仅验证账户类型或合约接口，不能证明项目安全。<br>行情来自 DEX Screener，选取目标为基础币、美元报价有效且已知流动性最高的池。只向查询服务发送候选地址。</footer>
+</main>
+</html>
