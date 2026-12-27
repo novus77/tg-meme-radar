@@ -2,7 +2,7 @@
 set -eu
 umask 077
 cd "${0:A:h}"
-data="$PWD/.radar/v2-local"
+data="$HOME/Library/Application Support/MemeRadar-V2"
 url=http://127.0.0.1:4261
 label=local.meme-radar.v2
 if [[ ! -f "$data/current" ]]; then
@@ -37,20 +37,19 @@ if ! radar_v2_ready; then
     exit 1
   fi
   plist="$data/$label.plist"
-  if [[ ! -f "$plist" ]]; then
+  [[ -x "$release/start.command" ]] || { echo "缺少所选版本的本机启动脚本"; exit 1; }
+  if ! /bin/launchctl print "gui/$UID/$label" >/dev/null 2>&1; then
     /usr/bin/plutil -create xml1 "$plist"
     /usr/bin/plutil -insert Label -string "$label" "$plist"
     /usr/bin/plutil -insert ProgramArguments -json '[]' "$plist"
-    /usr/bin/plutil -insert ProgramArguments.0 -string "${0:A}" "$plist"
+    /usr/bin/plutil -insert ProgramArguments.0 -string "$release/start.command" "$plist"
     /usr/bin/plutil -insert ProgramArguments.1 -string "--serve" "$plist"
     /usr/bin/plutil -insert RunAtLoad -bool true "$plist"
     /usr/bin/plutil -insert StandardOutPath -string "$data/service.log" "$plist"
     /usr/bin/plutil -insert StandardErrorPath -string "$data/service.log" "$plist"
-  fi
-  if /bin/launchctl print "gui/$UID/$label" >/dev/null 2>&1; then
-    /bin/launchctl kickstart "gui/$UID/$label"
-  else
     /bin/launchctl bootstrap "gui/$UID" "$plist"
+  else
+    /bin/launchctl kickstart "gui/$UID/$label"
   fi
   for attempt in {1..60}; do
     if radar_v2_ready; then break; fi
