@@ -41,10 +41,11 @@ async function route(ctx){
   const path=ctx.path
   if(method==="GET"){
     if(config.demo && url.pathname==="/site/")return new Response(Bun.file(import.meta.dir+"/web/site/index.html"))
-    if(config.demo && /^\/site\/(?:(?:index|blue|scope|cat)\.html|(?:site|review)\.css|(?:site|art)\.js|mark\.svg|(?:coins|cat)\.webp|(?:blue|scope|cat)(?:-phone)?\.jpg)$/.test(url.pathname))
+    if(config.demo && /^\/site\/(?:(?:index|blue|scope|cat)\.html|(?:site|review|palette)\.css|(?:site|art)\.js|mark\.svg|(?:coins|cat)\.webp|(?:blue|scope|cat)(?:-phone)?\.jpg)$/.test(url.pathname))
       return new Response(Bun.file(import.meta.dir+"/web"+url.pathname))
+    if(["/assets/palette.css","/assets/cat.webp"].includes(url.pathname))return new Response(Bun.file(import.meta.dir+"/web/site/"+url.pathname.slice(8)))
     const file=url.pathname==="/"?"desk.html":url.pathname==="/admin"?"admin.html":
-      /^\/assets\/(desk|admin|reception|receivers)\.(js|css)$/.test(url.pathname)?url.pathname.slice(8):null
+      /^\/assets\/(desk|admin|reception|receivers|skins)\.(js|css)$/.test(url.pathname)?url.pathname.slice(8):null
     if(url.pathname==="/sidepanel/web-cards.js")return new Response(Bun.file(import.meta.dir+"/../sidepanel/web-cards.js"))
     if(["/assets/notification.js","/assets/preview.js"].includes(url.pathname))return new Response(Bun.file(import.meta.dir+"/web/"+url.pathname.slice(8)))
     if(file)return new Response(Bun.file(import.meta.dir+"/web/"+file))

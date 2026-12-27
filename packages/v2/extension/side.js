@@ -1,4 +1,5 @@
 import { showReception, showMonitoring } from "../web/reception.js"
+import { applySkin, listenForSkin, siteSkin, skinNames, skinPicker } from "../web/skins.js"
 import { layoutOptions, platforms } from "../web/notification.js"
 import { parseTarget } from "./target.js"
 
@@ -10,7 +11,7 @@ const chains = { all:"全部链", solana:"SOL", bsc:"BSC", ethereum:"ETH", xlaye
 const windows = { 5:"5 分", 15:"15 分", 60:"60 分" }
 const fields = {
   chain:["默认链", chains], window:["默认窗口", windows],
-  theme:["主题", { light:"浅色", dark:"深色" }],
+  theme:["界面皮肤", skinNames],
   max:["最多同时显示", [1,2,3,4,5]], seconds:["停留秒数", {0:"手动关闭",...Object.fromEntries(Array.from({length:60}, (_,i) => [i+1,i+1]))}],
   threshold:["共提人数", Array.from({length:49}, (_,i) => i+2)],
 }
@@ -21,6 +22,16 @@ get("review").href = RADAR_ORIGIN + "/#monitor"
 get("desk").href = RADAR_ORIGIN + "/"
 let state = {}
 let serial = 0
+const control = get("skin-control")
+applySkin("auto", "cat", document.documentElement)
+listenForSkin(theme => {
+  if (!state.settings || state.busy || state.settings.prefs.theme === theme) return
+  if (!form.hidden) {
+    get("status").textContent = "请先保存或关闭设置，再切换皮肤。"
+    return
+  }
+  action("save", {settings:{version:state.settings.version, prefs:{theme}}})
+})
 
 function choices(select, options, value) {
   const entries = Array.isArray(options) ? options.map(n => [n,n]) : Object.entries(options)
@@ -40,7 +51,8 @@ function clear() {
   form.hidden = true
   get("feed").hidden = false
   get("login").hidden = true
-  document.documentElement.className = ""
+  control.replaceChildren()
+  applySkin("auto", "cat", document.documentElement)
   for (const node of [form,get("rows"),get("source"),get("stats"),get("name")]) node.replaceChildren()
   if (get("unbind").open) get("unbind").close("cancel")
   get("digits").value = ""
@@ -140,11 +152,16 @@ form.onsubmit = event => {
   action("save",{ settings:{ version:state.draft.version,prefs } })
 }
 
-function render(data) {
+function render(data, entry) {
   const prefs = data.settings.prefs
   state.settings = data.settings
   state.access = data.me.accessVersion
-  document.documentElement.className = prefs.theme === "dark" ? "dark" : ""
+  applySkin(prefs.theme, entry, document.documentElement)
+  const appearance = prefs.theme + ":" + entry
+  if (control.dataset.theme !== appearance || !control.firstChild) {
+    control.dataset.theme = appearance
+    control.innerHTML = skinPicker(prefs.theme, entry)
+  }
   get("disconnect").hidden = true
   main.hidden = false
   showReception(get("reception"), data.me.reception)
@@ -231,13 +248,17 @@ function render(data) {
 
 async function action(type, extra = {}) {
   const key = state.key
+  const view = { tab:state.tab, source:state.source, chain:state.chain, minutes:state.minutes, target:state.target, path:state.path }
   clear()
   state.busy = true
   const before = serial
   const result = await chrome.runtime.sendMessage({ type,key,...extra }).catch(() => ({ error:"后台不可用" }))
   if (before !== serial) return
   state.busy = false
-  if (type === "save") { state.key = key; state.tab = 2 }
+  if (type === "save") {
+    state.key = key
+    Object.assign(state, view.tab === 2 ? {tab:2} : view)
+  }
   get("status").textContent = result.status === 409 ? "偏好已更新，请重新编辑。" : result.error || ""
   refresh()
 }
@@ -332,7 +353,8 @@ async function refresh() {
   if (get("status").textContent.endsWith("正在重试")) get("status").textContent = ""
   const hint="交易池暂未核实基础币，显示当前榜单。"
   if (result.unresolved || get("status").textContent===hint)get("status").textContent=result.unresolved?hint:""
-  render(result)
+  const entry = tab?.url?.startsWith(RADAR_ORIGIN + "/") && siteSkin(new URL(tab.url))
+  render(result, entry || "cat")
   state.until = Date.now() + 15000
 }
 chrome.runtime.onMessage.addListener(message => {

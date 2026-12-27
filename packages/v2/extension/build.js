@@ -25,6 +25,8 @@ export async function build(out, origin, demo = false) {
   for (const file of ["web-cards.js","web-frame.js","web-frame.html","web-host.js","target.js","radar.png"])
     await Bun.write(join(out,file),Bun.file(join(base,file)))
   await Bun.write(join(out,"reception.css"), Bun.file(import.meta.dir+"/../web/reception.css"))
+  await Bun.write(join(out,"palette.css"), Bun.file(import.meta.dir+"/../web/site/palette.css"))
+  await Bun.write(join(out,"skins.css"), Bun.file(import.meta.dir+"/../web/skins.css"))
   await Bun.write(join(out,"side.css"),Bun.file(join(import.meta.dir,"side.css")))
   const html = await Bun.file(join(import.meta.dir,"side.html")).text()
   await Bun.write(join(out,"side.html"),html.replace("<!-- extra -->",demo ?

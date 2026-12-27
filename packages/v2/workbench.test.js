@@ -60,3 +60,20 @@ test("原有三个站点可用，OKX 根路径不允许通知",()=>{
   const site=origin=>hostSite({id:"demo",frameId:0,documentId:"a",documentLifecycle:"active",tab:{id:2},origin,url:origin+"/"},"demo")
   expect(["gmgn.ai","debot.ai","dexscreener.com","web3.okx.com"].map(host=>site("https://"+host))).toEqual(["gmgn","debot","dex",undefined])
 })
+
+test("新账号跟随官网，五种皮肤可跨端保存，不改交易弹窗或覆盖旧偏好", () => {
+  const f = setup()
+  expect(access(f.ctx).prefs.theme).toBe("auto")
+  const alerts = f.batch()
+  const themes = ["scope", "blue", "cat", "dark", "light", "auto"]
+  for (const [index, theme] of themes.entries()) {
+    f.patch({theme}, index + 1)
+    expect(access(f.ctx).prefs.theme).toBe(theme)
+    expect(f.batch()).toEqual(alerts)
+  }
+  for (const theme of ["unknown", "constructor", ["cat"], ""]) {
+    expect(() => f.patch({theme}, 7)).toThrow("选项无效")
+  }
+  expect(access(f.ctx).version).toBe(7)
+  f.ctx.db.close()
+})

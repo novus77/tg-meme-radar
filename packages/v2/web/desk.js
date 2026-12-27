@@ -1,3 +1,4 @@
+import { applySkin, entrySkin, listenForSkin, rememberLoginSkin, skinNames, skinPicker } from "./skins.js"
 import { showReception, showMonitoring } from "./reception.js"
 
 const $ = (id) => document.getElementById(id)
@@ -149,7 +150,8 @@ function money(item) {
 }
 const key = (item) => item.chain + ":" + item.ca
 const network = (name) => chains[networks.indexOf(name) - 1] || "未知链"
-const admin = '<a href="/admin">管理后台</a>'
+const entry = typeof document === "undefined" ? "cat" : entrySkin()
+const admin = '<a href="/admin?skin=' + entry + '">管理后台</a>'
 const app = typeof document === "undefined" ? null : $("app")
 let botUrl, intent, cooldown, challenge
 let recent = [],
@@ -218,7 +220,7 @@ function reset() {
   page = tab = 0
   source = "all"
   query = token = ""
-  document.body.classList.remove("dark")
+  applySkin("auto", entry)
   $("status").textContent = app.textContent = ""
 }
 
@@ -233,9 +235,10 @@ function login(message = "") {
     <div class="poster"><div class="brand">${logo} Meme 雷达</div>
     <h1>一个账号，<br>同步你的群聊信号。</h1>
     <p>从 Telegram 到工作台，再到浏览器侧栏。</p>
+    ${entry === "cat" ? '<img src="/assets/cat.webp" width="1400" height="1120" alt="">' : ""}
     <div>设备独立授权，随时可撤销</div></div>
     <div class="stack access">
-      <div class="between"><h2>登录 Meme 雷达</h2>${ib("moon","appearance","切换主题")}</div>
+      <div class="between"><h2>登录 Meme 雷达</h2>${ib(document.body.classList.contains("dark") ? "sun" : "moon","appearance","切换主题")}</div>
       <p>在机器人私聊中发送 /start，选择「绑定工作台」。输入 8 位绑定码，5 分钟内有效，仅可使用一次。</p>
       <form class="stack" id="pin">
         <div class="digits">${'<span aria-hidden="true"></span>'.repeat(8)}
@@ -1192,10 +1195,7 @@ function settings() {
               "默认窗口",
               windows.map((id, i) => [id, minutes[i]]),
             ) +
-            choice("theme", "主题", [
-              ["light", "浅色"],
-              ["dark", "深色"],
-            ]) +
+            choice("theme", "界面皮肤", Object.entries(skinNames)) +
             amount("threshold", "共同提及人数")) +
         (draft && draft.version !== prefs.version
           ? '<div class="hint">偏好已在其他设备修改，请重新读取后再编辑。</div>'
@@ -1232,20 +1232,19 @@ function update(id, html) {
 }
 
 function render() {
-  const dark = prefs.prefs.theme === "dark"
-  document.body.classList.toggle("dark", dark)
+  const dark = applySkin(prefs.prefs.theme, entry)
   if (!$("view"))
     app.innerHTML =
       '<div class="navtop" id="header"></div><div class="shell"><nav id="nav"></nav><main><div class="top" id="top"></div><div class="reception" id="reception" hidden></div><div id="monitoring" class="monitoring" hidden><div role="status"><strong></strong><small></small></div><button data-do="review">查看群聊 →</button></div><div class="stack" id="view"></div></main></div>'
   update(
     "header",
     '<div class="brand">' +
-      btn(ic("menu"), "menu", "icon menu") +
+      '<button class="icon menu" data-do="menu" aria-label="工作台导航">' + ic("menu") + "</button>" +
       logo +
-      "<span>Meme 雷达</span>" +
+      '<span class="wordmark">Meme 雷达</span>' +
       tag("V2.1.1") +
       '</div><div class="controls">' +
-      (demo ? tag("隔离演示") : "") +
+      skinPicker(prefs.prefs.theme, entry) +
       ib(dark ? "sun" : "moon", "theme", "切换主题") +
       ib("reset", "retry", "立即同步") +
       "</div>",
@@ -1397,7 +1396,7 @@ function act(action) {
     return
   }
   if (name === "appearance") {
-    const dark = document.body.classList.toggle("dark")
+    const dark = applySkin(document.body.classList.contains("dark") ? "light" : "dark", entry)
     app.querySelector('[data-do="appearance"]').innerHTML = ic(dark ? "sun" : "moon")
     return
   }
@@ -1468,11 +1467,7 @@ function act(action) {
   if (name === "watch")
     return mutate("/watchlists/" + arg + "/" + extra, watched(arg, decodeURIComponent(extra)) ? "DELETE" : "PUT")
   if (name === "theme") {
-    if (draft) return notify("请先保存设置或重新读取")
-    return mutate("/preferences", "PATCH", {
-      version: prefs.version,
-      prefs: { theme: prefs.prefs.theme === "dark" ? "light" : "dark" },
-    })
+    return saveSkin(document.body.classList.contains("dark") ? "light" : "dark")
   }
   if (name === "reload") {
     draft = undefined
@@ -1494,11 +1489,20 @@ async function revokeAll() {
   return mutate("/auth/logout")
 }
 
+function saveSkin(theme) {
+  if (writing || !prefs || theme === prefs.prefs.theme) return
+  if (draft) return notify("请先保存设置或重新读取")
+  return mutate("/preferences", "PATCH", {version: prefs.version, prefs: {theme}})
+}
+
 if (app) {
+  applySkin("auto", entry)
+  listenForSkin(saveSkin)
   document.addEventListener("selectionchange", () => {
     if (document.activeElement.id === "digits") drawCode()
   })
   app.addEventListener("click", (event) => {
+    if (event.target.closest('a[href="/api/v2/auth/telegram/start"]')) rememberLoginSkin(entry)
     const button = event.target.closest("[data-do]")
     if (!button) return
     event.preventDefault()

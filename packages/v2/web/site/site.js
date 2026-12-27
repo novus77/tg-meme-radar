@@ -62,11 +62,20 @@ function avatar(id) {
 const brand = `<a href="#top" class="brand"><span>${icon("radar",28)}</span>Meme 雷达</a>`
 const links = `<a href="#demo">${cat?"整理示例":dark?"信号预览":"产品预览"}</a><a href="#start">接入指南</a><a href="#plans">会员方案</a><a href="#faq">常见问题</a>`
 function entry(label="进入工作台", style="primary") {
-  return `<a class="btn ${style}" href="/" data-entry>${label}${icon(style==="navbtn"?"out":"arrow")}</a>`
+  return `<a class="btn ${style}" href="/?skin=${variant}" data-entry>${label}${icon(style==="navbtn"?"out":"arrow")}</a>`
 }
-const admin = `<a data-entry href="/admin">${icon("lock",14)} 管理后台</a>`
+const admin = `<a data-entry href="/admin?skin=${variant}">${icon("lock",14)} 管理后台</a>`
+const skins = {cat:"雷达猫", blue:"科技蓝", scope:"暗色雷达"}
+const picker = `<details class="skin-picker">
+  <summary aria-label="选择皮肤，当前${skins[variant]}" title="选择皮肤">
+    <i class="swatch swatch-${variant}"></i><b>${skins[variant]}</b>
+    <svg width="12" height="12" aria-hidden="true" viewBox="0 0 12 12"><path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+  </summary>
+  <div class="skin-list">${Object.entries(skins).map(([skin,name])=>
+    `<a href="${skin}.html" ${skin===variant?'aria-current="page"':""}><i class="swatch swatch-${skin}"></i>${name}</a>`).join("")}</div>
+</details>`
 node("header").innerHTML = `<div class="wrap topbar">${brand}<nav id="links" aria-label="主导航">${links}</nav>
-  <div class="right">${entry("进入工作台","navbtn")}<button class="menu" aria-label="打开菜单" aria-expanded="false" aria-controls="links">${icon("menu",22)}</button></div></div>`
+  <div class="right">${picker}${entry("进入工作台","navbtn")}<button class="menu" aria-label="打开菜单" aria-expanded="false" aria-controls="links">${icon("menu",22)}</button></div></div>`
 node(".actions").innerHTML = entry() + `<a class="btn secondary" href="#demo">${icon("play",19)}${cat?"看看怎么整理":dark?"探索示例信号":"体验热度榜"}</a>`
 document.querySelectorAll("[data-icon]").forEach(el => el.innerHTML = icon(el.dataset.icon,16))
 if (!blue) node(".bands").innerHTML = tokens.map((t,i) => `<span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">${networks[i]}</svg>${t.chain}</span>`).join(cat?'<b>✳</b>':"")
@@ -226,12 +235,17 @@ function menu(open) {
   node(".menu").setAttribute("aria-label",open?"关闭菜单":"打开菜单")
 }
 document.addEventListener("keydown",e=>{
+  if(e.key==="Escape" && node(".skin-picker").open) {
+    node(".skin-picker").open=false
+    node(".skin-picker summary").focus()
+  }
   if(e.key==="Escape" && node(".opened")) {
     menu(false)
     node(".menu").focus()
   }
 })
 document.addEventListener("click",event=>{
+  if(!event.target.closest(".skin-picker")) node(".skin-picker").open=false
   const target = event.target.closest("button,a")
   if (target?.classList.contains("menu")) return menu(!node(".opened"))
   if (node(".opened")) menu(false)
@@ -241,7 +255,7 @@ document.addEventListener("click",event=>{
   if ("entry" in action && offline) {
     event.preventDefault()
     const link = target.getAttribute("href")
-    return openModal(link==="/"?"进入用户工作台":"进入管理后台",`<p>当前打开的是离线设计稿。登录和权限检查由本机 V2 服务完成。已启动预览时可直接连接。</p><p>如果服务未启动，请双击项目根目录的「启动官网预览.command」，再从官网进入。</p><a class="btn primary" href="http://127.0.0.1:4386${link}">连接本机演示 ${icon("arrow")}</a>`)
+    return openModal(link.startsWith("/?")?"进入用户工作台":"进入管理后台",`<p>当前打开的是离线设计稿。登录和权限检查由本机 V2 服务完成。已启动预览时可直接连接。</p><p>如果服务未启动，请双击项目根目录的「启动官网预览.command」，再从官网进入。</p><a class="btn primary" href="http://127.0.0.1:4386${link}">连接本机演示 ${icon("arrow")}</a>`)
   }
   if ("period" in action) {
     state.period=Number(action.period)

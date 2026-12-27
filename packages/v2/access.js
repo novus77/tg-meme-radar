@@ -1,3 +1,4 @@
+import {skinNames} from "./web/skins.js"
 import {kinds,layoutOptions} from "./web/notification.js"
 import { reception } from "./reception.js"
 import {audit,bool,bump,fail,hash,id,integer,label,service} from "./lib.js"
@@ -11,7 +12,7 @@ export const version=ctx=>snapshot(ctx).accessVersion
 export const quota=ctx=>snapshot(ctx).quota
 
 const defaults={
-  window:15,chain:"all",theme:"light",alertsEnabled:true,alerts:{gmgn:true,debot:true,dex:false,okx:false},
+  window:15,chain:"all",theme:"auto",alertsEnabled:true,alerts:{gmgn:true,debot:true,dex:false,okx:false},
   background:"panel",side:"left",max:3,seconds:8,threshold:2,types:Object.keys(kinds),
   position:"tr",size:"compact",newest:"top",safe:true,merge:true,sound:false,
 }
@@ -59,7 +60,7 @@ function save(ctx){
   for(const k of ["alertsEnabled","safe","merge","sound"])bool(prefs[k])
   if(!Array.isArray(prefs.types)||!prefs.types.length||new Set(prefs.types).size!==prefs.types.length||
     prefs.types.some(t=>typeof t!=="string"||!Object.hasOwn(kinds,t)))fail(422,"请至少选择一种有效提醒")
-  for(const [k,values] of Object.entries({window:[5,15,60],chain:["all","solana","bsc","ethereum","xlayer"],theme:["light","dark"]})){
+  for(const [k,values] of Object.entries({window:[5,15,60],chain:["all","solana","bsc","ethereum","xlayer"],theme:Object.keys(skinNames)})){
     if(!values.includes(prefs[k]))fail(422,"选项无效")
   }
   integer(prefs.max,1,5)

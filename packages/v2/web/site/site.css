@@ -1,18 +1,9 @@
 *{box-sizing:border-box}
 :root{
-  --paper:#fff;--ink:#101828;--muted:#58657b;--hair:#e4eaf4;--sub:#f6f9ff;--accent:#1262f6;--cta:#fff;--brand:#111d34;
-  --panel:#fff;--round:18px;--button:11px;--active:#eef5ff;--up:#07875c;--gutter:6%;
+  --gutter:6%;
   font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Microsoft Yahei",Arial,sans-serif;
   color:var(--ink);background:var(--paper);scroll-behavior:smooth;scroll-padding-top:90px;
   -webkit-font-smoothing:antialiased;font-synthesis:none;font-variant-numeric:tabular-nums;
-}
-.scope{
-  --paper:#070b0c;--panel:#0e1414;--ink:#f1f6f2;--brand:#f4fff8;--hair:#26302e;--sub:#0b1010;
-  --muted:#9caba6;--accent:#afff69;--active:#18291c;--cta:#0b1705;--up:var(--accent);--round:10px;--button:7px;color-scheme:dark
-}
-.cat{
-  --paper:#fff9eb;--panel:#fffdf6;--ink:#1b160f;--brand:#19140c;--muted:#625343;--sub:#ffefcc;--hair:#ded3ba;
-  --accent:#ff7527;--active:#ffe4a9;--cta:#171109;--up:#097749;--round:22px;--button:40px;
 }
 body,h1,h2,h3,p{margin:0}
 body{font-size:15px;line-height:1.6}

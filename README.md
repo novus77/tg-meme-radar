@@ -1,30 +1,53 @@
 # Meme 雷达
 
-用于查看 Telegram 群聊中代币合约地址（CA）的讨论热度。本地版包含 Telegram Bot 接收、代币行情、热度榜、飙升榜和首次发现。Chrome 实时侧栏读取本机数据，旧版插件和离线原型保留为独立演示。
+从已授权的 Telegram 群聊提取代币合约提及，在工作台和 Chrome 侧栏查看热度、实时信号、来源与市值。当前主线为 V2，默认开发分支为 `dev`。
 
-![网页联动预览](07-网页自动联动.png)
+[三套皮肤与各端截图](docs/官网设计/皮肤/) · [官网设计](docs/官网设计/官网设计说明.md) · [V2 开发说明](packages/v2/README.md) · [SPACE 方案](docs/superpowers/plans/) · [提交历史](https://github.com/novus77/tg-meme-radar/commits/dev/)
 
-## 当前产品方案
+| 雷达猫 · 默认 | 科技蓝 | 暗色雷达 |
+| --- | --- | --- |
+| ![雷达猫](docs/官网设计/皮肤/cat-desk-1440.png) | ![科技蓝](docs/官网设计/皮肤/blue-desk-1440.png) | ![暗色雷达](docs/官网设计/皮肤/scope-desk-1440.png) |
 
-[《Meme 雷达 V1.0｜产品设计方案》](Meme雷达-V1.0-产品设计方案.md) 是当前开发和验收依据。第十一章列出开发优先级，第十二章列出 11 项验收场景。
+## 本机演示
+
+在根目录安装依赖。macOS 用户也可在安装后双击 [启动官网预览.command](启动官网预览.command)。
+
+```sh
+bun install --frozen-lockfile
+cd packages/v2
+RADAR_V2_PORT=4386 bun --no-env-file server.js --demo
+```
+
+打开 [官网](http://127.0.0.1:4386/site/cat.html)，选择皮肤后进入 [工作台](http://127.0.0.1:4386/)，选择「陆遥」体验模拟数据。[管理后台](http://127.0.0.1:4386/admin) 使用独立演示账号。演示数据仅保留在当前进程内。
+
+## 版本管理与验证
+
+- `packages/v2/web/site` 为官网，`packages/v2/web` 为工作台和后台，`packages/v2/extension` 为 V2 Chrome 侧栏。`packages/telegram` 和 `packages/sidepanel` 提供早期实现与复用组件。
+- 以 `ee25dbe` 保留最早原型，`fcc396a` 记录皮肤改版前的项目快照。用 `git diff --stat fcc396a..HEAD` 查看后续改动。
+- 根目录执行 `bun run check`，再在 `packages/v2` 运行 `bun --no-env-file test --timeout 30000`。浏览器验证见[皮肤验收说明](docs/官网设计/皮肤/)。
+- 运行数据库、机器人的连接信息、本机收款配置、真实群聊验收数据、扩展构建产物和压缩包留在本机。历史文档中的本机安装包与联调记录不随源码分发。
+
+## V1 及早期原型资料
+
+[《Meme 雷达 V1.0｜产品设计方案》](Meme雷达-V1.0-产品设计方案.md) 是 V1 开发和验收依据。第十一章列出开发优先级，第十二章列出 11 项验收场景。
 
 本机工作台通过 Telegram 机器人接收消息，支持 Solana、BSC 和以太坊。已安装的 Chrome 侧栏 V1.3.0 同步支持这三条链。TDLib 个人账号接入列为 P2。下方原型用于体验交互，功能完成情况以实际验收为准。
 
 ## Ethereum 时间核验 V1.3.0
 
-[正式联调记录](docs/superpowers/plans/2026-12-16-ethereum-launch-deployment.md) · [Chrome 安装包](dist/Meme雷达-Chrome侧栏-V1.3.0.zip)
+[正式联调记录](docs/superpowers/plans/2026-12-16-ethereum-launch-deployment.md)
 
 分别展示合约部署、平台参考和当前池创建时间。实时拍卖进度仍关闭。
 
 ## 独立行情 V1.2.0
 
-[开发计划](docs/superpowers/plans/2026-12-16-independent-market.SPACE.md) · [验证记录](docs/superpowers/plans/2026-12-16-independent-market-verification.md) · [Chrome 安装包](dist/Meme雷达-Chrome侧栏-V1.2.0.zip)
+[开发计划](docs/superpowers/plans/2026-12-16-independent-market.SPACE.md) · [验证记录](docs/superpowers/plans/2026-12-16-independent-market-verification.md)
 
 启动启用了独立查询的工作台后，查看代币可以单独查询公开行情。无需先向群内发送地址。浏览不会创建群聊提及、首见记录或提醒。查询入口、启用开关、扩展 ID 和回退方法见[服务说明](packages/telegram/README.md)及[侧栏使用说明](packages/sidepanel/README.md)。本机工作台与日常 Chrome 已同步更新，见[正式联调记录](docs/superpowers/plans/2026-12-16-independent-market-deployment.md)。
 
 ## 双端代币详情 V1.1.0
 
-[开发计划](docs/superpowers/plans/2026-12-16-token-data.SPACE.md) · [验收及未测范围](docs/superpowers/plans/2026-12-16-token-data-verification.md) · [Chrome V1.1.0 安装包](dist/Meme雷达-Chrome侧栏-V1.1.0.zip)
+[开发计划](docs/superpowers/plans/2026-12-16-token-data.SPACE.md) · [验收及未测范围](docs/superpowers/plans/2026-12-16-token-data-verification.md)
 
 工作台和侧栏共用发行阶段、持币地址和 5 分钟、1 小时买卖数据。本机已切换，[正式联调记录与回退说明](docs/superpowers/plans/2026-12-16-token-data-deployment.md)列出了实测范围。
 
@@ -44,7 +67,7 @@
 
 [重点人员追踪与共同提及开发计划](docs/superpowers/plans/2026-12-15-focus-tracking.md) · [打开重点追踪](http://127.0.0.1:3766/focus) · [验收记录与合成示例](docs/重点追踪验收/README.md)。已接入本机，真实多人触发与延迟待验。
 
-[Chrome 侧栏真实联动开发计划](docs/superpowers/plans/2026-12-15-chrome-sidepanel.md) · [正式包](Meme雷达-Chrome侧栏-V1.0.zip) · [安装说明](packages/sidepanel/README.md) · [验收记录](docs/Chrome侧栏验收/README.md)。新版已接入本机数据，已在日常 Chrome 验证 Solana 代币的 GMGN 站内切换、DEX Screener 跨站跟随和锁定解锁。
+[Chrome 侧栏真实联动开发计划](docs/superpowers/plans/2026-12-15-chrome-sidepanel.md) · [安装说明](packages/sidepanel/README.md) · [验收记录](docs/Chrome侧栏验收/README.md)。新版已接入本机数据，已在日常 Chrome 验证 Solana 代币的 GMGN 站内切换、DEX Screener 跨站跟随和锁定解锁。
 
 ## Telegram 机器人接入
 

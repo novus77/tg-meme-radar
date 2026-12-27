@@ -6,7 +6,7 @@
     "demo": "bun server.js --demo",
     "pilot": "bun pilot.js",
     "test": "bun test",
-    "check": "bun build server.js pilot.js watch.js watch-rpc.js --target bun --outdir /tmp/meme-radar-v2-server && bun build web/desk.js web/admin.js web/pilot.js web/site/site.js web/site/art.js web/site/site.css web/site/review.css --target browser --outdir /tmp/meme-radar-v2-web && bun extension/build.js --check"
+    "check": "bun build server.js pilot.js watch.js watch-rpc.js --target bun --outdir /tmp/meme-radar-v2-server && bun build web/desk.js web/admin.js web/pilot.js web/site/site.js web/site/art.js web/skins.css web/site/palette.css web/site/site.css web/site/review.css --target browser --outdir /tmp/meme-radar-v2-web && bun extension/build.js --check"
   },
   "dependencies": {
     "@noble/curves": "2.4.0",

@@ -142,6 +142,10 @@ try {
   } else if(Bun.argv.includes("--renewal-soak")){
     const {panelSoak}=await import("./panel-soak.mjs")
     await panelSoak({db,config,ctx,page,run,trace,origin:server.url.origin,stats:()=>({count,ack})})
+  } else if(Bun.argv.includes("--skins")){
+    if (!demo || marketLive) throw Error("皮肤验证仅允许离线演示")
+    const {checkSkins} = await import("./skins-e2e.mjs")
+    await checkSkins({db, ctx, page, run, wait, panelRequest, origin:server.url.origin})
   } else if(Bun.argv.includes("--monitoring")){
     const {checkMonitoring}=await import("./monitoring-e2e.mjs")
     await checkMonitoring({db,config,ctx,worker,page,wait,run,origin:server.url.origin,capture:async path=>{

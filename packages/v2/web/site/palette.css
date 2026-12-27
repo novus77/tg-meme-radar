@@ -1,0 +1,100 @@
+:root.blue, :root[data-skin=blue] {
+  --paper:#fff;--ink:#101828;--muted:#58657b;--hair:#e4eaf4;--sub:#f6f9ff;--accent:#1262f6;--cta:#fff;--brand:#111d34;
+  --panel:#fff;--round:18px;--button:11px;--active:#eef5ff;--up:#07875c;
+}
+:root.scope, :root[data-skin=scope] {
+  --paper:#070b0c;--panel:#0e1414;--ink:#f1f6f2;--brand:#f4fff8;--hair:#26302e;--sub:#0b1010;
+  --muted:#9caba6;--accent:#afff69;--active:#18291c;--cta:#0b1705;--up:var(--accent);--round:10px;--button:7px;color-scheme:dark
+}
+:root.cat, :root[data-skin=cat] {
+  --paper:#fff9eb;--panel:#fffdf6;--ink:#1b160f;--brand:#19140c;--muted:#625343;--sub:#ffefcc;--hair:#ded3ba;
+  --accent:#ff7527;--active:#ffe4a9;--cta:#171109;--up:#097749;--round:22px;--button:40px;
+}
+
+/* Keep the same switcher on the offline site, workspace, admin and extension. */
+.skin-picker {
+  position:relative;
+  font:500 13px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;
+  color:var(--fg,var(--ink,CanvasText));
+}
+.skin-picker summary,.skin-list :is(a,button) {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  white-space:nowrap;
+  color:inherit;
+  cursor:pointer;
+  font:inherit;
+}
+.skin-picker summary {
+  min-height:34px;
+  justify-content:center;
+  padding:6px 11px;
+  border:1px solid var(--line,var(--hair));
+  border-radius:var(--button,10px);
+  list-style:none;
+  background:var(--card,var(--panel));
+}
+.skin-picker summary::-webkit-details-marker { display:none }
+.skin-picker summary b { font-weight:500 }
+.skin-picker summary svg { opacity:.72 }
+.skin-picker[open] summary svg { transform:rotate(180deg) }
+.skin-list {
+  position:absolute;
+  z-index:10;
+  top:calc(100% + 8px);
+  right:0;
+  min-width:180px;
+  padding:6px;
+  max-height:min(72vh,320px);
+  overflow:auto;
+  background:var(--card,var(--panel));
+  border:1px solid var(--line,var(--hair));
+  border-radius:min(var(--round,14px),16px);
+  box-shadow:0 10px 36px #10131d24,0 2px 6px #10131d0a;
+}
+.skin-list :is(a,button) {
+  width:100%;
+  border:0;
+  border-radius:8px;
+  padding:10px;
+  justify-content:flex-start;
+  background:none;
+  text-decoration:none;
+}
+.skin-list :is([aria-current], [aria-pressed=true], button:hover, a:hover),
+.skin-picker summary:hover { background:var(--tint,var(--active,#84899624));color:inherit }
+.skin-list :is([aria-pressed=true],[aria-current])::after { content:"✓";margin-left:auto;font-weight:600 }
+.skin-picker :is(summary,a,button):focus-visible { outline:2px solid var(--blue,var(--accent));outline-offset:1px }
+.swatch {
+  display:inline-block;
+  flex:none;
+  width:15px;
+  height:15px;
+  border-radius:50%;
+  background:linear-gradient(130deg,var(--a) 47%,var(--b) 49%);
+  box-shadow:inset 0 0 0 1px #8080804d;
+}
+.swatch-cat { --a:#ffe4a9;--b:#ff7527 }
+.swatch-blue { --a:#bbdfff;--b:#1262f6 }
+.swatch-scope { --a:#afff69;--b:#0b2015 }
+.swatch-light { --a:#fff;--b:#cad3e2 }
+.swatch-dark { --a:#58647d;--b:#171921 }
+.swatch-auto { background:conic-gradient(#ff7527 33%,#afff69 33% 66%,#1262f6 66%) }
+.topbar .right { gap:16px }
+@media (max-width:1040px) {
+  .topbar .right { gap:8px }
+  .topbar .skin-picker summary b { display:none }
+}
+@media (max-width:760px) {
+  .skin-picker summary b { display:none }
+  .skin-picker summary { gap:5px;padding:6px 8px }
+  .topbar .skin-list { right:-92px }
+}
+@media (max-width:400px) {
+  .topbar .brand { gap:5px;font-size:15px }
+  .topbar .right { gap:5px }
+  .topbar .navbtn { padding-inline:9px }
+  .topbar .navbtn svg,.topbar .skin-picker summary svg { display:none }
+  .topbar .menu { width:30px }
+}

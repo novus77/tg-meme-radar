@@ -1,3 +1,4 @@
+import { applySkin, entrySkin, listenForSkin, rememberLoginSkin, skinNames, skinPicker } from "./skins.js"
 import { receiverView } from "./receivers.js"
 import { showReception } from "./reception.js"
 
@@ -135,7 +136,10 @@ function login() {
   })
   const action = demo
     ? button("以管理员 ops 登录", () => demoLogin("ops"), "btn primary")
-    : button("Telegram 管理员登录", () => location.assign("/api/v2/auth/telegram/start"), "btn primary")
+    : button("Telegram 管理员登录", () => {
+        rememberLoginSkin(entry)
+        location.assign("/api/v2/auth/telegram/start")
+      }, "btn primary")
   app.replaceChildren(el("section", "card login stack", el("h1", "", "管理后台"),
     el("p", "", demo ? receiversEnabled?"本机地址核验 · 隔离管理员会话 · 实收关闭":"模拟授权环境 · 独立管理员会话" : "独立管理员会话"),
     action, fixedDemo ? button("以财务 fin 登录", () => demoLogin("fin")) : "",
@@ -157,9 +161,20 @@ async function refresh() {
   render(can(page)?page:0)
 }
 
-theme.onclick = () => {
-  theme.textContent = document.body.classList.toggle("dark") ? "浅色" : "深色"
+const entry = entrySkin()
+document.querySelector('.navtop a').href = "/?skin=" + entry
+function setAppearance(value, save = true) {
+  const skin = Object.hasOwn(skinNames, value) ? value : "auto"
+  theme.textContent = applySkin(skin, entry) ? "浅色" : "深色"
+  document.querySelector("#skin-control").innerHTML = skinPicker(skin, entry)
+  if (save) {
+    try { localStorage.setItem("radar.admin.skin", skin) } catch { /* Session only. */ }
+  }
 }
+try { setAppearance(localStorage.getItem("radar.admin.skin"), false) }
+catch { setAppearance("auto", false) }
+listenForSkin(setAppearance)
+theme.onclick = () => setAppearance(document.body.classList.contains("dark") ? "light" : "dark")
 logout.onclick = () => run(async () => {
   await api("/auth/logout", {})
   login()
@@ -221,7 +236,7 @@ function showCodes(codes) {
 
 function render(index) {
   page = index
-  if(receiversEnabled)history.replaceState(null,"",page===9?"#receivers":location.pathname)
+  if(receiversEnabled)history.replaceState(null,"",page===9?"#receivers":location.pathname + location.search)
   const nav = el("nav", "", el("label", "", "平台管理"))
   for(const i of menus[data.permission??"full"]){
     if(!can(i))continue

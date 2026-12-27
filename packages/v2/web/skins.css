@@ -1,0 +1,145 @@
+/* Shared brand tokens come from the site's palette. Classic light/dark keep the original themes. */
+:root[data-skin=blue] { --canvas:#f4f8ff;--wash:#e7effc;--action:#1059db }
+:root[data-skin=cat] { --canvas:var(--paper);--wash:#f5ebd3;--action:#99400b }
+:root[data-skin=scope] { --canvas:var(--paper);--wash:#18231f;--action:var(--accent) }
+:is([data-skin=cat],[data-skin=blue],[data-skin=scope]) body {
+  --bg:var(--canvas);
+  --fg:var(--ink);
+  --card:var(--panel);
+  --mut:var(--muted);
+  --hover:color-mix(in srgb,var(--sub) 62%,var(--card));
+  --well:var(--wash);
+  --line:var(--hair);
+  --tint:var(--active);
+  --blue:var(--action);
+  --green:var(--up);
+  --rail:var(--panel);
+  --shadow:0 2px 6px #27351d05;
+  background:var(--bg);
+  color:var(--fg);
+  accent-color:var(--action);
+  -webkit-font-smoothing:antialiased;
+}
+
+:root[data-skin=scope] .logo {
+  color:var(--accent);
+  padding:0;
+  background:none;
+  box-shadow:none;
+}
+:root[data-skin=cat] .logo {
+  color:var(--ink);
+  background:var(--accent);
+  padding:3px;
+  border:2px solid;
+  border-radius:50%;
+  box-shadow:none;
+}
+:root[data-skin=cat] .navtop {
+  background:var(--paper);
+  border-bottom:1.5px solid var(--ink);
+}
+:root[data-skin=cat] .shell nav {
+  background:var(--paper);
+  border-color:var(--hair);
+}
+:root[data-skin=cat] .shell nav .sel {
+  background:var(--active);
+  color:var(--ink);
+  box-shadow:inset 0 0 0 1px var(--ink),2px 2px var(--accent);
+}
+:root[data-skin=cat] .shell nav .sel svg { color:var(--ink) }
+:root[data-skin=cat] .card { box-shadow:0 2px 0 #4537130d }
+:root[data-skin=cat] .stat .tile { --c:var(--action);background:var(--sub);color:var(--action) }
+:root[data-skin=cat] .card .title svg { stroke:var(--action) }
+:root[data-skin=cat] .poster {
+  background:var(--sub);
+  color:var(--ink);
+  gap:8px;
+}
+:root[data-skin=cat] .poster h1 { margin-top:15px }
+:root[data-skin=cat] .poster :is(.brand,p) { color:inherit }
+.poster img { display:none }
+:root[data-skin=cat] .poster img { display:block;align-self:center;width:min(98%,286px);height:auto;margin:auto }
+:root[data-skin=cat] .poster > :last-child { color:var(--mut);font-size:12px }
+:root[data-skin=cat] .capacity { background:var(--ink);color:var(--paper) }
+:root[data-skin=cat] .capacity progress::-webkit-progress-value { background:var(--accent) }
+:root[data-skin=scope] :is(.poster,.capacity) {
+  color:var(--ink);
+  background:repeating-radial-gradient(circle at 100% 90%,transparent 0 34px,#afff6926 35px 36px),
+    radial-gradient(circle at 100% 90%,#315f21,#0b2015 48%,var(--card));
+}
+:root[data-skin=scope] .poster h1 { color:var(--accent) }
+:root[data-skin=scope] .capacity progress::-webkit-progress-value { background:var(--accent) }
+:root[data-skin=scope] .stat .tile { --c:var(--accent);color:var(--accent);background:var(--active) }
+:root[data-skin=scope] .card .title svg { stroke:var(--accent) }
+:root[data-skin=scope] .stat strong { font-variant-numeric:tabular-nums;letter-spacing:-.035em }
+:root[data-skin=scope] .navtop { background:var(--paper) }
+:root[data-skin=scope] .shell nav { background:var(--sub) }
+:is([data-skin=cat],[data-skin=blue],[data-skin=scope]) :is(.card,.side-panel section) { border-radius:var(--round) }
+:is([data-skin=cat],[data-skin=blue],[data-skin=scope]) :is(.btn,nav button:not(.user),.seg,.seg button,.side-panel select) {
+  border-radius:var(--button);
+}
+:is([data-skin=cat],[data-skin=blue],[data-skin=scope]) :is(.primary,.face,.side-panel #confirm,.side-panel #enter) {
+  background:var(--accent);
+  color:var(--cta) !important;
+  border-color:transparent;
+  font-weight:600;
+}
+:root[data-skin=cat] :is(.btn.primary,.side-panel #enter) {
+  border:1px solid var(--ink);
+  box-shadow:2px 2px var(--ink);
+}
+:is([data-skin=cat],[data-skin=blue],[data-skin=scope]) :is(.heat em,.switch.on,.chart i) { background:var(--accent) }
+:is([data-skin=cat],[data-skin=blue],[data-skin=scope]) .side-panel :is(em,a) { color:var(--action) }
+:is([data-skin=cat],[data-skin=blue],[data-skin=scope]) .side-panel :is(.on,nav button:hover) {
+  background:var(--active);
+  border-color:var(--action);
+  color:var(--action);
+}
+.side-panel .logo { color:var(--accent) }
+:root[data-skin=blue] .side-panel .logo { background:var(--accent);color:white;border-radius:9px;padding:4px }
+.side-panel .skin-picker summary b { display:block }
+.side-panel .skin-picker summary { min-height:30px }
+.side-panel .skin-picker { font-size:12px }
+.side-panel .skin-list { color:var(--fg,CanvasText) }
+.side-panel a { color:var(--accent) }
+#skin-control:empty { display:none }
+
+@media (max-width:760px) {
+  :root[data-skin=cat] .poster img { display:none }
+  .navtop .row { gap:7px }
+  .navtop .brand { flex-shrink:0 }
+}
+@media (max-width:450px) {
+  .navtop .row { font-size:12px }
+  .navtop .row .skin-picker summary svg { display:none }
+  .navtop .brand .logo { height:27px;width:27px }
+}
+@media (max-width:360px) {
+  .navtop .row a span { display:none }
+  .navtop .row { gap:5px }
+  .navtop .row :is(a,button) { font-size:12px }
+  .side-panel .skin-picker summary b { display:none }
+}
+
+@media (min-width:801px) {
+  .navtop .menu { display:none }
+}
+@media (min-width:345px) and (max-width:800px) {
+  .navtop .brand .wordmark { display:inline;font-size:15px }
+}
+@media (max-width:480px) {
+  #view .seg:has([data-do^="chain:"]) { width:100%;justify-content:space-between }
+  #view .seg button[data-do^="chain:"] { padding-inline:6px;gap:4px }
+}
+@media (max-width:374px) {
+  #view .seg button[data-do^="chain:"] svg { display:none }
+  #view .seg button[data-do^="chain:"] { padding-inline:4px }
+}
+[data-skin=cat] .side-panel #usage { color:var(--action) }
+[data-skin=cat] .side-panel nav { background:var(--well);border-radius:24px }
+[data-skin=cat] .side-panel #rows .row:hover { background:var(--sub) }
+[data-skin=scope] .chainLabel.ethereum { color:#b1c3ff;background:#20293b }
+[data-skin=cat] .chainLabel.ethereum { color:#465884;background:#eaeffd }
+[data-skin=scope] .chainLabel.solana { color:#69dfb8;background:#153129 }

@@ -5,7 +5,11 @@
 <link rel="stylesheet" href="reception.css">
 <title>Meme 雷达 V2.1.1</title>
 <link rel="stylesheet" href="side.css">
-<header><img src="radar.png" width="24" height="24" alt=""><strong>Meme 雷达</strong><small>V2.1.1</small></header>
+<link rel="stylesheet" href="palette.css">
+<link rel="stylesheet" href="skins.css">
+<body class="side-panel">
+<header><svg class="logo" width="28" height="28" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9 M17 12a5 5 0 1 1-5-5 M12 12l9-9 M12 11v2"/></svg>
+<strong>Meme 雷达</strong><small>V2.1.1</small><div id="skin-control"></div></header>
 <div class="reception" id="reception" hidden></div>
 <div id="monitoring" class="monitoring" hidden><div role="status"><strong></strong><small></small></div><a target="_blank" rel="noreferrer" id="review">查看群聊 →</a></div>
 <p id="status" role="status"></p>
@@ -47,4 +51,5 @@
 </div>
 </main>
 <script type="module" src="side.js"></script>
+</body>
 </html>
