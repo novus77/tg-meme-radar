@@ -86,6 +86,10 @@ try {
   }
   await wait("!login.hidden && !document.querySelector('#bot').hidden")
   if (pageErrors.length) throw Error("侧栏入口异常 "+pageErrors.join(", "))
+  if(Bun.argv.includes("--skins")){
+    const {checkGuestSkins}=await import("./skins-e2e.mjs")
+    await checkGuestSkins({db,page,ctx,wait,run,panelRequest,origin:server.url.origin})
+  }
   await run('digits.value="0123456";digits.dispatchEvent(new Event("input"))')
   await wait('digits.value==="0123 456" && document.querySelector("#confirm").disabled')
   if(!Bun.argv.includes("--platforms")){
@@ -148,7 +152,7 @@ try {
   } else if(Bun.argv.includes("--skins")){
     if (!demo || marketLive) throw Error("皮肤验证仅允许离线演示")
     const {checkSkins} = await import("./skins-e2e.mjs")
-    await checkSkins({db, ctx, page, run, wait, panelRequest, origin:server.url.origin})
+    await checkSkins({db, ctx, page, run, wait, panelRequest, cdp, sessionId, origin:server.url.origin})
   } else if(Bun.argv.includes("--monitoring")){
     const {checkMonitoring}=await import("./monitoring-e2e.mjs")
     await checkMonitoring({db,config,ctx,worker,page,wait,run,origin:server.url.origin,capture:async path=>{

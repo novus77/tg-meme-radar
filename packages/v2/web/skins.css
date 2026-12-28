@@ -1,4 +1,21 @@
-/* Shared brand tokens come from the site's palette. Classic light/dark keep the original themes. */
+.tokenCell,.tokenLine,.address{display:flex;align-items:center;gap:8px;min-width:0}
+.tokenPhoto:not(.loaded){position:absolute;opacity:0;pointer-events:none}
+.tokenPhoto{border-radius:50%;object-fit:cover;flex:none}
+.tokenCell{gap:10px;max-width:100%;text-align:left}
+.tokenText,.coin{min-width:0}
+.tokenLine b,.ticker,.coin b {white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.tokenLine b{max-width:15em}
+.ticker{color:var(--mut);font-size:12px;max-width:7em}
+.chainLabel{flex:none;font-size:11px;line-height:19px;font-weight:550;padding:0 6px;border-radius:5px;color:var(--blue);background:var(--tint)}
+.chainLabel.solana{color:var(--green);background:color-mix(in srgb,var(--green) 10%,transparent)}
+.chainLabel.bsc{color:#875803;background:#fff4d9}
+.dark .chainLabel.bsc{color:#ffdc83;background:#463923}
+.address{gap:2px;margin-top:1px}
+.address button:first-child{font:12px/1.5 ui-monospace,Menlo,monospace;color:var(--mut)}
+.address button:first-child:hover{text-decoration:underline;color:var(--blue)}
+.address .icon{width:26px;height:24px;color:var(--blue)}
+.address svg{width:15px;height:15px}
+/* Shared brand tokens come from the site's palette. Classic light/dark share the same controls on both surfaces. */
 :root[data-skin=blue] { --canvas:#f4f8ff;--wash:#e7effc;--action:#1059db }
 :root[data-skin=cat] { --canvas:var(--paper);--wash:#f5ebd3;--action:#99400b }
 :root[data-skin=scope] { --canvas:var(--paper);--wash:#18231f;--action:var(--accent) }
@@ -143,3 +160,89 @@
 [data-skin=scope] .chainLabel.ethereum { color:#b1c3ff;background:#20293b }
 [data-skin=cat] .chainLabel.ethereum { color:#465884;background:#eaeffd }
 [data-skin=scope] .chainLabel.solana { color:#69dfb8;background:#153129 }
+
+/* Shared text, controls and classic palettes for the desk and Chrome side panel. */
+:root[data-skin=light] {
+  --canvas:#f4f5f8;--panel:#fff;--ink:#171a22;--muted:#737989;--hair:#e7e9ef;--wash:#ebedf2;
+  --accent:#146df3;--active:#e7f0ff;--up:#00875d;--cta:white;--round:15px;--button:9px;
+}
+:root[data-skin=dark] {
+  --canvas:#101115;--panel:#1b1d23;--ink:#f4f5fc;--muted:#a0a6b4;--hair:#30333c;--wash:#282b33;
+  --accent:#73adff;--active:#203554;--up:#52d5a3;--cta:#101115;--round:15px;--button:9px;
+}
+:root:is([data-skin=light],[data-skin=dark]) body {
+  --bg:var(--canvas);--fg:var(--ink);--card:var(--panel);--mut:var(--muted);--line:var(--hair);
+  --well:var(--wash);--blue:var(--accent);--action:var(--accent);--tint:var(--active);--green:var(--up);
+  background:var(--bg);color:var(--fg);
+}
+body.side-panel,body:has(> #app) {
+  font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;
+}
+.guest-header{flex-wrap:wrap;gap:8px}
+.guest-header h2{white-space:nowrap}
+.guest-header .row{gap:6px}
+#guest-skin .skin-picker summary{min-height:32px}
+.entry:has(.skin-picker[open]){overflow:visible}
+.entry .poster{border-radius:var(--round) 0 0 var(--round)}
+@media(max-width:760px){
+  .entry .poster{border-radius:var(--round) var(--round) 0 0}
+}
+@media(max-width:400px){
+  #guest-skin summary b{display:none}
+}
+.side-panel section{border:1px solid var(--line);border-radius:var(--round)}
+.side-panel .logo{width:31px;height:31px}
+:is([data-skin=blue],[data-skin=light],[data-skin=dark]) .side-panel .logo {
+  background:var(--accent);color:var(--cta);border-radius:9px;padding:4px;
+}
+.side-panel > header {gap:8px;flex-wrap:nowrap;margin:0 0 14px}
+.side-panel > header strong{font-size:16px;font-weight:680;letter-spacing:-.4px;white-space:nowrap}
+.side-panel > header small{font-size:11px;font-weight:550;color:var(--blue);background:var(--tint);border-radius:6px;padding:2px 6px}
+.side-panel .skin-picker summary{background:var(--card)}
+.side-panel #login{padding:16px;overflow:visible}
+#login h2{font-size:16px;margin:16px 0 8px;letter-spacing:-.25px}
+#login p{font-size:14px;line-height:1.6;margin:0;color:var(--mut)}
+.side-panel :is(button,select,input,a){border-radius:var(--button)}
+.side-panel #confirm{color:var(--cta);font-weight:600}
+.side-panel #bot{color:var(--blue)}
+.panel-art {
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:14px 22px;border-radius:calc(var(--round) - 5px);
+  color:white;background:linear-gradient(135deg,#15357c,#1267df 75%,#308df4);
+}
+.panel-art img{display:none}
+.panel-art b{font-size:17px;line-height:1.35;letter-spacing:-.4px}
+[data-skin=cat] .panel-art{background:var(--sub);color:var(--ink);padding:6px 18px 6px 8px}
+[data-skin=cat] .panel-art img{display:block;width:46%;max-width:132px;height:auto}
+[data-skin=cat] .panel-art svg{display:none}
+[data-skin=scope] .panel-art{background:radial-gradient(circle at 15% 100%,#315f21,#0b2015 56%,var(--panel));color:var(--accent)}
+[data-skin=dark] .panel-art{background:#13284f;color:#dce8ff}
+.side-panel #rows .row{
+  position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;
+  align-items:start;column-gap:6px;row-gap:3px;font-size:14px;line-height:1.5;
+}
+.side-panel #rows .row:has(.tokenCell){cursor:pointer}
+.side-panel .tokenCell{gap:8px}
+.side-panel .tokenPhoto{width:32px;height:32px}
+.side-panel .tokenLine{gap:5px}
+.side-panel .tokenCell button{background:none;color:inherit;border:0;padding:0;display:flex;align-items:center;justify-content:center}
+.side-panel .coin{gap:4px;max-width:100%;overflow:hidden}
+.side-panel .coin b{font-weight:620}
+.side-panel .address button:first-child{font-size:11px;color:var(--mut)}
+.side-panel .address .icon{color:var(--blue)}
+.side-panel .address .icon:hover{background:var(--tint)}
+.side-panel .address button:first-child:hover{color:var(--blue)}
+.side-panel .row em{grid-column:2;grid-row:1;white-space:nowrap;padding-top:2px;color:var(--blue)}
+.side-panel #rows .row small{grid-column:1/-1;color:var(--mut);margin:0;overflow-wrap:anywhere}
+.side-panel .row .dispute{grid-column:1/-1}
+.side-panel #rows .row:hover{background:color-mix(in srgb,var(--accent) 5%,var(--card))}
+#copy-feedback{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);border-radius:12px;color:var(--bg);background:var(--fg);padding:8px 14px;z-index:10;white-space:nowrap}
+#full-ca{width:100%;margin-bottom:8px}
+@media(max-width:315px){
+  .side-panel > header small{display:none}
+  .side-panel #rows .row{column-gap:3px}
+  .side-panel .tokenCell{gap:5px}
+  .side-panel .tokenPhoto{width:23px;height:23px}
+  .side-panel .row em{font-size:11px}
+}

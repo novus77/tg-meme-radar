@@ -122,7 +122,16 @@ export async function fixedSites(ctx,db,origin){
     const result=await measure(page,row.chain)
     assert.equal(result?.width,298)
     assert.equal(result.x,12)
-    assert(result.y>500)
+    // Navigation can replay a pending notification below the new one.
+    const stack=await frame(page).locator("article:visible").evaluateAll(cards=>cards
+      .map(el=>el.getBoundingClientRect().toJSON()).sort((a,b)=>b.bottom-a.bottom))
+    assert(stack.some(box=>box.y===result.y))
+    for(const [i,box] of stack.entries()){
+      const edge=i===0?page.viewportSize().height-12:stack[i-1].top-10
+      assert(Math.abs(edge-box.bottom)<=1,"Unexpected bottom inset or stack gap on "+url)
+      assert.equal(box.left,12)
+      assert(box.top>=0)
+    }
     console.log("fixed bottom-left OK",url)
     if(url===market){
       assert((await card.innerText()).includes("X Layer"))

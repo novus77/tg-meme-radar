@@ -28,7 +28,7 @@ async function exercise(width) {
   let attempts = 0
   let conflict = true
   let intent
-  const files = { "/assets/skins.js":"skins.js", "/assets/skins.css":"skins.css",
+  const files = { "/assets/token.js":"token.js", "/assets/skins.js":"skins.js", "/assets/skins.css":"skins.css",
     "/assets/palette.css":"site/palette.css", "/assets/cat.webp":"site/cat.webp", "/assets/reception.js":"reception.js", "/assets/reception.css":"reception.css", "/": "desk.html", "/assets/desk.js": "desk.js", "/assets/desk.css": "desk.css" }
 
   // Serve every response in memory. No network fallback, even for the Bot link.

@@ -13,18 +13,22 @@ export async function build(out, origin, demo = false) {
     .flatMap(path=>["","/","?*","/?*"].map(suffix=>okx+path+suffix))
   manifest.content_scripts.push({matches,js:["web-host.js"],all_frames:false})
   manifest.web_accessible_resources[0].matches.push(okx+"*")
+  manifest.content_scripts.push({matches:[url.protocol+"//"+url.hostname+"/*"],
+    include_globs:[origin+"/",origin+"/?*",origin+"/#*"],js:["guest.js"],all_frames:false})
   await mkdir(out, { recursive:true })
   await Bun.write(join(out,"manifest.json"), JSON.stringify({
-    ...manifest, version:"2.1.1", name:demo ? "Meme 雷达 V2.1.1 · 隔离演示" : "Meme 雷达 V2.1.1",
+    ...manifest, version:"2.1.2", name:demo ? "Meme 雷达 V2.1.2 · 隔离演示" : "Meme 雷达 V2.1.2",
     description:"个人群聊热度榜、实时信号和交易页提醒",
     permissions:[...manifest.permissions,"alarms",...(demo ? ["identity"] : [])],
     host_permissions:[...manifest.content_scripts[0].matches,okx+"*", url.protocol+"//"+url.hostname+"/*"],
     minimum_chrome_version:"116",
-    content_security_policy:{ extension_pages:"script-src 'self'; object-src 'none'; connect-src "+origin },
+    content_security_policy:{ extension_pages:"script-src 'self'; object-src 'none'; img-src 'self' https://cdn.dexscreener.com; connect-src "+origin },
   },null,2))
-  for (const file of ["web-cards.js","web-frame.js","web-frame.html","web-host.js","target.js","radar.png"])
+  for (const file of ["web-cards.js","web-frame.js","web-frame.html","web-host.js","target.js"])
     await Bun.write(join(out,file),Bun.file(join(base,file)))
+  await Bun.write(join(out,"radar.png"),Bun.file(join(import.meta.dir,"radar.png")))
   await Bun.write(join(out,"reception.css"), Bun.file(import.meta.dir+"/../web/reception.css"))
+  await Bun.write(join(out,"cat.webp"), Bun.file(import.meta.dir+"/../web/site/cat.webp"))
   await Bun.write(join(out,"palette.css"), Bun.file(import.meta.dir+"/../web/site/palette.css"))
   await Bun.write(join(out,"skins.css"), Bun.file(import.meta.dir+"/../web/skins.css"))
   await Bun.write(join(out,"side.css"),Bun.file(join(import.meta.dir,"side.css")))
@@ -32,7 +36,7 @@ export async function build(out, origin, demo = false) {
   await Bun.write(join(out,"side.html"),html.replace("<!-- extra -->",demo ?
     '<p>隔离演示</p><select id="user"><option value="u1">陆遥</option><option value="u2">陈安</option><option value="u3">许夏</option></select> <button id="enter">登录侧栏</button> <button id="platform">通过工作台授权</button>' : ""))
   const result = await Bun.build({
-    entrypoints:["background.js","side.js"].map(file=>join(import.meta.dir,file)),
+    entrypoints:["background.js","side.js","guest.js"].map(file=>join(import.meta.dir,file)),
     outdir:out, target:"browser", define:{ RADAR_DEMO:String(demo), RADAR_ORIGIN:JSON.stringify(origin) },
     plugins:[{name:"target",setup(builder){
       builder.onResolve({filter:/^\.\/target\.js$/},()=>({path:join(base,"target.js")}))

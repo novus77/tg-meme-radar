@@ -1081,24 +1081,11 @@ a:focus-visible {
 .checking { color:light-dark(#86520a,#ffcf87); background:light-dark(#fff4da,#473417) }
 
 /* The address and its action stay together everywhere a quote is shown. */
-.tokenCell,.tokenLine,.address,.distribution summary,.sampleBar,.option,.pick,.checks,radar-alerts label {
+.distribution summary,.sampleBar,.option,.pick,.checks,radar-alerts label {
   display:flex;align-items:center;gap:8px;min-width:0
 }
-.tokenPhoto{border-radius:50%;object-fit:cover;flex:none}
-.tokenCell{gap:10px;max-width:100%;text-align:left}
-.tokenText,.coin,.origin,.signal>*{min-width:0}
-.tokenLine b,.ticker,.coin b,.origin small {white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
-.tokenLine b{max-width:15em}
-.ticker{color:var(--mut);font-size:12px;max-width:7em}
-.chainLabel{flex:none;font-size:11px;line-height:19px;font-weight:550;padding:0 6px;border-radius:5px;color:var(--blue);background:var(--tint)}
-.chainLabel.solana{color:var(--green);background:color-mix(in srgb,var(--green) 10%,transparent)}
-.chainLabel.bsc{color:#875803;background:#fff4d9}
-.dark .chainLabel.bsc{color:#ffdc83;background:#463923}
-.address{gap:2px;margin-top:1px}
-.address button:first-child{font:12px/1.5 ui-monospace,Menlo,monospace;color:var(--mut)}
-.address button:first-child:hover{text-decoration:underline;color:var(--blue)}
-.address .icon{width:26px;height:24px;color:var(--blue)}
-.address svg{width:15px;height:15px}
+.origin,.signal>*{min-width:0}
+.origin small{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
 .oldQuote,.capValue{display:block}
 .oldQuote{color:var(--mut);font-size:11px;font-weight:400}
 .columns td:nth-child(2) .coin{max-width:145px}
@@ -1182,7 +1169,7 @@ radar-alerts input[type=number]{width:76px;padding:5px 8px}
   .valuation{font-size:13px;max-width:110px;overflow-wrap:anywhere}
 }
 .tone0{--c:#2077fb}.tone1{--c:#9256e5}.tone2{--c:#0caa9e}.tone3{--c:#f49423}.tone4{--c:#e85374}.tone5{--c:#5686ba}
-.tokenPhoto:not(.loaded){position:absolute;opacity:0;pointer-events:none}
+
 
 .memberSummary,.memberSummary>div,.tier .rate,.tiers,.memberLog{display:flex;gap:14px}
 .memberSummary{justify-content:space-between;align-items:center;flex-wrap:wrap}

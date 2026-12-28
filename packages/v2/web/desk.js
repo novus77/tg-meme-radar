@@ -1,14 +1,8 @@
+import { chainNames, coin, copyPath, esc, mountPhotos } from "./token.js"
 import { applySkin, entrySkin, listenForSkin, rememberLoginSkin, skinNames, skinPicker } from "./skins.js"
 import { showReception, showMonitoring } from "./reception.js"
 
 const $ = (id) => document.getElementById(id)
-const esc = (v) =>
-  String(v)
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;")
-    .replaceAll("'", "&#39;")
 const paths = {
   radar: "M21 12a9 9 0 1 1-9-9 M17 12a5 5 0 1 1-5-5 M12 12l9-9 M12 11v2",
   grid: "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z",
@@ -38,7 +32,7 @@ const paths = {
   lock: "M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3M12 14v3",
   world: "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20",
   log: "M5 3h14v18H5zM9 8h6M9 12h6M9 16h4",
-  copy: "M9 9h12v12H9zM15 6V3H3v12h3",
+  copy: copyPath,
   check: "M4 12l5 5 11-11",
   link: "M9 15l6-6m-4-2 2-2a4 4 0 1 1 6 6l-2 2M7 11l-2 2a4 4 0 1 0 6 6l2-2",
   send: "M2 11l20-8-5 18-6-5-4 2 1-5 9-6-10 5z",
@@ -75,7 +69,7 @@ const sw = (on, a, label) =>
   a +
   '"></button>'
 const tile = (i, n = 0) => '<span class="tile tone' + n % 6 + '">' + ic(i, 19) + "</span>"
-const chains = ["Solana", "BSC", "Ethereum", "X Layer"]
+const chains = Object.values(chainNames)
 const ci = (i) =>
   '<svg width="14" height="14" viewBox="0 0 20 20">' +
   [
@@ -138,7 +132,7 @@ function notify(t) {
 const deskNav = ["雷达首页", "实时信号", "重点追踪", "信号源管理", "系统设置"]
 
 const encode = encodeURIComponent
-const networks = ["all", "solana", "bsc", "ethereum", "xlayer"]
+const networks = ["all", ...Object.keys(chainNames)]
 const windows = [5, 15, 60]
 const time = (value) => (value ? new Date(value).toLocaleString("zh-CN", { hour12: false }) : "—")
 function money(item) {
@@ -229,16 +223,30 @@ function telegram(url, caption) {
   return `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${caption} ↗</a>`
 }
 
+let guestTheme = "auto"
+function selectGuestSkin(theme) {
+  const container = $("guest-skin")
+  if (!container || me || !Object.hasOwn(skinNames,theme)) return
+  guestTheme = theme
+  const dark = applySkin(theme,entry)
+  container.dataset.guestTheme = theme
+  container.innerHTML = skinPicker(theme,entry)
+  app.querySelector('[data-do="appearance"]').innerHTML = ic(dark ? "sun" : "moon")
+}
+
 function login(message = "") {
   reset()
+  const dark = applySkin(guestTheme,entry)
   app.innerHTML = `<div class="entry card">
     <div class="poster"><div class="brand">${logo} Meme 雷达</div>
     <h1>一个账号，<br>同步你的群聊信号。</h1>
     <p>从 Telegram 到工作台，再到浏览器侧栏。</p>
-    ${entry === "cat" ? '<img src="/assets/cat.webp" width="1400" height="1120" alt="">' : ""}
+    <img src="/assets/cat.webp" width="1400" height="1120" alt="">
     <div>设备独立授权，随时可撤销</div></div>
     <div class="stack access">
-      <div class="between"><h2>登录 Meme 雷达</h2>${ib(document.body.classList.contains("dark") ? "sun" : "moon","appearance","切换主题")}</div>
+      <div class="between guest-header"><h2>登录 Meme 雷达</h2>
+        <div class="row"><div id="guest-skin" data-guest-theme="${guestTheme}">${skinPicker(guestTheme,entry)}</div>
+        ${ib(dark ? "sun" : "moon","appearance","切换主题")}</div></div>
       ${localProduction && !botUrl ? '<p role="status">本机 V2 已启动，Telegram 收信暂未开启。接通专用机器人后，即可获取绑定码并登录。</p>' : '<p>在机器人私聊中发送 /start，选择「绑定工作台」。输入 8 位绑定码，5 分钟内有效，仅可使用一次。</p>'}
       <form id="pin" ${localProduction && !botUrl ? "hidden" : 'class="stack"'}>
         <div class="digits">${'<span aria-hidden="true"></span>'.repeat(8)}
@@ -539,26 +547,8 @@ function filters() {
   )
 }
 
-function coin(item) {
-  const action = "detail:" + encode(key(item))
-  const avatar = item.icon?.startsWith("https://cdn.dexscreener.com/")
-    ? '<img class="tokenPhoto" alt="" width="36" height="36" loading="lazy" referrerpolicy="no-referrer" src="' + esc(item.icon) + '">'
-    : ""
-  const name = item.name || item.symbol || "未知代币"
-  const symbol = item.name && item.symbol && item.name !== item.symbol ? '<span class="ticker">' + esc(item.symbol) + '</span>' : ""
-  const ca = esc(item.ca.slice(0,6) + "…" + item.ca.slice(-5))
-  return `<div class="tokenCell">${avatar}<div class="tokenText">
-    <div class="tokenLine">${btn('<b title="'+esc(name)+'">'+esc(name)+'</b>'+symbol,action,"coin")}
-      <span class="chainLabel ${esc(item.chain)}">${network(item.chain)}</span></div>
-    <div class="address"><button type="button" data-do="${action}" title="${esc(item.ca)}" aria-label="查看合约 ${esc(item.ca)}">${ca}</button>
-      ${ib("copy","copy:"+encode(item.ca),"复制 CA")}</div></div></div>`
-}
-app?.addEventListener("load",event=>{
-  if(event.target.matches?.(".tokenPhoto"))event.target.classList.add("loaded")
-},true)
-app?.addEventListener("error",event=>{
-  if(event.target.matches?.(".tokenPhoto"))event.target.remove()
-},true)
+if (app) mountPhotos(app)
+
 const watched = (kind, id) => watches.some((w) => w.kind === kind && w.id === id)
 function watch(kind, id) {
   const on = watched(kind, id)
@@ -1244,7 +1234,7 @@ function render() {
       '<button class="icon menu" data-do="menu" aria-label="工作台导航">' + ic("menu") + "</button>" +
       logo +
       '<span class="wordmark">Meme 雷达</span>' +
-      tag("V2.1.1") +
+      tag("V2.1.2") +
       '</div><div class="controls">' +
       skinPicker(prefs.prefs.theme, entry) +
       ib(dark ? "sun" : "moon", "theme", "切换主题") +
@@ -1398,9 +1388,7 @@ function act(action) {
     return
   }
   if (name === "appearance") {
-    const dark = applySkin(document.body.classList.contains("dark") ? "light" : "dark", entry)
-    app.querySelector('[data-do="appearance"]').innerHTML = ic(dark ? "sun" : "moon")
-    return
+    return selectGuestSkin(document.body.classList.contains("dark") ? "light" : "dark")
   }
   if (name === "menu") return $("nav").classList.toggle("open")
   if (name === "retry") return sync(true)
@@ -1499,7 +1487,8 @@ function saveSkin(theme) {
 
 if (app) {
   applySkin("auto", entry)
-  listenForSkin(saveSkin)
+  listenForSkin(theme => $("guest-skin") ? selectGuestSkin(theme) : saveSkin(theme))
+  document.addEventListener("radar-guest-skin",event => selectGuestSkin(event.detail))
   document.addEventListener("selectionchange", () => {
     if (document.activeElement.id === "digits") drawCode()
   })

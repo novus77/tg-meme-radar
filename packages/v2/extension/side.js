@@ -2,12 +2,13 @@ import { showReception, showMonitoring } from "../web/reception.js"
 import { applySkin, listenForSkin, siteSkin, skinNames, skinPicker } from "../web/skins.js"
 import { layoutOptions, platforms } from "../web/notification.js"
 import { parseTarget } from "./target.js"
+import { chainNames, coin, mountPhotos } from "../web/token.js"
 
 const get = id => document.getElementById(id)
 const main = document.querySelector("main")
 const form = get("prefs")
 const tabs = [...document.querySelectorAll("nav button")]
-const chains = { all:"全部链", solana:"SOL", bsc:"BSC", ethereum:"ETH", xlayer:"X Layer" }
+const chains = { all:"全部链", ...chainNames }
 const windows = { 5:"5 分", 15:"15 分", 60:"60 分" }
 const fields = {
   chain:["默认链", chains], window:["默认窗口", windows],
@@ -23,8 +24,69 @@ get("desk").href = RADAR_ORIGIN + "/"
 let state = {}
 let serial = 0
 const control = get("skin-control")
+mountPhotos(get("rows"))
+let copyTimer
+async function copyContract(ca) {
+  const key = state.key
+  const copied = await navigator.clipboard?.writeText(ca).then(()=>true,()=>false)
+  if (!key || key !== state.key || main.hidden) return
+  if (!copied) {
+    get("full-ca").value = ca
+    get("manual-copy").showModal()
+    get("full-ca").select()
+    return
+  }
+  clearTimeout(copyTimer)
+  get("copy-feedback").hidden = false
+  copyTimer = setTimeout(()=>{ get("copy-feedback").hidden = true },1700)
+}
 applySkin("auto", "cat", document.documentElement)
-listenForSkin(theme => {
+let guestTheme = "auto"
+function showTheme(theme, entry) {
+  applySkin(theme, entry, document.documentElement)
+  const key = theme + ":" + entry
+  if (control.dataset.theme === key && control.firstChild) return
+  control.dataset.theme = key
+  control.innerHTML = skinPicker(theme,entry)
+  updateToolbarIcon()
+}
+
+function updateToolbarIcon() {
+  const skin = document.documentElement.dataset.skin
+  if (skin === "cat") return chrome.action.setIcon({path:"radar.png"})
+  const colors = getComputedStyle(document.body)
+  const canvas = new OffscreenCanvas(64,64)
+  const context = canvas.getContext("2d")
+  context.fillStyle = colors.getPropertyValue("--accent").trim()
+  context.beginPath()
+  context.roundRect(1,1,62,62,16)
+  context.fill()
+  context.translate(8,8)
+  context.scale(2,2)
+  context.strokeStyle = colors.getPropertyValue("--cta").trim()
+  context.lineCap = "round"
+  context.lineWidth = 2
+  context.stroke(new Path2D(document.querySelector(".logo path").getAttribute("d")))
+  return chrome.action.setIcon({imageData:context.getImageData(0,0,64,64)})
+}
+
+async function guestAppearance(tab, theme) {
+  const ticket = serial
+  const url = tab?.url?.startsWith(RADAR_ORIGIN + "/") ? new URL(tab.url) : null
+  const entry = url && siteSkin(url) || "cat"
+  const desk = url?.pathname === "/" && await chrome.tabs.sendMessage(tab.id,{type:"guest-skin",theme})
+    .catch(()=>null)
+  if (ticket !== serial || get("login").hidden) return
+  if (desk && Object.hasOwn(skinNames,desk.preference)) return showTheme(desk.preference,entry)
+  if (theme) guestTheme = theme
+  showTheme(guestTheme,desk && Object.hasOwn(skinNames,desk.skin) ? desk.skin : entry)
+}
+
+listenForSkin(async theme => {
+  if (!get("login").hidden) {
+    const [tab] = await chrome.tabs.query({active:true,currentWindow:true})
+    return guestAppearance(tab,theme)
+  }
   if (!state.settings || state.busy || state.settings.prefs.theme === theme) return
   if (!form.hidden) {
     get("status").textContent = "请先保存或关闭设置，再切换皮肤。"
@@ -54,6 +116,9 @@ function clear() {
   control.replaceChildren()
   applySkin("auto", "cat", document.documentElement)
   for (const node of [form,get("rows"),get("source"),get("stats"),get("name")]) node.replaceChildren()
+  get("copy-feedback").hidden = true
+  get("manual-copy").close()
+  get("full-ca").value = ""
   if (get("unbind").open) get("unbind").close("cancel")
   get("digits").value = ""
   get("confirm").disabled = true
@@ -156,12 +221,7 @@ function render(data, entry) {
   const prefs = data.settings.prefs
   state.settings = data.settings
   state.access = data.me.accessVersion
-  applySkin(prefs.theme, entry, document.documentElement)
-  const appearance = prefs.theme + ":" + entry
-  if (control.dataset.theme !== appearance || !control.firstChild) {
-    control.dataset.theme = appearance
-    control.innerHTML = skinPicker(prefs.theme, entry)
-  }
+  showTheme(prefs.theme,entry)
   get("disconnect").hidden = true
   main.hidden = false
   showReception(get("reception"), data.me.reception)
@@ -196,7 +256,8 @@ function render(data, entry) {
   const stats = board.stats
   get("stats").textContent = stats.mentions + " 提及 · " + stats.people + " 人 · " + stats.tokens + " 币 · " + stats.sources + " 来源"
   const rows = get("rows")
-  const focus = [...rows.children].indexOf(document.activeElement)
+  const focused = document.activeElement.closest("#rows [data-do]")
+  const focus = focused?.dataset.do
   rows.replaceChildren()
   if (data.market) {
     const back = document.createElement("button")
@@ -224,7 +285,7 @@ function render(data, entry) {
   })
   if (!items.length) rows.append(document.createElement("p"),"当前范围暂无可见记录")
   for (const item of items) {
-    const row = document.createElement(data.market ? "div" : "button")
+    const row = document.createElement("div")
     row.className = "row"
     const metric = document.createElement("em")
     metric.textContent = live ? time(item.at) : tab === 2 ? time(item.firstAt) : tab === 1 ?
@@ -232,7 +293,13 @@ function render(data, entry) {
     const detail = document.createElement("small")
     detail.textContent = live ? cap(item) + " · " + item.sourceName + (item.visibility === "private" ? " · " + (item.actor || "匿名") : " · 公共") :
       [item.mentions + " 提及",item.people + " 人",item.groups + " 来源",cap(item)].join(" · ")
-    row.append(metric,(item.watched ? "★ " : "") + (item.symbol || item.ca.slice(0,8)) + " · " + chains[item.chain],detail)
+    if (data.market) {
+      row.append(metric,item.watched ? "★ 已关注" : "群聊提及",detail)
+    } else {
+      row.innerHTML = coin(item)
+      if (item.watched) row.querySelector(".coin b").prepend("★ ")
+      row.append(metric,detail)
+    }
     if (item.notice && !data.market) {
       const warning = document.createElement("small")
       warning.className = "dispute"
@@ -240,10 +307,14 @@ function render(data, entry) {
       warning.title = item.notice
       row.append(warning)
     }
-    if (!data.market) row.onclick = () => { state.target = { chain:item.chain,ca:item.ca }; refresh() }
+    if (!data.market) row.onclick = event => {
+      if (event.target.closest(".address .icon")) return copyContract(item.ca)
+      state.target = { chain:item.chain,ca:item.ca }
+      refresh()
+    }
     rows.append(row)
   }
-  if (focus >= 0) rows.children[focus]?.focus({preventScroll:true})
+  if (focus) rows.querySelector('[data-do="'+CSS.escape(focus)+'"]')?.focus({preventScroll:true})
 }
 
 async function action(type, extra = {}) {
@@ -338,7 +409,7 @@ async function refresh() {
     state.key = key
     return refresh()
   }
-  if (result.signedOut && !get("login").hidden) return
+  if (result.signedOut && !get("login").hidden) return guestAppearance(tab)
   if (result.signedOut || result.error) {
     const key = state.key
     clear()
@@ -346,8 +417,11 @@ async function refresh() {
     get("disconnect").hidden = !result.error || !key
     get("login").hidden = !result.signedOut
     if (result.signedOut) {
+      const ticket = serial
       const config = await chrome.runtime.sendMessage({type:"config"}).catch(()=>({}))
-      if (!config) return
+      if (!config || ticket !== serial) return
+      await guestAppearance(tab)
+      if (ticket !== serial) return
       const paused = config.localProduction && !config.botUrl
       get("pin").hidden = !!paused
       if (paused) get("login").querySelector("p").textContent = "已连接本机 V2。Telegram 收信暂未开启，接通专用机器人后可绑定插件。"
@@ -368,6 +442,7 @@ async function refresh() {
 }
 chrome.runtime.onMessage.addListener(message => {
   if (message.type === "invalidate") { clear(); refresh() }
+  if (message.type === "guest-skin-changed" && !get("login").hidden) refresh()
 })
 setInterval(() => {
   if (state.until && Date.now() > state.until) offline()
